@@ -1,7 +1,7 @@
 # Handbook Template for Requirements Document
 
 - Author: Sébastien Mosser
-- Version: 23.08
+- Version: 25.08
 
 ## Disclaimer
 
@@ -69,44 +69,3 @@ If you want to create an HTML version of your document, run `make html`. It'll c
 mosser@azrael tpl % make html
 asciidoctor index.adoc            
 ```
-
-## Iterative Development
-
-
-Writing requirements is an incremental and iterative process. As such, you should not write your document from A to Z in one shot, but instead think of multiple intermediate milestones.
-
-Based on the experience accumulated by Dr. Paige & Dr. Mosser on teaching CS/SE 3RA3, we recomend the following milestones:
-
-- **Milestone #1**: Focus on Goals & Stakeholders
-  + Goals: G.1, G.2, G.3, G.4, G.7
-  + Environment: E.1, E.5, E.6
-  + Project: P.6, P.7
-  + System: ø
-- **Milestone #2**: Focus on Functionalities & Scenario 
-  + Goals: G.5, G.6
-  + Environment: E.2, E.3, E.4, and update E.1 with a domain model
-  + Project: ø
-  + System: S.1, S.2, S.3, S.4, S.6
-- **Milestone #3**: Focus on finalizing the document
-  + Goals: ø
-  + Environment: ø
-  + Project: S.5, update S.6 with acceptance tests
-  + System: P.1, P.2, P.3, P.4, P.5, update P.6 with threats.
-
-
-## Modifying the stylesheets
-
-### Images
-
-- The `_style/logo.png` file is McMaster CAS department official logo
-- The `_style/license.png` file is automatically included at the bottom of each page
-
-### McMaster AsciiDoctor PDF style
-
-The file `_style/mcmaster.yml` extends the default PDF exportation style to match McMaster color palette and logos.
-
-### PlantUML stylesheet
-
-The stylesheet is defined in the file named `_style/puml.style`. It refers to classical UML elements used in requirements document, using McMaster _marroon_ and _gold_ color palette.
-
-PlantUML documentation is now really helpful to define theme, so it was defined in a _"monkey see, monkey do"_ way based on examples available in PlantMUL source code repository: https://github.com/plantuml/plantuml/blob/master/themes/ 

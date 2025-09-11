@@ -14,7 +14,7 @@ ifdef::author_1[]
 [discrete]
 ==== {author_1}
 
-Here is a quick biography of **{author_1}**. You can contact them at **{email_1}**
+{author_1} is a Level IV undergraduate Software and Biomedical Engineering student. You can reach them at {email_1}.
 
 endif::[]
 
@@ -22,7 +22,7 @@ ifdef::author_2[]
 [discrete]
 ==== {author_2}
 
-Here is a quick biography of **{author_2}**. You can contact them at **{email_2}**
+{author_2} is a Level IV undergraduate Software and Biomedical Engineering student. You can reach them at {email_2}.
 
 endif::[]
 
@@ -30,7 +30,7 @@ ifdef::author_3[]
 [discrete]
 ==== {author_3}
 
-Here is a quick biography of **{author_3}**. You can contact them at **{email_3}**
+{author_3} is a Level III undergraduate Software Engineering Student. You can reach them at {email_3}.
 
 endif::[]
 

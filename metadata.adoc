@@ -1,7 +1,7 @@
-Author 1 <a1@mcmaster.ca>; Author 2 <a2@mcmaster.ca>; Author 3 <a3@mcmaster.ca>
-:project-title: Our Awesome Project
-:course-number: SE/CS 3RA3
+Emily McElheran <mcelhere@mcmaster.ca>; Rooaa Shanshal <shanshar@mcmaster.ca>; Trisha Panchal <pancht4@mcmaster.ca>
+:project-title: ACME Connect Group 22
+:course-number: SE 3RA3
 :course-term: Fall
 :revnumber: 1
-:milestone: 4
+:milestone: 1
 :env-draft: // Comment this variable to disable draft mode

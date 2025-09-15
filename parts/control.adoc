@@ -12,6 +12,7 @@
 
 ifdef::author_1[]
 [discrete]
+[[em,EM]]
 ==== {author_1}
 
 {author_1} is a Level IV undergraduate Software and Biomedical Engineering student. You can reach them at {email_1}.
@@ -20,6 +21,7 @@ endif::[]
 
 ifdef::author_2[]
 [discrete]
+[[rs,RS]]
 ==== {author_2}
 
 {author_2} is a Level IV undergraduate Software and Biomedical Engineering student. You can reach them at {email_2}.
@@ -28,6 +30,7 @@ endif::[]
 
 ifdef::author_3[]
 [discrete]
+[[tp,TP]]
 ==== {author_3}
 
 {author_3} is a Level III undergraduate Software Engineering Student. You can reach them at {email_3}.

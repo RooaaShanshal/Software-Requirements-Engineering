@@ -1,16 +1,16 @@
 [discrete]
 === Control Information
 
-.{project-title} -- Versionning Information -- Goal Book
-[cols="^1,^1,^2,^2,^2,^2"]
+.{project-title} -- Versioning Information -- Goal Book
+[cols="^1,^2,^1,^2,^1,^2"]
 |===
 |Section | Version | Lead | Delivered on| Reviewer | Approved on
 
-| **<<g1>>** |  |  |  |  |
-| **<<g2>>** |  |  |  |  |
-| **<<g3>>** |  |  |  |  |
-| **<<g4>>** |  |  |  |  |
+| **<<g1>>** | Milestone #1 | <<rs>> |  | <<em>> | 
+| **<<g2>>** | Milestone #1 | <<rs>> |  | <<em>> | 
+| **<<g3>>** | Milestone #1 | <<rs>> |  | <<em>> | 
+| **<<g4>>** | Milestone #1 | <<em>> |  | <<tp>> | 
 | **<<g5>>** |  |  |  |  |
 | **<<g6>>** |  |  |  |  |
-| **<<g7>>** |  |  |  |  |
+| **<<g7>>** | Milestone #1 | <<tp>> |  | <<rs>> | 
 |===

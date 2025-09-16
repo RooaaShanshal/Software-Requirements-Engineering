@@ -5,4 +5,5 @@ ifdef::env-draft[]
 TIP: _Current state of processes to be addressed by the project and the resulting system. It describes the current situation, upon which the system is expected to improve_  <<BM22>>
 endif::[]
 
-{emptysec}
+Despite today’s students relying more heavily on technology and social media to shape their daily activities, universities continue to rely on outdated systems such as newsletters, emails, bulletin boards, and obsolete third-party platforms. The fragmented approach overwhelms incoming students who have to navigate multiple channels of information while managing the stresses of starting their first year at university. This often leads to reduced engagement with the resources provided as students may not be aware that they exist to begin with. Existing tools may also lack safeguards that prevent harassment and misconduct, and struggle to perform reliably during periods of high demand such as orientation week. All of this showcases the large gap between student expectations and what universities currently have to offer which emphasizes the need for a centralized, secure, and reliable solution.
+

@@ -6,8 +6,8 @@
 |===
 |Section | Version | Lead | Delivered on| Reviewer | Approved on
 
-| **<<g1>>** | Milestone #1 | <<rs>> |  | <<em>> | 
-| **<<g2>>** | Milestone #1 | <<rs>> |  | <<em>> | 
+| **<<g1>>** | Milestone #1 | <<rs>> | 16-09-2025 | <<em>> |
+| **<<g2>>** | Milestone #1 | <<rs>> | 16-09-2025 | <<em>> |
 | **<<g3>>** | Milestone #1 | <<rs>> |  | <<em>> | 
 | **<<g4>>** | Milestone #1 | <<em>> |  | <<tp>> | 
 | **<<g5>>** |  |  |  |  |

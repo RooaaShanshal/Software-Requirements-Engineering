@@ -1,5 +1,5 @@
 Emily McElheran <mcelhere@mcmaster.ca>; Rooaa Shanshal <shanshar@mcmaster.ca>; Trisha Panchal <pancht4@mcmaster.ca>
-:project-title: ACME Connect Group 22
+:project-title: ACME Connect
 :course-number: SE 3RA3
 :course-term: Fall
 :revnumber: 1

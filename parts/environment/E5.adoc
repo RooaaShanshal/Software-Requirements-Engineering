@@ -5,5 +5,10 @@ ifdef::env-draft[]
 TIP: _Elements and properties of the environment that the system will affect. It defines effects of the system's operations on properties of the environment. Where the previous two categories (<<e3>>, <<e4>>) defined influences of the environment on the system, effects are influences in the reverse direction._  <<BM22>>
 endif::[]
 
+Some effects of long-term use of the ACME Connect App include:
 
-{emptysec}
+* **Increased Event Attendance on Campus:** By centralizing communication channels, the app makes it easier for students to discover events, where they are happening, and when they are taking place. This improved visibility increases participation as students become more aware of events beforehand.
+
+* **Stronger Student Community:** With the help of this app, students will be able to safely connect with other students who share similar interests, participate in clubs, and stay more informed on residence updates. This will cultivate a strong sense of belonging and community across the student body.
+
+* **Increased Out-reach Efficiency:** Currently, groups within the university have to promote events on many platforms and in different formats. The app provides a centralized system that reduces redundant work and saves administrative time.  

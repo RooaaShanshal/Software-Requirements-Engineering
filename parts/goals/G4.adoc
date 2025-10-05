@@ -11,7 +11,7 @@ At a high level, the primary functional requirements for ACME Connect are as fol
 * **Interest-based Student Matching.** Students should be able to connect with peers who share similar interests. This could be facilitated through the creation of interest specific channels to allow students to engage with new people that have similar experiences or interests.
 
 [[FR42, Campus Event Integration]]
-* **Campus Event Integration.** Campus groups, including student associations, clubs, and residence life teams should be able to engage new members and promote events using the application. This might mean the ability to create dedicated channels for each organization, or providing a shared space for announcements and outreach.
+* **Campus Event Integration.** Campus groups, including student associations, clubs, and residence life teams should be able to engage new members and promote xref:events[events] using the application. This might mean the ability to create dedicated channels for each organization, or providing a shared space for announcements and outreach.
 
 [[FR43, In-Person Meeting Support]]
 * **In-Person Meeting Support.** To ensure safe in-person interactions, the system should proactively safeguard students by using identity verification and enforcing community guidelines. Additional support can be provided with tools such as location-tracking, and check-in features.

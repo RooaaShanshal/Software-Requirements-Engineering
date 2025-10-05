@@ -10,11 +10,11 @@ endif::[]
 |===
 2+| Stakeholder | Persona | Category
 
-2+| Students|  <<nikko>> | Direct
+2+| xref:students[Students]|  <<nikko>> | Direct
 .2+| Institutional Support Staff
 | Residence Life Advisors | <<xavier>> | Direct
 | International Student Services | <<veronica>> | Direct
-1+| Student Organizations | Orientation & Campus Life Coordinators | <<cerise>> | Direct
+1+| xref:student-organizations[Student Organizations] | Orientation & Campus Life Coordinators | <<cerise>> | Direct
 2+| HammerCorp Inc. | <<reigen>> | Direct
 3+| ACME Developers | Indirect
 3+| McMaster University | Indirect
@@ -24,18 +24,18 @@ endif::[]
 
 ===== Students
 
-Students are the primary users of *ACME Connect*. They rely on the app to meet other students, discover campus events, and access student services in one centralized and mobile-friendly place. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Student's engagement will shape the long-term success of the app, so their feedback and trust are critical requirements inputs.
+Students are the primary users of *ACME Connect*. They rely on the app to meet other students, discover campus xref:events[events], and access student services in one centralized and mobile-friendly place. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Student's engagement will shape the long-term success of the app, so their feedback and trust are critical requirements inputs.
 
 [#nikko,reftext=Nikko]
 Nikko::
     Nikko is a first-year life science student who recently moved to Hamilton from a small town. Energetic and optimistic, he joined three different clubs including McMaster's Book Club, the Fencing Team, and a Design Team. However, he constantly misses updates due to information scattering across different communication methods. He wants a simple, trustworthy way to meet friends and manage commitments. *ACME Connect* gives him a single, safe hub for everything he needs to navigate campus life.
 
 ===== Institutional Support Staff
-Institutional Support Staff such as Residence Life Advisors and International Student Services are key components students' university life. Through *ACME Connect*, these staff can reach all students to promote events such as career fairs, scholarship opportunities, and residence activities. The app also allows them to track engagement metrics which subsequently gives them the ability to identify which events/programs students need most. Their involvement ensures that the app aligns with the university's expectations of how students can engage with the support systems provided to them.
+Institutional Support Staff such as Residence Life Advisors and International Student Services are key components students' university life. Through *ACME Connect*, these staff can reach all students to promote xref:events[events] such as career fairs, scholarship opportunities, and residence activities. The app also allows them to track xref:engage-metrics[engagement metrics] which subsequently gives them the ability to identify which events/programs students need most. Their involvement ensures that the app aligns with the xref:university[university's] expectations of how students can engage with the support systems provided to them.
 
 [#xavier,reftext=Xavier]
 Xavier (Residence Life Advisor)::
-Xavier is a third-year student working as a residence advisor for first-year dorms. He organizes weekly floor activities, handles conflict resolution, and posts safety updates. He currently reaches out to residents through the university's e-mail system, but his messages are overlooked because they get buried by the many other e-mails that students receive. He wants a protected digital space where residents can easily RSVP to events, access emergency contacts, and feel part of a connected living community.
+Xavier is a third-year student working as a residence advisor for first-year dorms. He organizes weekly floor activities, handles conflict resolution, and posts safety updates. He currently reaches out to residents through the university's e-mail system, but his messages are overlooked because they get buried by the many other e-mails that students receive. He wants a protected digital space where residents can easily RSVP to xref:events[events], access emergency contacts, and feel part of a connected living community.
 
 [#veronica,reftext=Veronica]
 Veronica (International Student Services)::
@@ -43,11 +43,11 @@ Veronica is a staff member in International Student Services, who coordinates tr
 
 ===== Student Organizations
 
-Student Organizations such as clubs, societies, and associations generate much of the activity that makes campus life vibrant. At the moment, they must balance between multiple systems to promote events, which creates confusion and reduces attendance. They would like something that offers them a direct connection to students, in an environment they can collectively prefer, to improve both reach and retention.
+Student Organizations such as clubs, societies, and associations generate much of the activity that makes campus life vibrant. At the moment, they must balance between multiple systems to promote xref:events[events], which creates confusion and reduces attendance. They would like something that offers them a direct connection to students, in an environment they can collectively prefer, to improve both reach and retention.
 
 [#cerise,reftext=Cerise]
 Cerise (Student Club Executive)::
-    Cerise is an upper-year engineering student, who is an executive in the university’s climbing club. Warm and creative, she enjoys designing welcoming activities for newcomers, but spends extra hours duplicating announcements across posters, group chats, and e-mails. Cerise wishes to centralize the club’s communications, so she can focus on making their events better, rather than chasing for more sign-ups to meet quota.
+    Cerise is an upper-year engineering student, who is an executive in the university’s climbing club. Warm and creative, she enjoys designing welcoming activities for newcomers, but spends extra hours duplicating announcements across posters, group chats, and e-mails. Cerise wishes to centralize the club’s communications, so she can focus on making their xref:events[events] better, rather than chasing for more sign-ups to meet quota.
 
 ===== HammerCorp Inc.
 
@@ -55,7 +55,7 @@ HammerCorp Inc. is the client that commissioned *ACME Connect* and is responsibl
 
 [#reigen,reftext=Reigen]
 Reigen::
-    Reigen is a product manager at HammerCorp Inc. overseeing *ACME Connect*. He coordinates across developers, university stakeholders, and compliance teams to ensure the product meets internal safety, usability, and scalability targets. Reigen focuses on balancing HammerCorp Inc.'s business needs with the needs of the end user and Institutions to ensure the pilot is successful enough for a full-scale launch.
+    Reigen is a product manager at HammerCorp Inc. overseeing *ACME Connect*. He coordinates across developers, xref:university[university] stakeholders, and compliance teams to ensure the product meets internal safety, usability, and scalability targets. Reigen focuses on balancing HammerCorp Inc.'s business needs with the needs of the end user and Institutions to ensure the pilot is successful enough for a full-scale launch.
 
 ==== (G.7.2) Indirect Stakeholders
 

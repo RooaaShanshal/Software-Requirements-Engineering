@@ -5,15 +5,16 @@ ifdef::env-draft[]
 TIP: _Groups of people who can affect the project or be affected by it, and other places to consider for information about the project and system. It lists stakeholders and other requirements sources. It should define stakeholders as categories of people, not individuals, even if such individuals are known at the time of writing. The main goal of chapter <<g7>> is to avoid forgetting any category of people whose input is relevant to the project. It also lists documents and other information that the project, aside from soliciting input from stakeholders, can consult for requirements information._  <<BM22>>
 endif::[]
 
-.Stakeholders for {project-title}
+.Stakeholders for ACME Connect
 [cols=".^1,2,1,1"]
 |===
 2+| Stakeholder | Persona | Category
 
-2+| Students | <<nikko>> | Direct
-.3+| Organizations | Student Associations and Clubs | <<cerise>> | Direct
-| Residence Life | <<xavier>> | Direct
+2+| Students|  <<nikko>> | Direct
+.2+| Institutional Support Staff
+| Residence Life Advisors | <<xavier>> | Direct
 | International Student Services | <<veronica>> | Direct
+1+| Student Organizations | Orientation & Campus Life Coordinators | <<cerise>> | Direct
 2+| HammerCorp Inc. | <<reigen>> | Direct
 3+| ACME Developers | Indirect
 3+| McMaster University | Indirect
@@ -23,53 +24,54 @@ endif::[]
 
 ===== Students
 
-Students are the core users of *{project-title}*, relying on to connect with peers, discover campus events, and access student services in one place. They represent a those accustomed to intuitive, mobile-first platforms, and are frustrated by unclear e-mails, bulletin boards, and outdated third-party tools. Their engagement and trust are essential for the platform to succeed.
+Students are the primary users of *ACME Connect*. They rely on the app to meet other students, discover campus events, and access student services in one centralized and mobile-friendly place. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Student's engagement will shape the long-term success of the app, so their feedback and trust are critical requirements inputs.
 
 [#nikko,reftext=Nikko]
 Nikko::
-    Nikko is a first-year life science student from a small town. Energetic and optimistic, they try every club they can, but constantly miss updates due to information scattering across channels. They crave a simple, trustworthy way to meet friends and manage commitments. *{project-title}* gives them a single, safe hub for everything they need to navigate campus life.
+    Nikko is a first-year life science student who recently moved to Hamilton from a small town. Energetic and optimistic, he joined three different clubs including McMaster's Book Club, the Fencing Team, and a Design Team. However, he constantly misses updates due to information scattering across different communication methods. He wants a simple, trustworthy way to meet friends and manage commitments. *ACME Connect* gives him a single, safe hub for everything he needs to navigate campus life.
 
-===== Organizations
-
-Organizations such as student associations, residence life teams, and student services, generate much of the activity that makes campus life vibrant. At the moment, they must balance between multiple systems to promote events, which creates confusion and reduces attendance. They would like something that offers them a direct connection to students, in an environment they can collectively prefer, to improve both reach and retention.
-
-[#cerise,reftext=Cerise]
-Cerise (Student Associations and Clubs)::
-    Cerise is a upper-year engineering student, who is an executive in the university’s climbing club. Warm and creative, they enjoy designing welcoming activities for newcomers, but spend extra hours duplicating announcements across posters, group chats, and e-mails. They wish to centralize their club’s communications, so they can focus on making their events better, rather than chasing for more sign-ups to meet quota.
+===== Institutional Support Staff
+Institutional Support Staff such as Residence Life Advisors and International Student Services are key components students' university life. Through *ACME Connect*, these staff can reach all students to promote events such as career fairs, scholarship opportunities, and residence activities. The app also allows them to track engagement metrics which subsequently gives them the ability to identify which events/programs students need most. Their involvement ensures that the app aligns with the university's expectations of how students can engage with the support systems provided to them.
 
 [#xavier,reftext=Xavier]
-Xavier (Residence Life)::
-    Xavier is a third-year student working as a residence advisor for first-year dorms. They organize weekly floor activities, handle conflict resolution, and post safety updates. They want a protected digital space where residents can easily RSVP to events, access emergency contacts, and feel part of a connected living community.
+Xavier (Residence Life Advisor)::
+Xavier is a third-year student working as a residence advisor for first-year dorms. He organizes weekly floor activities, handles conflict resolution, and posts safety updates. He currently reaches out to residents through the university's e-mail system, but his messages are overlooked because they get buried by the many other e-mails that students receive. He wants a protected digital space where residents can easily RSVP to events, access emergency contacts, and feel part of a connected living community.
 
 [#veronica,reftext=Veronica]
 Veronica (International Student Services)::
-    Veronica is a staff member in International Student Services, who coordinates transition programs, provides immigration advising, and runs workshops. They currently send bulk e-mails and post on bulletin boards, but get little responses. They want a platform where international students can easily find curated resources in their preferred language, as well as a mode of connecting students of similar backgrounds.
+Veronica is a staff member in International Student Services, who coordinates transition programs, provides immigration advising, and runs workshops. She currently sends bulk e-mails and post on bulletin boards, but gets little responses. Veronica wants a platform where international students can easily find curated resources in their preferred language, as well as a mode of connecting students of similar backgrounds.
+
+===== Student Organizations
+
+Student Organizations such as clubs, societies, and associations generate much of the activity that makes campus life vibrant. At the moment, they must balance between multiple systems to promote events, which creates confusion and reduces attendance. They would like something that offers them a direct connection to students, in an environment they can collectively prefer, to improve both reach and retention.
+
+[#cerise,reftext=Cerise]
+Cerise (Student Club Executive)::
+    Cerise is an upper-year engineering student, who is an executive in the university’s climbing club. Warm and creative, she enjoys designing welcoming activities for newcomers, but spends extra hours duplicating announcements across posters, group chats, and e-mails. Cerise wishes to centralize the club’s communications, so she can focus on making their events better, rather than chasing for more sign-ups to meet quota.
 
 ===== HammerCorp Inc.
 
-HammerCorp Inc. is the client that commissioned *{project-title}* and is responsible for the vision, funding, and milestones. Its goal is to have a flagship product that closes the gap between students and what universities offer in extra-curriculars and services, proving its value at McMaster University before scaling to other academic institutions.
+HammerCorp Inc. is the client that commissioned *ACME Connect* and is responsible for the vision, funding, and milestones. Its goal is to have a flagship product that closes the gap between students and what universities offer in extracurriculars and services, proving its value at McMaster University before scaling to other academic institutions. Input from HammerCorp Inc ensures the app meets business and technical expectations.
 
 [#reigen,reftext=Reigen]
 Reigen::
-    Reigen is a product manager at HammerCorp Inc. overseeing *{project-title}*. They coordinate between developers, university stakeholders, and compliance teams. Their focus is ensuring the product meets internal safety, usability, and scalability targets, before rolling out to other academic institutions.
+    Reigen is a product manager at HammerCorp Inc. overseeing *ACME Connect*. He coordinates across developers, university stakeholders, and compliance teams to ensure the product meets internal safety, usability, and scalability targets. Reigen focuses on balancing HammerCorp Inc.'s business needs with the needs of the end user and Institutions to ensure the pilot is successful enough for a full-scale launch.
 
 ==== (G.7.2) Indirect Stakeholders
 
-- **ACME Developers:** The internal development team designs, builds, and maintains *{project-title}*. Their implementation decisions directly affect performance, security, and usability. They must ensure the app remains reliable during spikes in usage, and compliant with privacy regulations, so that it is able to earn its users' and supported organizations' trust -- hence, proving its importance towards the academic institution it is built for.
+- **ACME Developers:** The internal development team designs, builds, and maintains *ACME Connect*. Their implementation decisions directly affect performance, security, and usability. They must ensure the app remains reliable during spikes in usage, and compliant with privacy regulations, so that it is able to earn its users' and supported organizations' trust -- hence, proving its importance towards the academic institution it is built for.
 
--**McMaster University:** McMaster University provides access to its student population and its internal processes for the pilot launch. Its feedback and usage patterns will shape future iterations, and determine whether the platform is able to simplify student life in a safe environment, as intended.
+- **McMaster University:** McMaster University provides access to its student population and its internal processes for the pilot launch. Its feedback and usage patterns will shape future iterations, and determine whether the platform is able to simplify student life in a safe environment, as intended.
 
 ==== (G.7.3) Requirements Sources
 
 * **Personal Information Protection and Electronic Documents Act (PIPEDA):** Canadian privacy law governing how personal data is collected and processed. Compliance is essential for protecting student trust and avoiding regulatory penalties.
 ** https://laws-lois.justice.gc.ca/eng/acts/p-8.6/
 
-* **Mobile Application Guidelines:** Specific rules that define privacy disclosures, security requirements, and performance standards for applications. Following these guidelines ensures *{project-title}* can be published, updated, and maintained.
+* **Mobile Application Guidelines:** Specific rules that define privacy disclosures, security requirements, and performance standards for applications. Following these guidelines ensures *ACME Connect* can be published, updated, and maintained.
 ** Apple App Store: https://developer.apple.com/app-store/review/guidelines/
 ** Google Play Store: https://support.google.com/googleplay/android-developer/topic/9858052
-
-* **Web Content Accessibility Guidelines (WCAG) 2.2:** Covers recommendations for making web content accessible. Following these guidelines make content accessible and more usable to a wide range of people.
-** https://www.w3.org/TR/WCAG22/
+** Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/WCAG22/
 
 * **McMaster University Policies:** Internal policies governing how student safety and communications are managed on campus. Aligning with these policies guarantees it supports, rather than conflicts with, existing institutional practices.
 ** Code of Student Rights and Responsibilities: https://secretariat.mcmaster.ca/app/uploads/Code-of-Student-Rights-and-Responsibilities.pdf

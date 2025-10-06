@@ -5,4 +5,10 @@ ifdef::env-draft[]
 TIP: _Properties of the environment that the system's operation must preserve, i.e., properties of the environment that operations of the system may assume to hold when they start, and must maintain._  <<BM22>>
 endif::[]
 
-{emptysec}
+Some invariants of the ACME Connect App include:
+
+* **Access to Mobile Device:** ACME Connect will assume that all users have access to a mobile or internet-connected device that allows them to use the app. This ensures users receive updates from the university, student organizations, or other users.
+
+* **Accurate Data from Institutions:** ACME Connect will assume that all student data provided by the university for the purposes of user-verification is accurate and up-to-date. This ensures coordination of student schedules, student services, and functioning of safety protocols.
+
+* **Minimum Network Availability:** ACME Connect is designed to operate during congested network conditions to accommodate busy university campuses. That said, the app will assume that the university will provide at least intermittent wi-fi connectivity to fulfill minimal functions such as notifications and event updates.

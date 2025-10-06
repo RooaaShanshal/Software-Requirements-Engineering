@@ -6,10 +6,10 @@
 |===
 |Section | Version | Lead | Delivered | Reviewer | Approved 
 
-| **<<e1>>** | Milestone #1 | <<rs>> | 05-10-2025 |  |
+| **<<e1>>** | Milestone #1 | <<rs>> | 05-10-2025 | <<tp>> |
 | **<<e2>>** |  |  |  |  |
 | **<<e3>>** |  |  |  |  |
 | **<<e4>>** |  |  |  |  |
-| **<<e5>>** | Milestone #1 | <<rs>> | 05-10-2025 |  |
-| **<<e6>>** | Milestone #1 | <<rs>> | 05-10-2025 |  |
+| **<<e5>>** | Milestone #1 | <<rs>> | 05-10-2025 | <<tp>> |
+| **<<e6>>** | Milestone #1 | <<rs>> | 05-10-2025 | <<tp>> |
 |===

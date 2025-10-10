@@ -1,9 +1,10 @@
 [discrete]
 === Control Information
 
-[cols="^1,^1,^1,2,^1,2"]
+.{project-title} -- Versioning Information -- Project Book
+[cols="^1,^2,^1,^2,^1,^2"]
 |===
-|Section | Version | Lead | Delivered | Reviewer | Approved 
+| Section | Version | Lead | Delivered on | Reviewer | Approved on
 
 | **<<p1>>** | | | | |
 | **<<p2>>** | | | | |
@@ -11,5 +12,5 @@
 | **<<p4>>** | | | | |
 | **<<p5>>** | | | | |
 | **<<p6>>** | Milestone #1 | <<em>> | 02-10-2025 | <<rs>> | 05-10-2025
-| **<<p7>>** | | | | |
+| **<<p7>>** | Milestone #1 | <<tp>> | 10-10-2025 | |
 |===

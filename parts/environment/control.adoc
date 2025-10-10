@@ -2,9 +2,9 @@
 === Control Information
 
 .{project-title} -- Versioning Information -- Environment Book
-[cols="^1,^1,^2,^2,^2,^2"]
+[cols="^1,^2,^1,^2,^1,^2"]
 |===
-| Section | Version | Lead | Delivered | Reviewer | Approved 
+| Section | Version | Lead | Delivered on | Reviewer | Approved on
 
 | **<<e1>>** | Milestone #1 | <<rs>> | 05-10-2025 | <<tp>> | 10-10-2025
 | **<<e2>>** |  |  |  |  |

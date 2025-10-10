@@ -5,4 +5,24 @@ ifdef::env-draft[]
 TIP: _Initially, description of what the requirements process will be; later, report on its steps. It starts out as a plan for conducting the requirements elicitation process, but is meant to be updated as part of that process so that it includes the key lessons of elicitation._  <<BM22>>
 endif::[]
 
-{emptysec}
+To involve the direct stakeholders identified in <<g7>>, interviews will be held with each stakeholder.
+
+* Student (<<nikko>>):
+** Type of interview: *Open*. The objective is to understand how students currently manage club communications, and what they find helpful or frustrating. Open interviews would allow for feedback from students navigating multiple commitments.
+** Question: _"Can you list the ways you currently find out about club events or meetings, and what you like and dislike about them?"_. This question is designed to identify existing communication channels, and uncover gaps *ACME Connect* could fill.
+
+* Residence Life Advisor (<<xavier>>):
+** Type of interview: *Closed*. The objective is to validate communication and engagement needs for residence programming. A closed format would ensure gathering of structured data from someone with operational responsibilities.
+** Question: _"What are the top 5 reasons students do not attend residence events, based on your experience?"_. This question helps identify barriers to participation, and informs how *ACME Connect* can improve attendance and outreach. This question builds on the assumption that current outreach methods are inadequate.
+
+* International Student Services, Staff Member (<<veronica>>):
+** Type of interview: *Closed*. The objective is to gather needs for supporting international students through curated resources. A closed format would help determine recurring patterns.
+** Question: _"Could you list 5 resources or services that international students most often ask for during their first year?"_. This question helps prioritize what should be featured or highlighted in the app for international students.
+
+* Student Club Executive (<<cerise>>):
+** Type of interview: *Open*. The objective is to gather experiential feedback related to club communication and engagement from someone involved in student-led event planning. An open format would allow the interviewee to elaborate on their challenges without constraints.
+** Question: _“What are some things you wish students could do more easily when signing up for events?”_. This question allows the interviewee to share practical frustrations or ideas without needing to quantify them.This question is designed to uncover frustrations with the current event registration process. It helps inform how *ACME Connect* can streamline sign-ups and improve user experience.
+
+* HammerCorp Inc., Product Manager (<<reigen>>):
+** Type of interview: *Open*. The objective is to understand the strategic goals and expectations for *ACME Connect*. Open interviews would allow for discussion around success metrics, scalability, and business priorities.
+** Question: _"From your perspective, what would make the pilot launch of ACME Connect a clear success?"_. This question allows the interviewee to share their priorities and expectations in their own words, helping align development goals with business outcomes. This question assumes there exist internal success metrics that may not be fully documented, and seeks to surface them.

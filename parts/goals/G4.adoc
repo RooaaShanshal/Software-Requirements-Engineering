@@ -32,17 +32,17 @@ The high level non-functional requirements for this system include:
 [[NFR42, Compliance with McMaster University Guidelines]]
 * **Compliance with McMaster University Guidelines: The application must comply with university by-laws and guidelines.** 
 
-As the application will be collecting, processing and storing user information, it must comply with PIPEDA for legal reasons. Furthermore, as the platform will be used by McMaster students and associations, it must comply with the university guidelines and by-laws to be adopted by the institution.
+In order to fulfill the functional requirements, the application will need to collect user data, monitor user interactions, and potentially collect location data. As the application will be collecting, processing and storing user information, it must comply with PIPEDA for legal reasons. Furthermore, as the platform will be used by McMaster students and associations, it must comply with the university guidelines and by-laws to be adopted by the institution.
 
 .RACI Matrix in relation to stakeholders for ACME Connect
-[cols="^2,^1,^1,^1,^1"]
+[cols="^5,^4,^4,^4,^4,^4"]
 |===
-| Requirement | Students | Organizations | HammerCorp Inc. | ACME Developers
-| **<<FR41>>** | Consulted | Consulted | Accountable | Responsible
-| **<<FR42>>** | Consulted | Consulted | Accountable | Responsible
-| **<<FR43>>** | Consulted | Informed | Accountable | Responsible
-| **<<FR44>>** | Consulted | Consulted | Accountable | Responsible
-| **<<FR45>>** | Informed | Informed | Accountable | Responsible
-| **<<NFR41>>** | Informed | Informed | Accountable | Responsible
-| **<<NFR42>>** | Informed | Consulted | Accountable | Responsible
+| Requirement | Students | Organizations & Support Staff | HammerCorp Inc. | ACME Developers | McMaster University
+| **<<FR41>>** | Consulted | Consulted | Accountable | Responsible | Informed
+| **<<FR42>>** | Consulted | Consulted | Accountable | Responsible | Informed
+| **<<FR43>>** | Consulted | Informed | Accountable | Responsible | Consulted
+| **<<FR44>>** | Consulted | Consulted | Accountable | Responsible | Consulted
+| **<<FR45>>** | Informed | Informed | Accountable | Responsible | Informed
+| **<<NFR41>>** | Informed | Informed | Accountable | Responsible | Informed
+| **<<NFR42>>** | Informed | Informed | Accountable | Responsible | Consulted
 |===

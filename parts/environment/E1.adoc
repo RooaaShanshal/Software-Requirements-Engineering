@@ -7,14 +7,12 @@ endif::[]
 
 ==== (E.1.1) Vocabulary
 
-[[students,students]] Students:: Primary users of ACME Connect. This term encompasses all types of students including undergraduate, graduate, doctoral, postgraduate, and associate students. They join events, follow organizations, and accesses needed campus resources.
+[[students,students]] Students:: Primary users of ACME Connect. This term encompasses all types of students including undergraduate, graduate, doctoral, postgraduate, and associate students. They join events, follow organizations, and access needed campus resources.
 
-[[events,Events]] Events:: Scheduled activities attended by xref:students[students] including, but not limited to, club meetings, workshops, and student socials. Events are defined organizers and include details like time and location.
+[[events,Events]] Events:: Scheduled activities attended by xref:students[students] including, but not limited to, club meetings, workshops, and student socials. Events are defined organizers, and include details like time and location.
 
-[[student-organizations,student organizations]] Student Organizations:: Student-run groups that focus on different interests/activities such as academics, professional clubs, cultural groups, sports clubs, and student governments. They organize events, promote them, and make announcements to communicate with students.
+[[student-organizations,student organizations]] Student Organizations:: Student-run groups that focus on different interests and activities, such as academics, professional clubs, cultural groups, sports clubs, and student governments. They organize events, promote them, and make announcements to communicate with students.
 
 [[university,university]] University:: A term to reference the administrative group within a post-secondary institution that is responsible for purchasing ACME Connect. They oversee the deployment of the app within their institution, manage system data, and track student engagement.
 
 [[engage-metrics,engagement metrics]] Engagement Metrics:: A measure that quantitatively assesses student participation in events and interactions with posts.
-
-

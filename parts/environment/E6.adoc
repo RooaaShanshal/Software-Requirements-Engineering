@@ -11,4 +11,4 @@ Some invariants of the ACME Connect App include:
 
 * **Accurate Data from Institutions:** ACME Connect will assume that all student data provided by the university for the purposes of user-verification is accurate and up-to-date. This ensures coordination of student schedules, student services, and functioning of safety protocols.
 
-* **Minimum Network Availability:** ACME Connect is designed to operate during congested network conditions to accommodate busy university campuses. That said, the app will assume that the university will provide at least intermittent wi-fi connectivity to fulfill minimal functions such as notifications and event updates.
+* **Minimum Network Availability:** ACME Connect is designed to operate during congested network conditions to accommodate busy university campuses. That said, the app will assume that the university will provide at least intermittent wi-fi connectivity to fulfill minimal functions, such as notifications and event updates.

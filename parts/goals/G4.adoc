@@ -8,21 +8,21 @@ endif::[]
 At a high level, the primary functional requirements for ACME Connect are as follows, in no particular order:
 
 [[FR41, Interest-Based Student Matching]]
-* **Interest-based Student Matching.** Students should be able to connect with peers who share similar interests. This could be facilitated through the creation of interest specific channels to allow students to engage with new people that have similar experiences or interests.
+* **Interest-Based Student Matching.** Students should be able to connect with peers who share similar interests. This could be facilitated through the creation of interest specific channels to allow students to engage with new people that have similar experiences or interests.
 
 [[FR42, Campus Event Integration]]
-* **Campus Event Integration.** Campus groups, including student associations, clubs, and residence life teams should be able to engage new members and promote xref:events[events] using the application. This might mean the ability to create dedicated channels for each organization, or providing a shared space for announcements and outreach.
+* **Campus Event Integration.** Campus groups, including student associations, clubs, and residence life teams, should be able to engage new members and promote xref:events[events] using the application. This might mean the ability to create dedicated channels for each organization, or providing a shared space for announcements and outreach.
 
 [[FR43, In-Person Meeting Support]]
-* **In-Person Meeting Support.** To ensure safe in-person interactions, the system should proactively safeguard students by using identity verification and enforcing community guidelines. Additional support can be provided with tools such as location-tracking, and check-in features.
+* **In-Person Meeting Support.** To ensure safe in-person interactions, the system should proactively safeguard students by using identity verification, and enforcing community guidelines. Additional support can be provided with tools such as location-tracking, and check-in features.
 
 [[FR44, Community Moderation and Safeguarding]]
-* **Community Moderation and Safeguarding.** The system should monitor communication for harassment, bullying and general misconduct that goes against the community guidelines. AI-driven safeguards, including natural language processing, can be used to flag potentially harmful messages and detect suspicious behaviour.
+* **Community Moderation and Safeguarding.** The system should monitor communication for harassment, bullying, and general misconduct that goes against the community guidelines. AI-driven safeguards, including natural language processing, can be used to flag potentially harmful messages, and detect suspicious behaviour.
 
 [[FR45, Device Compatibility]]
-* **Device Compatibility.** The client wants this application to be available to as many students as possible. As such, it should be available in the most commonly used platforms, including iOS, Android and web browsers.
+* **Device Compatibility.** The client wants this application to be available to as many students as possible. As such, it should be available in the most commonly used platforms, including iOS, Android, and web browsers.
 
-The two most important functional requirements would be campus event integration and community moderation and safeguarding. Campus event integration is integral to the purpose of this application. This function will drive user engagement by giving students a way to find clubs and associations that fit their interests and find support from residence life teams and campus resources. By integrating with campus groups the platform is positioned to become an essential part of student life. As for community moderation and safeguarding, it is important students feel safe using the platform. Moderating will protect students and allow users to put trust in the application, which will encourage more institutions to adopt the platform.
+The two most important functional requirements would be **campus event integration**, and **community moderation and safeguarding**. Campus event integration is integral to the purpose of this application. This function will drive user engagement by giving students a way to find clubs and associations that fit their interests, and find support from residence life teams and campus resources. By integrating with campus groups, the platform is positioned to become an essential part of student life. As for community moderation and safeguarding, it is important students feel safe using the platform. Moderating will protect students, and allow users to put trust in the application, which will encourage more institutions to adopt the platform.
 
 The high level non-functional requirements for this system include:
 
@@ -32,15 +32,15 @@ The high level non-functional requirements for this system include:
 [[NFR42, Compliance with McMaster University Guidelines]]
 * **Compliance with McMaster University Guidelines: The application must comply with university by-laws and guidelines.** 
 
-Since the application will be collecting, processing and storing user information it must comply with PIPEDA for legal reasons. As for university by-laws and guidelines, since the platform will be used by McMaster students and associations it must comply with the university guidelines and by-laws to be adopted by the institution.
+As the application will be collecting, processing and storing user information, it must comply with PIPEDA for legal reasons. Furthermore, as the platform will be used by McMaster students and associations, it must comply with the university guidelines and by-laws to be adopted by the institution.
 
 .RACI Matrix in relation to stakeholders for ACME Connect
 [cols="^2,^1,^1,^1,^1"]
 |===
-|Requirement | Students | Organizations | HammerCorp Inc. | ACME Developers
+| Requirement | Students | Organizations | HammerCorp Inc. | ACME Developers
 | **<<FR41>>** | Consulted | Consulted | Accountable | Responsible
 | **<<FR42>>** | Consulted | Consulted | Accountable | Responsible
-| **<<FR43>>** | Consulted | Informed | Accoutable | Responsible
+| **<<FR43>>** | Consulted | Informed | Accountable | Responsible
 | **<<FR44>>** | Consulted | Consulted | Accountable | Responsible
 | **<<FR45>>** | Informed | Informed | Accountable | Responsible
 | **<<NFR41>>** | Informed | Informed | Accountable | Responsible

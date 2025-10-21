@@ -1,0 +1,20 @@
+[discrete]
+=== Control Information
+
+.ACME Connect -- Versioning Information -- Feedback
+[cols="^1,^1,^1,^1,^1"]
+|===
+| Section | Version | Feedback Received on | Lead | Delivered on
+
+| **<<g1>>** | Milestone #1 | 21-10-2025 | <<rs>> |
+| **<<g2>>** | Milestone #1 | 21-10-2025 | <<rs>> |
+| **<<g3>>** | Milestone #1 | 21-10-2025 | <<rs>> |
+| **<<g4>>** | Milestone #1 | 21-10-2025 | <<em>> |
+| **<<g7>>** | Milestone #1 | 21-10-2025 | <<tp>> |
+| **<<e1>>** | Milestone #1 | 21-10-2025 | <<rs>> |
+| **<<e5>>** | Milestone #1 | 21-10-2025 | <<rs>> |
+| **<<e6>>** | Milestone #1 | 21-10-2025 | <<rs>> |
+| **<<p6>>** | Milestone #1 | 21-10-2025 | <<em>> |
+| **<<p7>>** | Milestone #1 | 21-10-2025 | <<tp>> |
+
+|===

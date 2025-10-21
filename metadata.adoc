@@ -4,4 +4,4 @@ Emily McElheran <mcelhere@mcmaster.ca>; Rooaa Shanshal <shanshar@mcmaster.ca>; T
 :course-term: Fall
 :revnumber: 1
 :milestone: 1
-:env-draft: // Comment this variable to disable draft mode
+//:env-draft: // Comment this variable to disable draft mode

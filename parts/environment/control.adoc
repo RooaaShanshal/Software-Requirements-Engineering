@@ -1,7 +1,7 @@
 [discrete]
 === Control Information
 
-.{project-title} -- Versioning Information -- Environment Book
+.ACME Connect -- Versioning Information -- Environment Book
 [cols="^1,^2,^1,^2,^1,^2"]
 |===
 | Section | Version | Lead | Delivered on | Reviewer | Approved on

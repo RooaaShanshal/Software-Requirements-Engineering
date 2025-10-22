@@ -27,12 +27,12 @@ The two most important functional requirements would be **campus event integrati
 The high level non-functional requirements for this system include:
 
 [[NFR41, Compliance with Privacy Laws]]
-* **Compliance with Privacy Laws: The application must comply with privacy laws, specifically the Personal Information Protection and Electronic Documents Act (PIPEDA).** 
+* **Compliance with Privacy Laws.** The application must comply with privacy laws, specifically the Personal Information Protection and Electronic Documents Act (PIPEDA). PIPEDA outlines how organizations can collect, use, and disclose personal information in Canada.
 
 [[NFR42, Compliance with McMaster University Guidelines]]
-* **Compliance with McMaster University Guidelines: The application must comply with university by-laws and guidelines.** 
+* **Compliance with McMaster University Guidelines.** The application must comply with university by-laws and guidelines. This will include both university by-laws, and faculty specific by-laws. In terms of guidelines, in particular, it will be important for the application to adhere to the Code of Student Rights and Responsibilities, the Discrimination and Harassment Policy, and the Inclusive Communication guidelines.
 
-In order to fulfill the functional requirements, the application will need to collect user data, monitor user interactions, and potentially collect location data. As the application will be collecting, processing and storing user information, it must comply with PIPEDA for legal reasons. Furthermore, as the platform will be used by McMaster students and associations, it must comply with the university guidelines and by-laws to be adopted by the institution.
+In order to fulfill the functional requirements, the application will need to collect user data, monitor user interactions, and potentially collect location data. As the application will be collecting, processing and storing user information, it must comply with PIPEDA for legal reasons. Furthermore, as the platform will be used by McMaster students and associations, it must comply with the university guidelines and by-laws to be adopted by the institution. These guidelines are also designed to protect students, and as such following university guidelines will help to create an inclusive environment that is safe for all students, which is one of the primary goals of the application. 
 
 .RACI Matrix in relation to stakeholders for ACME Connect
 [cols="^5,^4,^4,^4,^4,^4"]
@@ -42,7 +42,7 @@ In order to fulfill the functional requirements, the application will need to co
 | **<<FR42>>** | Consulted | Consulted | Accountable | Responsible | Informed
 | **<<FR43>>** | Consulted | Informed | Accountable | Responsible | Consulted
 | **<<FR44>>** | Consulted | Consulted | Accountable | Responsible | Consulted
-| **<<FR45>>** | Informed | Informed | Accountable | Responsible | Informed
+| **<<FR45>>** | Consulted | Informed | Accountable | Responsible | Informed
 | **<<NFR41>>** | Informed | Informed | Accountable | Responsible | Informed
 | **<<NFR42>>** | Informed | Informed | Accountable | Responsible | Consulted
 |===

@@ -53,5 +53,5 @@
 
 *Feedback Implementation Plan*
 
-ADD
+The first round of feedback was received on 21/10/2025. Team members took on sections they were responsible for drafting in milestone 1, distilled this feedback, and implemented changes as needed to improve the quality of work. Based on the grading provided, the team delivered a high quality submission, so minimal changes were needed.
 

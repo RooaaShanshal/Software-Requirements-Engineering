@@ -9,7 +9,6 @@ ACME Connect aims to enhance student life for incoming and current students by p
 
 Beyond daily interactions with the app by students, organizations, and staff, ACME Connect provides benefits to the university and HammerCorp Inc. For the pilot University, McMaster University, the system strengthens student retention and happiness by creating a strong virtual and physical community, and improving access to essential resources. An AI-driven moderation tool, supported by a team of moderators, protects students from harassment or misconduct which ultimately creates a safe and welcoming environment for them to meet peers and participate in events. For HammerCorp Inc., the success of the platform creates an opportunity to expand its reach to other universities and enhancing their ability to connect students with campus life. A successful pilot at McMaster University will also demonstrate trustworthiness by upholding various privacy and safety regulations while delivering an intuitive, engaging app that provides the benefits and standards of existing social media apps used by students and staff. These benefits have the potential to transform how institutions support student engagement and cultivate campus communities.
 
-:imagesdir: parts/goals
-image::ACMEConnect_G3_V4.png[Goal Model Diagram, width=800, align=center]
+.Goal Model for ACME Connect!
+image::models/ACMEConnect_G3_V4.png[Goal Model Diagram, width=800, align=center]
 [.text-center]
-_Figure 1. Goal Model for ACME Connect_

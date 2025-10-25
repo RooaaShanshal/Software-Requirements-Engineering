@@ -16,3 +16,10 @@ endif::[]
 [[university,university]] University:: A term to reference the administrative group within a post-secondary institution that is responsible for purchasing ACME Connect. They oversee the deployment of the app within their institution, manage system data, and track student engagement.
 
 [[engage-metrics,engagement metrics]] Engagement Metrics:: A measure that quantitatively assesses student participation in events and interactions with posts.
+
+
+==== (E.1.2) Domain Model
+.High-Level Domain Model - ACME Connect!
+image::models/domain_model.svg[scale=70%,align="center"]
+
+

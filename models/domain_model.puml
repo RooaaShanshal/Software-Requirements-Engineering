@@ -1,0 +1,80 @@
+@startuml
+
+!include ../_style/puml.style
+
+
+class User {
+    +userId
+    +firstName
+    +lastName
+} 
+
+class Student extends User {
+    -studentId
+    -program
+    -interests
+}
+
+enum StudentType {
+    Undergraduate
+    Graduate
+}
+
+class Event {
+    +eventId
+    +date
+    +time
+    +location
+}
+
+abstract class InterestGroup {
+    +interestType
+}
+
+class StudentOrganization extends User {
+    +organizationId
+}
+
+class University {
+    +universityId
+    +name
+
+}
+
+class EngagementMetric {
+
+}
+
+class Message {
+    +sender
+    +recipient
+    
+}
+
+class AiModerator {
+
+}
+
+class Report {
+
+}
+
+
+
+StudentOrganization "1" --> "0..*" Event: posts
+StudentOrganization *-- University
+
+
+AiModerator "1" --> "0..*" Message: analyzes
+
+EngagementMetric *-- Event
+
+Student o-- University
+Student "1..*" --> "0..*" InterestGroup: joins
+Student "1" --> "0..*" Message: sends
+StudentType *-- Student
+
+AiModerator "1 " --> "0..*" Report: generates
+
+
+@enduml

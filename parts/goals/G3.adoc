@@ -9,9 +9,8 @@ ACME Connect aims to enhance student life for incoming and current students by p
 
 For McMaster University, the pilot  will strengthen student happiness and retention through stronger community and improved access to resources. An AI-assisted moderation system will protect students from harassment or misconduct which ultimately creates a safe and welcoming environment for them to meet peers and participate in events. The success of this pilot will create expansion opportunities for HammerCorp Inc. by showcasing a secure, intuitive, and efficient model for supporting campus engagement across post-secondary institutions.
 
-:imagesdir: parts/goals
 [figure%keep-together, align="center"]
 .Goal Model Diagram for ACME Connect
-image::ACMEConnect_G3_V6.png[Goal Model Diagram, width=800]
+image::models/ACMEConnect_G3_V6.png[Goal Model Diagram, width=800]
 
 

@@ -6,13 +6,14 @@
 class User {
     +userId
     +name
-    +age
 } 
 
 class Student extends User {
-    -studentId
-    -program
-    -interests
+    +studentId
+    +program
+    +interests
+    +age
+
 }
 
 enum StudentType {

@@ -5,8 +5,8 @@
 
 class User {
     +userId
-    +firstName
-    +lastName
+    +name
+    +age
 } 
 
 class Student extends User {
@@ -42,7 +42,7 @@ class University {
 }
 
 class EngagementMetric {
-
+    +engagementPercentage
 }
 
 class Message {

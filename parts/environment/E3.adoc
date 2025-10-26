@@ -5,4 +5,8 @@ ifdef::env-draft[]
 TIP: _Obligations and limits imposed on the project and system by the environment. This chapter defines non-negotiable restrictions coming from the environment (business rules, physical laws, engineering decisions), which the development will have to take into account._  <<BM22>>
 endif::[]
 
-{emptysec}
+**Platform Compatibility.** The application must be compatible with both Android and iOS device platforms. To be downloaded on these devices the app must comply with Apple App Store and Google Play Store policies. This will ensure any students using a standard operating platform will have access to the application.
+
+**Accessibility Compliance.** The application must comply with WCAG 2.1, which outlines how to make content accessible to users with a range of disabilities, including vision, hearing, or speech impairments <<WCAG>>. To adhere to these guidelines, the application must offer alternate ways to interact with content, such as captions and text alternatives for images.
+
+**Data Protection Law Compliance.** The system must comply with the relevant privacy laws in Canada, specifically the application must adhere to PIPEDA. Since the application will be collecting and utilizing user data it must be in accordance with Canadian regulation in order to protect users and maintain data integrity.

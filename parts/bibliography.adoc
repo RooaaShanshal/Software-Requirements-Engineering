@@ -3,3 +3,5 @@
 
 * [[[BM22,1]]] Bertrand Meyer. _Handbook of Requirements and Business Analysis_. Springer. 2022.
 * [[[RE97,2]]] Ian Sommerville and Peter Sawyer. _Requirements Engineering: A good Practice Guide_. Wiley. 1997.
+* [[[MCPOL,3]]] McMaster University. _Student Related Policies & Resource Page_. University Secretariat. (n.d.). https://secretariat.mcmaster.ca/university-policies-procedures-guidelines/quick-link-students/
+* [[[WCAG,4]]] World Wide Web Consortium. _Web Content Accessibility Guidelines (WCAG) 2.1_. W3C Recommendation. 2025. https://www.w3.org/TR/WCAG21/

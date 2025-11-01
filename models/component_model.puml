@@ -1,0 +1,58 @@
+@startuml
+!include ../_style/puml.style
+
+actor Student
+
+component "<<external>> University IT Systems" as UIS
+component "<<external>> AI Moderator API" as AI
+
+component "Client App" as CA
+component "Account Manager" as AM
+component "Communication Manager" as CM
+component "Safety Manager" as SM
+component "Event Manager" as EM
+component "Analytics Manager" as AnM
+
+interface "Manage Account" as MA
+interface "Verify Status" as VS
+interface "Join Channel" as JC
+interface "Send Message" as SMS
+interface "Review Communication" as RC
+interface "Evaluate Behaviour" as EB
+interface "Browse Events" as BE
+interface "Report Metrics" as RM
+interface "Generate Report" as GR
+
+
+Student ..> CA
+
+CA ..> MA
+MA -- AM
+
+CA ..> JC
+JC -- CM
+
+CA ..> SMS
+SMS -- CM
+
+CM ..> RC
+RC -- SM
+
+AI ..> EB
+EB -- SM
+
+UIS ..> VS
+VS -- AM
+
+CA ..> BE
+BE -- EM
+
+CM ..> RM
+EM ..> RM
+RM -- AnM
+
+AnM -- GR
+
+
+
+@enduml

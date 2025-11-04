@@ -5,6 +5,14 @@ ifdef::env-draft[]
 TIP: _Properties of the environment that may be assumed, with the goal of facilitating the project and simplifying the system. It defines properties that are not imposed by the environment (like those in <<e3>>) but assumed to hold, as an explicit decision meant to facilitate the system's construction._  <<BM22>>
 endif::[]
 
+**ACME Connect** will make the following assumptions to support full functionality:
 
-{emptysec}
+* **User Device Capability:**
+We assume that users will have device's that are capable of installing and using ACME Connect. User devices must be able to support current operating systems and is able to access Wi-Fi or data connections. This assumption allows the app to deliver features such as channel communication and be optimized for standard smartphones without having to complicate design constraints to accommodate out-dated or offline-only devices.
+
+* **Accurate Institutional Data:**
+We assume that data provided by the university for the purposes of authentication is accurate, reliable, and always kept up-to-date by the institution. This includes data such as student ID, student numbers, program associations, and residence assignments, and ensures the app's safety features work as intended.
+
+* **User Consent:**
+We assume that users will provide consent to receiving notifications and alerts, will allow the app to add scheduled events to their calendars, and that they will opt in to location sharing. This consent is key to enabling the app's safety and engagement functions which includes attendance tracking, event scheduling and reminders, and location sharing for in-person meetups.
 

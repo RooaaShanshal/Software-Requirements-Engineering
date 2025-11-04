@@ -5,4 +5,10 @@ ifdef::env-draft[]
 TIP: _Aspects that the system need not address. It states what the system will not do. This chapter addresses a key quality attribute of good requirements: the requirements must be delimited (or “scoped”). <<g6>> is not, however, the place for an analysis of risks and obstacles, which pertain to the project rather than the goals and correspondingly appears in chapter <<p6>>._  <<BM22>>
 endif::[]
 
-{emptysec}
+The following items fall outside the scope of the **ACME Connect** app:
+
+* **Will not replace personal social media use:** This app will focus on university-related social engagement, such as on-campus events and support services. It is not meant to replace existing personal forms of social media, such as media sharing apps or messaging apps that students may use with friends & family.
+
+* **Will not replace academic system:** The app will not be used for academic management purposes such as course enrollment, submitting coursework, or accessing/updating grades. Additionally, it will not serve as the official communication channel for professors to use when reaching students. Instead, teaching staff will continue to use the existing academic system for any course-related communication.
+
+* **Will not provide real-time emergency communication:** While the app provides messaging and announcement functionality, it is not designed to replace a live emergency alert system. While ACME Connect delivers reliability over high-traffic networks, emergency-alert systems must meet additional safety standards that this app does not offer. Students, staff, and organizations should rely on official university channels for real-time safety alerts and updates.

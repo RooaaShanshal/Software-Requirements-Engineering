@@ -5,4 +5,17 @@ ifdef::env-draft[]
 TIP: _List of elements of the environment that may affect or be affected by the system and project. It includes other systems to which the system must be interfaced. These components may include existing systems, particularly software systems, with which the system will interact — by using their APIs (program interfaces), or by providing APIs to them, or both. These are interfaces provided to the system from the outside world. They are distinct from both: interfaces provided by the system to the outside world (<<s3>>); and technology elements that the system's development will require (<<p5>>)._  <<BM22>>
 endif::[]
 
-{emptysec}
+The following is a list of components that interface with the **ACME Connect** system:
+
+* **University Authentication System:**
+The app will interface with the university's existing authentication system to validate users through institutional credentials. This ensures only verified students, staff, faculty, and other authorized users can access the platform, preventing unauthorized access from risking the safety of staff and students. This connection will strengthen the data privacy compliance of the app and aligns it with the institutional IT standards which eliminates the need for additional accounts or passwords.
+
+* **Scheduling Database:**
+This component refers to the system used by the user's university-affiliated account that allows them to view scheduled courses and other commitments linked to their account. Through this, the app can seamlessly integrate into the existing scheduling database to automatically display any events the user wants to participate in. This eliminates the need for users to manually keep track of commitments across multiple tools.
+
+* **GPS Location Tracking:**
+To support safe on-campus navigation for event attendance and for student meetups between peers, the app interfaces with the user's device location services. This allows for features such as location sharing with trusted contacts and real-time distance tracking to event locations. This also supports the institution in event attendance verification. These features are opt-in-based and will comply with location privacy regulations.
+
+* **AI Safety Moderator API:**
+To maintain student safety digitally, the app will interface with an AI-based safety moderator system that uses natural language processing to detect potential harassment, bullying, or misconduct within across public and private communication channels. The system will flag interactions to a team of human moderators who will review each case individually. The combination of AI and human moderation ensures that all safety is always maintained without backlogging the human moderator team.
+

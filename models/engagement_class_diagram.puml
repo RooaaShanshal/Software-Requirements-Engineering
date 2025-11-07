@@ -1,0 +1,39 @@
+@startuml
+
+!include ../_style/puml.style
+
+interface EngagementAnalytics {
+    + getMetrics(filter: MetricFilter, timeFrame: DateRange): List<EngagementMetric>
+    + generateReport(timeFrame: DateRange): EngagementReport
+}
+
+abstract class EngagementAnalyticsService implements EngagementAnalytics {
+    + generateReport(filter: MetricFilter, timeFrame: DateRange): EngagementReport
+    + getMetrics(filter: MetricFilter, timeFrame: DateRange): List<EngagementMetric>
+    - aggregateMetrics(List<EngagementMetric>): EngagementReport
+}
+
+class UserEngagement extends EngagementAnalyticsService {
+    + generateReport(filter: MetricFilter, timeFrame: DateRange): EngagementReport
+    + getMetrics(filter: MetricFilter, timeFrame: DateRange): List<EngagementMetric>
+}
+
+class EventEngagement extends EngagementAnalyticsService {
+    + generateReport(filter: MetricFilter, timeFrame: DateRange): EngagementReport
+    + getMetrics(filter: MetricFilter, timeFrame: DateRange): List<EngagementMetric>
+}
+
+
+class EngagementReport <<Domain Model>> {
+}
+
+class EngagementMetric <<Domain Model>> {
+}
+
+EngagementAnalytics --> EngagementReport
+EngagementAnalytics --> EngagementMetric
+
+EngagementReport *-- EngagementMetric
+
+
+@enduml

@@ -5,4 +5,19 @@ ifdef::env-draft[]
 TIP: _How the system makes the functionality of <<s2>> available to the rest of the world, particularly user interfaces and program interfaces (APIs). It specifies how that functionality will be made available to the rest of the world, including people (users) and other systems. These are interfaces provided by the system to the outside; the other way around, interfaces from other systems, which the system may use, are specified in <<e2>>._  <<BM22>>
 endif::[]
 
-{emptysec}
+==== (S.3.1) External Interfaces (APIs)
+
+ACME Connect will provide an external API, EngagementAnalytics, to allow users to view engagement metrics and generate reports based on these metrics. This API can be used by HammerCorp executives to monitor engagement with app and see usage rates, which will be essential while piloting the application. The API can also be used by university clubs and associations to view engagement metrics specific to their events and postings to monitor information about how many views their posts are getting and how many users have signed up for events.
+
+
+.EngagementReport External API
+image::models/engagement_class_diagram.svg[scale=70%,align="center"]
+
+
+==== (S.3.1) Interface Mock-ups
+
+.User interface for viewing engagement metrics. 
+image::models/engagement_metric_interface.png[scale=40%,align="center"]
+
+**Engagment Metrics View.** The user engagement view can be used by HammerCorp executives to monitor overall application engagement, while event engagement can be used by univeristy clubs and association to monitor engagement for their events and postings. Engagment reports can also be generated based on these metrics.
+

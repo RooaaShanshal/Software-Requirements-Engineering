@@ -43,7 +43,8 @@ class University {
 }
 
 class EngagementMetric {
-    +engagementPercentage
+    +metricName
+    +metricValue
 }
 
 class Message {

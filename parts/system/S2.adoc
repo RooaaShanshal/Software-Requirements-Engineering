@@ -5,4 +5,84 @@ ifdef::env-draft[]
 TIP: _**This is the bulk of the System book, describing elements of functionality (behaviors)**. This chapter corresponds to the traditional view of requirements as defining "**what the system does**”. It is organized as one section, S.2.n, for each of the components identified in <<s1>>, describing the corresponding behaviors (functional and non-functional properties)._  <<BM22>>
 endif::[]
 
-{emptysec}
+==== (S.2.1) Account Manager
+
+===== Functional Requirements
+
+. The system shall allow users to create an account.
+
+. The system shall allow users to update and delete their account.
+
+. The system shall verify the enrollement status of student users using University IT Systems.
+
+===== Non-Functional Requirements
+
+. The account manager shall ensure user credentials and identifying data are encrypted in compliance with PIPEDA.
+
+. The account manager shall ensure all access to user data and modification of profiles is authorized. Only authorized users should be allowed to view and modify their profiles.
+
+
+==== (S.2.2) Communication Manager
+
+===== Functional Requirements
+
+. The system shall allow students to join channels (i.e. clubs or interest groups).
+
+. The system shall support group and one-on-one messaging.
+
+. The system shall store conversation history.
+
+===== Non-Functional Requirements
+
+. The system shall support at least 15,000 concurrent users sending and receiving messages.
+
+. The system shall deliver messages in real-time, with latency of 1 second at most.
+
+
+==== (S.2.3) Safety Manager
+
+===== Functional Requirements
+
+. The system shall evaluate behaviour for misconduct using an AI Moderator.
+
+. The system shall automatically flag abusive behaviour.
+
+. The system shall notify moderators when high-risk behaviour is flagged for review.
+
+. The system shall restrict user accounts flagged for abusive behaviour until the interactions can be reviewed by a moderator.
+
+===== Non-Functional Requirements
+
+. The automated moderation system shall have a false positive rate below 5%.
+
+
+==== (S.2.4) Event Manager
+
+===== Functional Requirements
+
+. The system shall allow students to browse events that are relavent to them.
+
+. The system shall track event engagement data and report the data to the analytics manager.
+
+. The system shall allow university clubs and associations to post and manage event listings.
+
+===== Non-Functional Requirements
+
+ . The event manager shall support real-time updates with less than a 1 second delay when events are modified.
+
+
+==== (S.2.5) Analytics Manager
+
+===== Functional Requirements
+
+. The system shall collect engagement data on events, postings and user engagement during app usage sessions.
+
+. The system shall aggregate engagement data and generate summary reports.
+
+. The system shall allow filtering of engagement data by demographic, student groups, or event categories.
+
+===== Non-Functional Requirements
+
+. The analytics system must comply with PIPEDA when generating engagement reports.
+
+. The analytics system shall generate engagement reports in under 30 seconds.

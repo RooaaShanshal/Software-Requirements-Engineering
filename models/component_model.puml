@@ -22,6 +22,7 @@ interface "Evaluate Behaviour" as EB
 interface "Browse Events" as BE
 interface "Report Metrics" as RM
 interface "Generate Report" as GR
+interface "Alert Moderator" as AlMod
 
 
 Student ..> CA
@@ -52,6 +53,8 @@ EM ..> RM
 RM -- AnM
 
 AnM -- GR
+
+SM -- AlMod
 
 
 

@@ -1,12 +1,12 @@
 [discrete]
 === Control Information
 .ACME Connect -- Versioning Information -- Environment Book
-[cols="^1,^1,^1,2,^1,2"]
+[cols="^1,^2,^1,^1,^1,^1"]
 |===
 |Section | Version | Lead | Delivered | Reviewer | Approved 
 
 | **<<s1>>** | Milestone #2 | <<em>> | 01-11-2025 | |
-| **<<s2>>** | | | | |
+| **<<s2>>** | Milestone #2 | <<rs>> | 09-11-2025 | <<em>> | 09-11-2025
 | **<<s3>>** | Milestone #2 | <<em>> | 09-11-2025 | |
 | **<<s4>>** | | | | |
 | **<<s5>>** | | | | |

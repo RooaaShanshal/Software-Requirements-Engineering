@@ -6,7 +6,7 @@ TIP: _Overall structure expressed by the list of major software and, if applicab
 endif::[]
 
 [[account-manager, Account Manager]]
-* **Account Manager.** This component is responsible for manaaging user profiles. This includes registration, logon, and authentication. This component should integrate with university IT systems to verify affiliation with the university, such as student status. 
+* **Account Manager.** This component is responsible for managing user profiles. This includes registration, logon, and authentication. This component should integrate with university IT systems to verify affiliation with the university, such as student status.
 
 [[communication-manager, Communication Manager]]
 * **Communication Manager.** The communication manager component is responsible for encapsulating communication between users. This includes one-on-one messages, and communication in group channels. This system will deal with message sending, any necessary encryption and decryption, and communicates with the Safety Manager component to ensure messaging follows application guidelines.

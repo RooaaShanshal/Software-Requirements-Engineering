@@ -9,80 +9,92 @@ endif::[]
 
 ===== Functional Requirements
 
-. The system shall allow users to create an account.
+. *Account Creation/Login:* The account manager shall allow users to create an account and sign in using university email and multifactor authentication. (FR211)
 
-. The system shall allow users to update and delete their account.
+. *Profile Management:* The account manager shall allow users to update profile data and delete their account, including privacy and notification preferences. This also includes giving users the ability to update features such as their account biography, interests, and current extracurricular involvement. (FR212)
 
-. The system shall verify the enrollement status of student users using University IT Systems.
+. *Affiliation Verification:* The account manager shall verify student/staff affiliation through University IT Systems. (FR213)
+
+. *Permission Control:* The account manager shall manage role assignments (e.g., student, staff, club admin) to allocate access to protected features only to those who should have access to them. (FR214)
 
 ===== Non-Functional Requirements
 
-. The account manager shall ensure user credentials and identifying data are encrypted in compliance with PIPEDA.
+. *Security & Compliance:* The account manager shall ensure user credentials and identifying data are encrypted in compliance with PIPEDA. (NFR211)
 
-. The account manager shall ensure all access to user data and modification of profiles is authorized. Only authorized users should be allowed to view and modify their profiles.
+. *Authorization Auditability:* The account manager shall ensure all access to user data and modification of profiles is authorized through role-based access control. Only authorized users should be allowed to view and modify their profiles. (NFR212)
 
 
 ==== (S.2.2) Communication Manager
 
 ===== Functional Requirements
 
-. The system shall allow students to join channels (i.e. clubs or interest groups).
+. *Channel Membership:* The communication manager shall allow students to join and leave channels (e.g., clubs, programs, interest groups). (FR221)
 
-. The system shall support group and one-on-one messaging.
+. *Messaging Modes:* The communication manager shall support one-on-one and  group messaging. This includes messaging functionality such as including basic attachments (e.g., images, links). (FR222)
 
-. The system shall store conversation history.
+. *History Retention:* The communication manager shall store conversation history based on the user's settings (e.g., 30 days, 1 year, indefinitely). However, if a message within a conversation is flagged, the communication manager will prevent deletion until the issue is resolved. (FR223)
 
 ===== Non-Functional Requirements
 
-. The system shall support at least 15,000 concurrent users sending and receiving messages.
+. *Performance & Scale:* The communication manager shall support at least 15,000 concurrent users sending and receiving messages with a message latency of at most 1 second. (NFR221)
 
-. The system shall deliver messages in real-time, with latency of 1 second at most.
+. *Message Encryption and Privacy:* The communication manager shall ensure that direct messages are end-to-end encrypted and reliably stored so that messages aren't lost in the case a server goes down. (NFR222)
 
 
 ==== (S.2.3) Safety Manager
 
 ===== Functional Requirements
 
-. The system shall evaluate behaviour for misconduct using an AI Moderator.
+. *Automated Evaluation:* The safety manager shall evaluate message and profiles for misconduct using an AI Moderator. (FR231)
 
-. The system shall automatically flag abusive behaviour.
+. *Flagging Misconduct:* The safety manager shall automatically flag abusive behaviour, misconduct, or risky content with a severity score. Based on this score, the safety manager may warn the user or place their account on hold. (FR232)
 
-. The system shall notify moderators when high-risk behaviour is flagged for review.
+. *Moderator Escalation:* The safety manager shall notify human moderators of high-risk events by flagging the case with evidence for auditing and review. (FR233)
 
-. The system shall restrict user accounts flagged for abusive behaviour until the interactions can be reviewed by a moderator.
+. *Enforcement & Appeals:* The safety manager shall restrict user accounts flagged for abusive behaviour by muting messages, removing the account from the affected channel, or suspending their account based on severity of misconduct. The safety manager will also support users flagged for misconduct to go through an appeal workflow. (FR234)
 
 ===== Non-Functional Requirements
 
-. The automated moderation system shall have a false positive rate below 5%.
+. *Flagging Accuracy:* The safety manager's automated moderation system shall have a false-positive rate below 5% and must have a flagging latency (e.g., "safe" or "flagged") of no more than 500 ms to avoid disrupting the user experience. (NFR231)
+
+. *Moderation Specific Data Retention:* The safety manager shall only store information that is necessary for reviewing flagged behaviour (e.g., message text, timestamp, user ID), avoiding unrelated profile or device data. This information must be automatically deleted within 12 months unless an investigation is active. (NFR232)
 
 
 ==== (S.2.4) Event Manager
 
 ===== Functional Requirements
 
-. The system shall allow students to browse events that are relavent to them.
+. *Event Discovery and Following:* The event manager shall allow students to browse, search, and filter events based on their interest. Students are also able to opt in to event-specific reminders and updates. (FR241)
 
-. The system shall track event engagement data and report the data to the analytics manager.
+. *Event Creation:* The event manager shall allow authorized organizers (e.g., staff, student organization execs) to create, edit, publish, and cancel events, and manage event listings. Users will be able to assign time, location, capacity, and other tags to each event. (FR242)
 
-. The system shall allow university clubs and associations to post and manage event listings.
+. *Target Visibility:* The event manager shall match events with relevant cohorts/channels to improve visibility and engagement with the appropriate user groups. (FR243)
+
+. *Engagement Signals:* The event manager shall track event engagement data including event views, RSVPs, and attendance, and report the data to the analytics manager. (FR244)
+
+
 
 ===== Non-Functional Requirements
 
- . The event manager shall support real-time updates with less than a 1 second delay when events are modified.
+ . *Real-time Updates:* The event manager shall support real-time updates with updates propagating to subscribed users with <1s delay when events are modified. (NFR241)
+
+. *Capacity:* The event manager shall withstand at least 100,000 upcoming events (limited up to 1 year ahead). This includes large scale events, single-user appointments, or one-on-one student meetups. (NFR242)
 
 
 ==== (S.2.5) Analytics Manager
 
 ===== Functional Requirements
 
-. The system shall collect engagement data on events, postings and user engagement during app usage sessions.
+. *Engagement Data Collection:* The analytics manager shall collect user-anonymous engagement data (i.e., demographic data without specific user ID) on events, postings, messaging, and safety incidents. (FR251)
 
-. The system shall aggregate engagement data and generate summary reports.
+. *Dashboards & Reports Interface:* The analytics manager shall aggregate engagement data and generate summary reports through an engagement data interface that is visible only to authorized staff. (FR252)
 
-. The system shall allow filtering of engagement data by demographic, student groups, or event categories.
+. *Data Filtering:* The analytics manager shall support authorized staff in filtering of engagement data by demographic, student groups, or event categories to inform future event planning. (FR253)
+
+. *Engagement Detection:* The analytics manager shall analyze engagement data and flag any sudden or unexpected changes in participation. This allows authenticated users to be alerted to any potential issues with student engagement or take note of a strategy that led to significant improvements. (FR254)
 
 ===== Non-Functional Requirements
 
-. The analytics system must comply with PIPEDA when generating engagement reports.
+. *De-identifiable Engagement Reports:* The analytics manager's generated engagement reports must comply with PIPEDA and exclude any identifiable student data (e.g., specific student IDs of event attendees). (NFR251)
 
-. The analytics system shall generate engagement reports in under 30 seconds.
+. *Data Processing:* the analytics manager shall be able to process and store engagement data from up to 50,000 users and generate engagement reports in under 30 seconds. (NFR252)

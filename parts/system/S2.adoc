@@ -9,7 +9,7 @@ endif::[]
 
 ===== Functional Requirements
 
-. *Account Creation/Login:* The account manager shall allow users to create an account and sign in using university email and multifactor authentication. (FR211)
+. *Account Creation/Login:* The account manager shall allow users to create an account and sign in using their university email and multifactor authentication. (FR211)
 
 . *Profile Management:* The account manager shall allow users to update profile data and delete their account, including privacy and notification preferences. This also includes giving users the ability to update features such as their account biography, interests, and current extracurricular involvement. (FR212)
 
@@ -30,7 +30,7 @@ endif::[]
 
 . *Channel Membership:* The communication manager shall allow students to join and leave channels (e.g., clubs, programs, interest groups). (FR221)
 
-. *Messaging Modes:* The communication manager shall support one-on-one and  group messaging. This includes messaging functionality such as including basic attachments (e.g., images, links). (FR222)
+. *Messaging Modes:* The communication manager shall support one-on-one and group messaging. This includes messaging functionality such as adding basic attachments (e.g., images, links). (FR222)
 
 . *History Retention:* The communication manager shall store conversation history based on the user's settings (e.g., 30 days, 1 year, indefinitely). However, if a message within a conversation is flagged, the communication manager will prevent deletion until the issue is resolved. (FR223)
 
@@ -51,7 +51,7 @@ endif::[]
 
 . *Moderator Escalation:* The safety manager shall notify human moderators of high-risk events by flagging the case with evidence for auditing and review. (FR233)
 
-. *Enforcement & Appeals:* The safety manager shall restrict user accounts flagged for abusive behaviour by muting messages, removing the account from the affected channel, or suspending their account based on severity of misconduct. The safety manager will also support users flagged for misconduct to go through an appeal workflow. (FR234)
+. *Enforcement & Appeals:* The safety manager shall restrict user accounts flagged for abusive behaviour by muting messages, removing the account from the affected channel, or suspending their account based on severity of misconduct. The safety manager will also direct users flagged for misconduct through an appeal workflow. (FR234)
 
 ===== Non-Functional Requirements
 
@@ -64,19 +64,19 @@ endif::[]
 
 ===== Functional Requirements
 
-. *Event Discovery and Following:* The event manager shall allow students to browse, search, and filter events based on their interest. Students are also able to opt in to event-specific reminders and updates. (FR241)
+. *Event Discovery and Following:* The event manager shall allow students to browse, search, and filter events based on their interests. Students are also able to opt-in to event-specific reminders and updates. (FR241)
 
-. *Event Creation:* The event manager shall allow authorized organizers (e.g., staff, student organization execs) to create, edit, publish, and cancel events, and manage event listings. Users will be able to assign time, location, capacity, and other tags to each event. (FR242)
+. *Event Creation:* The event manager shall allow authorized organizers (e.g., staff, student organization administrators) to create, edit, publish, and cancel events. Users will be able to assign time, location, capacity, and other tags to each event. (FR242)
 
 . *Target Visibility:* The event manager shall match events with relevant cohorts/channels to improve visibility and engagement with the appropriate user groups. (FR243)
 
-. *Engagement Signals:* The event manager shall track event engagement data including event views, RSVPs, and attendance, and report the data to the analytics manager. (FR244)
+. *Event Engagement Data:* The event manager shall track event engagement data including event views, RSVPs, and attendance, and report the data to the analytics manager. (FR244)
 
 
 
 ===== Non-Functional Requirements
 
- . *Real-time Updates:* The event manager shall support real-time updates with updates propagating to subscribed users with <1s delay when events are modified. (NFR241)
+. *Real-time Updates:* The event manager shall support real-time updates, with updates propagating to subscribed users with < 1s delay when events are modified. (NFR241)
 
 . *Capacity:* The event manager shall withstand at least 100,000 upcoming events (limited up to 1 year ahead). This includes large scale events, single-user appointments, or one-on-one student meetups. (NFR242)
 
@@ -85,7 +85,7 @@ endif::[]
 
 ===== Functional Requirements
 
-. *Engagement Data Collection:* The analytics manager shall collect user-anonymous engagement data (i.e., demographic data without specific user ID) on events, postings, messaging, and safety incidents. (FR251)
+. *Engagement Data Collection:* The analytics manager shall anonymously collect user engagement data (i.e., demographic data without specific user ID) on events, postings, messaging, and safety incidents. (FR251)
 
 . *Dashboards & Reports Interface:* The analytics manager shall aggregate engagement data and generate summary reports through an engagement data interface that is visible only to authorized staff. (FR252)
 
@@ -95,6 +95,6 @@ endif::[]
 
 ===== Non-Functional Requirements
 
-. *De-identifiable Engagement Reports:* The analytics manager's generated engagement reports must comply with PIPEDA and exclude any identifiable student data (e.g., specific student IDs of event attendees). (NFR251)
+. *Anonymous Engagement Reports:* The analytics manager's generated engagement reports must comply with PIPEDA and exclude any identifiable student data (e.g., specific student IDs of event attendees). (NFR251)
 
-. *Data Processing:* the analytics manager shall be able to process and store engagement data from up to 50,000 users and generate engagement reports in under 30 seconds. (NFR252)
+. *Data Processing:* The analytics manager shall be able to process and store engagement data from up to 50,000 users and generate engagement reports in under 30 seconds. (NFR252)

@@ -7,9 +7,9 @@
 | Section | Version | Lead | Delivered on | Reviewer | Approved on
 
 | **<<e1>>** | Milestone #1 Milestone #2| <<rs>> <<em>> | 05-10-2025 07-11-2025 | <<tp>> <<rs>>| 10-10-2025 09-11-2025
-| **<<e2>>** | Milestone #2 | <<rs>> | 04-11-2025 |  |
+| **<<e2>>** | Milestone #2 | <<rs>> | 04-11-2025 | <<em>> | 09-11-2025
 | **<<e3>>** | Milestone #2 | <<em>> | 25-10-2025  | <<rs>> | 04-11-2025
-| **<<e4>>** | Milestone #2 | <<rs>> | 04-11-2025 |  |
+| **<<e4>>** | Milestone #2 | <<rs>> | 04-11-2025 | <<em>> | 09-11-2025
 | **<<e5>>** | Milestone #1 | <<rs>> | 05-10-2025 | <<tp>> | 10-10-2025
 | **<<e6>>** | Milestone #1 | <<rs>> | 05-10-2025 | <<tp>> | 10-10-2025
 |===

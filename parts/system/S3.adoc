@@ -17,7 +17,20 @@ image::models/engagement_class_diagram.svg[scale=70%,align="center"]
 ==== (S.3.1) Interface Mock-ups
 
 .User interface for viewing engagement metrics. 
-image::models/engagement_metric_interface.png[scale=40%,align="center"]
+image::models/engagement_metric_interface.png[scale=50%,align="center"]
 
 **Engagment Metrics View.** The user engagement view can be used by HammerCorp executives to monitor overall application engagement, while event engagement can be used by univeristy clubs and association to monitor engagement for their events and postings. Engagment reports can also be generated based on these metrics.
 
+.User interface for account management. 
+image::models/manage_account_interface.png[scale=50%,align="center"]
+
+**Manage Account Interface.**
+
+.User interface for browsing events. 
+image::models/browse_events_interface.png[scale=50%,align="center"]
+
+**Browse Events Interface.**
+
+image::models/message_interface.png[scale=50%,align="center"]
+
+**Channel and Messaging Interface.**

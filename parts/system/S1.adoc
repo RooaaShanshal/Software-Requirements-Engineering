@@ -6,19 +6,19 @@ TIP: _Overall structure expressed by the list of major software and, if applicab
 endif::[]
 
 [[account-manager, Account Manager]]
-* **Account Manager.** This component is responsible for managing user profiles. This includes registration, logon, and authentication. This component should integrate with university IT systems to verify affiliation with the university, such as student status.
+* **Account Manager.** This component is responsible for managing user profiles. This includes registration, login, and authentication. This component should integrate with university IT systems to verify affiliation with the university, such as student status.
 
 [[communication-manager, Communication Manager]]
 * **Communication Manager.** The communication manager component is responsible for encapsulating communication between users. This includes one-on-one messages, and communication in group channels. This system will deal with message sending, any necessary encryption and decryption, and communicates with the Safety Manager component to ensure messaging follows application guidelines.
 
 [[safety-manager, Safety Manager]]
-* **Safety Manager.** This component is responsible for ensuring a safe and respectful environment for users. It will interact with the AI moderation model to evaluate communication, and flag suspicious behaviour.
+* **Safety Manager.** This component is responsible for ensuring a safe and respectful environment for users. It integrates with an external AI moderation API to analyze messages, detect inappropriate content, and flag behaviour that violates the application guidelines. This component can issue alerts to moderators and temportarily restrict messaging access.
 
 [[event-manager, Event Manager]]
-* **Event Manager.** This component encapsulates event sharing logic. It is responsible for event creation, including collecting relevant event information, posting on the platform, and sharing the post with the correct users.
+* **Event Manager.** This component encapsulates event sharing logic, including the creation, management, and discovery of events. The event manager allows users to create event listings and define event details. The component also manages event visibility, ensuring that students see events relevant to their interests and affiliations.
 
 [[analytics-manager, Analytics Manager]]
-* **Analytics Manager.** This component is responsible for gathering <<engage-metrics>>, including event participation and message activity. This information can be used to generate reports on the engagement metrics for use by system administrators or the university.
+* **Analytics Manager.** This component is responsible for gathering <<engage-metrics>>, including metrics such as event participation, message activity, and overall user interaction levels. This information can be used to generate reports on the engagement metrics for use by system administrators or the university.
 
 .Component Model - ACME Connect!
 image::models/component_model.svg[scale=70%,align="center"]

@@ -14,23 +14,24 @@ ACME Connect will provide an external API, EngagementAnalytics, to allow users t
 image::models/engagement_class_diagram.svg[scale=70%,align="center"]
 
 
-==== (S.3.1) Interface Mock-ups
+==== (S.3.2) Interface Mock-ups
+
+**Engagment Metrics View.** The engagement metrics view provides analytics and insights into user and event engagement across the platform. HammerCorp executives can monitor overall trends in user engagement, while university clubs and associations can track participation for their events and postings. The interface also supports the generation of engagement reports based on selected metrics.
 
 .User interface for viewing engagement metrics. 
 image::models/engagement_metric_interface.png[scale=50%,align="center"]
 
-**Engagment Metrics View.** The user engagement view can be used by HammerCorp executives to monitor overall application engagement, while event engagement can be used by univeristy clubs and association to monitor engagement for their events and postings. Engagment reports can also be generated based on these metrics.
+**Manage Account Interface.** The manage account interface allows students and university associations to create, view, and modify their accounts. Students can update personal details, manage interests, and adjust preferences for notifications, privacy, and communication settings. Associations would have a slightly different view that allows users to add generic target demographic information that will apply to all their posted events (i.e. first year council events are geared toward students in their first year).
 
 .User interface for account management. 
 image::models/manage_account_interface.png[scale=50%,align="center"]
 
-**Manage Account Interface.**
+**Browse Events Interface.** The browse events interface will be used by students to discover upcoming university events. The system highlights events that match a student's interests or affiliations (i.e. clubs they are members of). Students can also browse a full list of events and apply filters to refine events by category, date, or location.
 
 .User interface for browsing events. 
 image::models/browse_events_interface.png[scale=50%,align="center"]
 
-**Browse Events Interface.**
+**Channel and Messaging Interface.** This interface supports communication amongst students and university groups. Students can exchange direct messages with other students and participate in dedicated channels for clubs, associations, and shared interests. University associations can also create and manage their own channels to facilitate group discussions and event coordination.
 
+.User interface for channels and messaging. 
 image::models/message_interface.png[scale=50%,align="center"]
-
-**Channel and Messaging Interface.**

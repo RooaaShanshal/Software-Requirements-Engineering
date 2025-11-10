@@ -1,0 +1,26 @@
+@startuml
+title ACME Connect! - Activity Diagram: Discover and RSVP to Campus Events
+
+start
+
+:Open Events section;
+:System displays personalized feed;
+:Filter events by category;
+:Select an event;
+:System shows event details;
+:Click "RSVP";
+
+if (Event full?) then (yes)
+  :Offer waitlist option;
+else (no)
+  :Select attendance method (in-person/virtual);
+  :Confirm RSVP;
+  :Add event to calendar;
+  :Send reminders;
+endif
+
+:Attend event and check-in;
+:System logs attendance;
+
+stop
+@enduml

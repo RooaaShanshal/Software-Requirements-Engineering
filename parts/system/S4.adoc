@@ -68,6 +68,10 @@ endif::[]
 * **Non-Functional Requirements**: Fast filtering and search response, real-time RSVP updates, and integration with external calendars.
 * **Justification**: This scenario is essential for student involvement in campus life. It supports the discovery and attendance of events, which are an essential part of the app’s purpose. RSVP and reminders are for improving event turnout, and for allowing organizers to track engagement and plan better future events.
 
+.Campus Event Discovery Activity Diagram
+image::models/event_activity_diagram.svg[scale=70%,align="center"]
+
+
 ==== (S.4.3) Join Interest Channels and Communicate
 * **Use Case**: <<uc4>>, <<uc3>>
 * **Context**: Students connect with peers through interest-based channels, for community and peer support.

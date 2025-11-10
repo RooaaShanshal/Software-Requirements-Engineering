@@ -36,7 +36,7 @@ endif::[]
 * **Justification**: This scenario is critical as it initiates secure access and personalization, enabling all other features.
 
 ==== (S.4.2) Discover and RSVP to Campus Events
-* **Use Case**: <<uc2>>, <<uc3>>
+* **Use Case**: <<uc3>>
 * **Context**: Students explore campus events that match their interests and confirm attendance. This feature drives engagement and helps students integrate into campus life.
 * **Primary Actor**: Student
 * **Supporting Actors**: Event Database, Calendar Service, Notification System
@@ -69,7 +69,7 @@ endif::[]
 * **Justification**: This scenario is essential for student involvement in campus life. It supports the discovery and attendance of events, which are an essential part of the app’s purpose. RSVP and reminders are for improving event turnout, and for allowing organizers to track engagement and plan better future events.
 
 ==== (S.4.3) Join Interest Channels and Communicate
-* **Use Case**: <<uc4>>, <<uc2>>
+* **Use Case**: <<uc4>>, <<uc3>>
 * **Context**: Students connect with peers through interest-based channels, for community and peer support.
 * **Primary Actor**: Student
 * **Supporting Actors**: AI Moderation System, Notification Service, Institutional Support Staff
@@ -96,7 +96,7 @@ endif::[]
 * **Justification**: This scenario is for allowing peer connections and community engagement. It supports the app’s goal of interest-based matching and safe communication, where the AI moderation ensures there is a respectful and inclusive environment.
 
 ==== (S.4.4) Create and Manage Events for Campus Groups
-* **Use Case**: <<uc5>>, <<uc2>>
+* **Use Case**: <<uc5>>, <<uc3>>
 * **Context**: Staff and student organizations create events and target them to relevant student groups.
 * **Primary Actor**: Institutional Support Staff / Student Organization Coordinator
 * **Supporting Actors**: Event Database, Notification System, Engagement Analytics Engine

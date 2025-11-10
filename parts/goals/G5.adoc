@@ -19,22 +19,22 @@ The use case diagram shows how direct stakeholders are expected to interact with
     5. Student customizes profile with interests and privacy settings.
     6. Student saves the account and is ready to use the app.
 
-* [[uc2,UC2]] *UC2: Discover Campus Events.* 
+* [[uc2, UC2]] *UC2: Moderate Safety Incidents.*
+    1. The system automatically flags messages or profiles for potential misconduct.
+    2. The flagged content is escalated to a human moderator.
+    3. The moderator reviews the evidence and decides on enforcement action.
+    4. The system applies actions (warnings, restrictions, or suspension).
+    5. Users may appeal the decision through a structured process.
 
-    1. Student navigates to the events section of the app.
-    2. Student views a personalized list of upcoming events.
-    3. Student looks through event details (time, location, and description).
-    4. Student filters events by category or interest.
-    5. Student selects an event to learn more about.
-
-* [[uc3,UC3]] *UC3: RSVP and Attend Events.* 
+* [[uc3,UC3]] *UC3: Discover and Attend Events.*
 
     1. Student navigates to the events section of the app and clicks on an event page in ACME Connect.
-    2. Student clicks RSVP and chooses form of attendance (in-person or virtual).
-    3. Student confirms RSVP and adds the event to their calendar.
-    4. Student receives reminders before the event starts.
-    5. Student checks in at the event using the app for attendance tracking.
-    6. Student completes participation and the app logs attendance.
+    2. Student views a personalized list of upcoming events.
+    3. Student clicks RSVP and chooses form of attendance (in-person or virtual).
+    4. Student confirms RSVP and adds the event to their calendar.
+    5. Student receives reminders before the event starts.
+    6. Student checks in at the event using the app for attendance tracking.
+    7. Student completes participation and the app logs attendance.
 
 * [[uc4,UC4]] *UC4: Join Interest Channels and Communicate.* 
 

@@ -8,40 +8,55 @@ endif::[]
 .High Level use cases diagram
 image::models/use_case.svg[scale=70%,align="center"]
 
-* **UC1: Create Account** [[UC1]]
-    . The user opens ACME Connect! and selects “Sign-up.”
-    . The system verifies the user’s university affiliation and sets their role.
-    . The user personalizes their profile and sets privacy preferences.
-    . The system checks the profile for compliance and saves it securely.
-    . The user logs in and can now access personalized features and channels.
-* **UC2: Channel Messaging** [[UC2]]
-    . The student logs into the app and joins an academic or interest-based channel.
-    . The system connects the student with other verified users in that channel.
-    . The student sends a message or media post to the group.
-    . The system evaluates the message for misconduct and delivers it.
-    . The student and peers exchange messages in real-time.
-    . The conversation history is securely stored based on user settings.
-* **UC3: Host and Attend Events** [[UC3]]
-    . A club representative creates a new event with relevant details.
-    . The system validates and shares the event with targeted audiences.
-    . Students browse and RSVP for upcoming events of interest.
-    . The system provides real-time updates and reminders.
-    . During and after the event, engagement data is collected for analysis.
-* **UC4: Moderate Safety Incidents** [[UC4]]
-    . The system automatically flags messages or profiles for potential misconduct.
-    . The flagged content is escalated to a human moderator.
-    . The moderator reviews the evidence and decides on enforcement action.
-    . The system applies actions (warnings, restrictions, or suspension).
-    . Users may appeal the decision through a structured process.
-* **UC5: Generate Engagement Reports** [[UC5]]
-    . The staff member logs into the Analytics Dashboard.
-    . The system retrieves aggregated event and communication data.
-    . The staff filters the data for specific demographics or cohorts.
-    . The system generates and displays engagement trends and reports.
-    . The staff exports or shares results to inform planning.
+The use case diagram shows how direct stakeholders are expected to interact with the app for the principal use cases, which are as follows:
 
+* [[uc1,UC1]] *UC1: Create and Manage Account.* 
 
+    1. Student opens ACME Connect to create an account.
+    2. Student enters university e-mail and sets a password.
+    3. Student sets up multi-factor authentication for security.
+    4. Student verifies affiliation through the university e-mail.
+    5. Student customizes profile with interests and privacy settings.
+    6. Student saves the account and is ready to use the app.
 
+* [[uc2,UC2]] *UC2: Discover Campus Events.* 
 
+    1. Student navigates to the events section of the app.
+    2. Student views a personalized list of upcoming events.
+    3. Student looks through event details (time, location, and description).
+    4. Student filters events by category or interest.
+    5. Student selects an event to learn more about.
 
+* [[uc3,UC3]] *UC3: RSVP and Attend Events.* 
 
+    1. Student navigates to the events section of the app and clicks on an event page in ACME Connect.
+    2. Student clicks RSVP and chooses form of attendance (in-person or virtual).
+    3. Student confirms RSVP and adds the event to their calendar.
+    4. Student receives reminders before the event starts.
+    5. Student checks in at the event using the app for attendance tracking.
+    6. Student completes participation and the app logs attendance.
+
+* [[uc4,UC4]] *UC4: Join Interest Channels and Communicate.* 
+
+    1. Staff/coordinator logs into ACME Connect with administrative credentials and navigates to the announcements section.
+    2. Staff/coordinator creates new announcement by providing a description or linking to a specific event.
+    3. Staff/coordinator publishes the announcement to relevant channels.
+    4. Students receive notifications and can interact with the post.
+    5. App tracks engagement for reporting.
+
+* [[uc5,UC5]] *UC5: Create and Manage Events.* 
+
+    1. Staff/coordinator logs into ACME Connect with administrative credentials and navigates to the events section.
+    2. Staff/coordinator enters event details (time, location, and description).
+    3. Staff/coordinator sets visibility rules to target relevant student groups.
+    4. Staff/coordinator publishes the event.
+    5. Students receive notifications and can interact with the event listing.
+
+* [[uc6,UC6]] *UC6: Access Student Services and Resources.*
+
+    1. Student navigates to the student services section of the app.
+    2. Student views categorized resources.
+    3. Student selects a service to view its details (description and contact information).
+    4. Student is directed on specific method on booking appointments or accessing forms.
+    5. Student confirms booking or receives next steps for the service.
+    6. Student completes the process and the app logs service usage.

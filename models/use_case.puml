@@ -1,86 +1,53 @@
 @startuml
 
 !include ../_style/puml.style
-  
+
 left to right direction
 
-' --- Actors ---
-actor User as user
-actor Student as student
-actor "Club/Org Organizer" as organizer
-actor "Support Staff" as staff
-actor Moderator as moderator
-actor "Analytics Admin" as analyst
-actor "University IT Systems\n<<external>>" as uis
-actor "AI Moderator API\n<<external>>" as aim
+actor :Student: as S
+actor :Institutional Support Staff: as I
+actor :Residence Life Advisor: as R
+actor :International Student Services: as IS
+actor :Orientation & Campus Life Coordinator: as O
+actor :Client: as C
 
-rectangle "ACME Connect System" as System {
+IS --|> I
+R --|> I
 
-  ' Account/Identity
-  (Create Account) as UC_Create
-  (Sign In / MFA) as UC_Login
-  (Manage Profile & Roles) as UC_Profile
-  (Verify Affiliation) as UC_Verify
-
-  'Communication/Channels
-  (Create Channels) as UC_ChannelCreate
-  (Discover & Join Channels) as UC_Join
-  (Send Direct Message) as UC_DM
-  (Post in Channel) as UC_Post
-  (Report Misconduct) as UC_Report
-
-  'Safety/Moderation
-  (Run AI Moderation) as UC_AIMod
-  (Review Flagged Content) as UC_Review
-  (Enforce Sanction) as UC_Enforce
-  (Appeal Decision) as UC_Appeal
-  (Provisional Hold During Review) as UC_Hold
-
-  'Events
-  (Create / Edit Event) as UC_CreateEvent
-  (Publish Event) as UC_PublishEvent
-  (Target Audience / Cohorts) as UC_Target
-  (Browse & Filter Events) as UC_BrowseEvents
-
-  'Analytics
-  (View Engagement Dashboard) as UC_Dashboard
-  (Export Aggregated Metrics API) as UC_Export
-
+rectangle "ACME Connect! System" {
+    usecase "Create and Manage Account" as UC1
+    usecase "Discover Campus Events" as UC2
+    usecase "RSVP and Attend Events" as UC3
+    usecase "Join Interest Channels\nand Communicate" as UC4
+    usecase "Create and Manage Events" as UC5
+    usecase "Access Student Services\nand Resources" as UC6
+    usecase "Verify Identity" as SU1
+    usecase "View Notifications" as SU2
+    usecase "Rate Event" as SU3
+    usecase "Manage Event Visibility" as SU4
+    usecase "Send Direct Message" as SU5
+    usecase "Share Student Resources" as SU6
+    usecase "View Engagement Analytics" as SU7
 }
 
-' --- Actor <-> Use case associations ---
-user  --> UC_Login
-UC_Create .> UC_Login : extend
-UC_Create .> UC_Profile : include
-UC_Create --> UC_Verify : include
-UC_Verify --> uis
-user <|-- student
-user <|-- staff
-staff --> UC_ChannelCreate
-organizer --> UC_ChannelCreate
-student <|-- organizer
-user  --> UC_Join
-UC_DM .> UC_Join : extend
-user --> UC_DM
-UC_AIMod --> aim
-UC_AIMod .> UC_DM: include
-UC_AIMod --> UC_Review
-UC_Review --> UC_Hold
-UC_Post .> UC_ChannelCreate : extend
-UC_Post --> UC_PublishEvent
-UC_PublishEvent .> UC_CreateEvent : include
-UC_Export .> UC_PublishEvent : include
-UC_Dashboard .> UC_Export : extend
-UC_Dashboard --> analyst
-UC_Join --> UC_Report
-UC_Join .> UC_BrowseEvents : extend
-UC_Review --> moderator
+S --> UC1
+S --> UC2
+S --> UC3
+S --> UC4
+S --> UC6
+I --> UC5
+I --> UC6
+O --> UC5
+C --> SU7
 
-
-
-
-
-
+UC1 ..> SU1 : <<include>>
+UC2 ..> SU2 : <<include>>
+UC5 ..> SU4 : <<include>>
+UC5 ..> UC2 : <<include>>
+UC5 ..> SU7 : <<include>>
+UC3 ..> SU3 : <<extend>>
+UC4 ..> SU5 : <<extend>>
+UC4 ..> UC2 : <<extend>>
+UC6 ..> SU6 : <<extend>>
 
 @enduml
-  

@@ -5,4 +5,150 @@ ifdef::env-draft[]
 TIP: _Examples of interaction between the environment (or human users) and the system, expressed as user stories. Such scenarios are not by themselves a substitute for precise descriptions of functionality (<<s3>>), but provide an important complement by specifying cases that these behavior descriptions must support; they also serve as a basis for developing test cases. The scenarios most relevant for stakeholders are given in chapter <<g5>> in the Goals book, at a general level, as use cases; in contrast, <<s4>> can refer to system components and functionality (from other chapters of the System book) as well as special and erroneous cases, and introduce more specific scenarios._  <<BM22>>
 endif::[]
 
-{emptysec}
+==== (S.4.1) Create and Manage Student Account
+* **Use Case**: <<uc1>>
+* **Context**: Students must create secure accounts to access ACME Connect. This process ensures identity verification and sets up personalized preferences, forming the foundation for all other interactions.
+* **Primary Actor**: Student
+* **Supporting Actors**: University E-mail System, Authentication Service
+* **Precondition**: Student has a valid university e-mail, has internet access, has access to a mobile or web device with the app downloaded or the web version.
+* **Trigger**: Student launches ACME Connect and selects "Create Account."
+* **Main Success Scenario**
+
+    - 1. Student opens ACME Connect and selects "Create Account."
+    - 2. Student enters university e-mail and sets a password.
+    - 3. System sends verification e-mail.
+    - 4. Student verifies e-mail via link.
+    - 5. System prompts for multi-factor authentication setup.
+    - 6. Student completes MFA setup.
+    - 7. Student customizes profile with interests and privacy settings.
+    - 8. System saves account and confirms successful setup.
+
+* **Secondary Scenarios**
+
+    - 1.1. Student opens ACME Connect and selects "Returning User".
+    - 1.2. Student logs into an already existing account if not already logged in.
+    - 2.1. E-mail already registered, system prompts log in or password reset.
+    - 7.1. Student skips profile customization for completion later.
+
+* **Minimal Postcondition**: Account creation is either completed or the system provides feedback for correction.
+* **Success Postcondition**: Student account is verified, secured with multi-factor authentication (MFA), and personalized.
+* **Non-Functional Requirements**: Compliance with PIPEDA for data handling, secure password encryption and MFA implementation, cross-platform compatibility (iOS, Android, Web).
+* **Justification**: This scenario is critical as it initiates secure access and personalization, enabling all other features.
+
+==== (S.4.2) Discover and RSVP to Campus Events
+* **Use Case**: <<uc2>>, <<uc3>>
+* **Context**: Students explore campus events that match their interests and confirm attendance. This feature drives engagement and helps students integrate into campus life.
+* **Primary Actor**: Student
+* **Supporting Actors**: Event Database, Calendar Service, Notification System
+* **Precondition**: Student is logged in and has a completed profile.
+* **Trigger**: Student navigates to the events section.
+* **Main Success Scenario**
+
+    - 1. Student opens the events section.
+    - 2. System displays personalized event feed based on interests.
+    - 3. Student filters events by category.
+    - 4. Student selects an event.
+    - 5. System displays full event details.
+    - 6. Student clicks "RSVP".
+    - 7. System prompts for attendance method (in-person or virtual).
+    - 8. Student selects attendance method.
+    - 9. System confirms RSVP and adds event to the student's calendar.
+    - 10. System sends reminders before the event.
+    - 11. Student attends and checks in via the app.
+    - 12. System logs attendance.
+
+* **Secondary Scenarios**
+
+    - 2.1. Student searches for events by a keyword or date.
+    - 6.1. Student cancels RSVP, so system updates calendar and notifies organizer.
+    - 6.2. Event is full, so system offers to be wait-listed or to exit the RSVP menu.
+
+* **Minimal Postcondition**: Student views event listings or receives suggestions.
+* **Success Postcondition**: Student finds relevant events, RSVPs, and attends.
+* **Non-Functional Requirements**: Fast filtering and search response, real-time RSVP updates, and integration with external calendars.
+* **Justification**: This scenario is essential for student involvement in campus life. It supports the discovery and attendance of events, which are an essential part of the app’s purpose. RSVP and reminders are for improving event turnout, and for allowing organizers to track engagement and plan better future events.
+
+==== (S.4.3) Join Interest Channels and Communicate
+* **Use Case**: <<uc4>>, <<uc2>>
+* **Context**: Students connect with peers through interest-based channels, for community and peer support.
+* **Primary Actor**: Student
+* **Supporting Actors**: AI Moderation System, Notification Service, Institutional Support Staff
+* **Precondition**: Student is logged in and has a completed profile.
+* **Trigger**: Student navigates to the interest channels section.
+* **Main Success Scenario**
+
+    - 1. Student opens the interest channels section.
+    - 2. System displays recommended channels based on profile.
+    - 3. Student selects and joins a channel.
+    - 4. Student views recent posts and announcements made by Institutional Support Staff.
+    - 5. Student posts a message or replies to a thread.
+    - 6. AI moderation system monitors communication for guideline compliance.
+    - 7. Student receives responses and interacts with peers.
+
+* **Secondary Scenarios**
+
+    - 3.1. Student creates a new channel for a specific interest.
+    - 5.1. Message flagged by the AI moderation system, so the student receives a warning.
+
+* **Minimal Postcondition**: Student joins or interacts with a channel.
+* **Success Postcondition**: Student joins a channel and engages in moderated communication.
+* **Non-Functional Requirements**: AI-driven moderation, real-time messaging and notifications, and compliance with university communication guidelines.
+* **Justification**: This scenario is for allowing peer connections and community engagement. It supports the app’s goal of interest-based matching and safe communication, where the AI moderation ensures there is a respectful and inclusive environment.
+
+==== (S.4.4) Create and Manage Events for Campus Groups
+* **Use Case**: <<uc5>>, <<uc2>>
+* **Context**: Staff and student organizations create events and target them to relevant student groups.
+* **Primary Actor**: Institutional Support Staff / Student Organization Coordinator
+* **Supporting Actors**: Event Database, Notification System, Engagement Analytics Engine
+* **Precondition**: Staff or coordinator is logged in with administrative credentials.
+* **Trigger**: Staff selects "Create Event" in the events section.
+* **Main Success Scenario**
+
+    - 1. Staff/coordinator logs into ACME Connect.
+    - 2. Staff/coordinator navigates to events section.
+    - 3. Staff/coordinator clicks "Create Event."
+    - 4. Staff/coordinator enters event details (title, time, location, description).
+    - 5. Staff/coordinator sets visibility rules (based on categories it falls under, departments, and/or years).
+    - 6. Staff/coordinator publishes event.
+    - 7. System sends notifications to relevant students.
+    - 8. Event appears in student feeds.
+    - 9. Engagement metrics begin tracking.
+
+* **Secondary Scenarios**
+
+    - 3.1. Staff/coordinator saves event as a draft, for later editing.
+    - 4.1. Missing required fields, so the system prompts for completion.
+
+* **Minimal Postcondition**: Event is saved or feedback is provided.
+* **Success Postcondition**: Event is published and visible to targeted students.
+* **Non-Functional Requirements**: Role-based access control for event creation, notification delivery, and an analytics dashboard for engagement tracking.
+* **Justification**: This scenario allows campus groups to reach students effectively, by bringing together event creation and ensured targeted visibility. Engagement tracking helps staff/coordinators understand student needs.
+
+==== (S.4.5) Access and Book Student Services
+* **Use Case**: <<uc6>>
+* **Context**: Students need to find and use university services such as academic advising and housing support.
+* **Primary Actor**: Student
+* **Supporting Actors**: Service Providers, Booking System, Institutional Support Staff
+* **Precondition**: Student is logged in.
+* **Trigger**: Student navigates to student services section.
+* **Main Success Scenario**
+
+    - 1. Student opens the student services section.
+    - 2. System displays categorized services.
+    - 3. Student filters services by category.
+    - 4. Student selects a service.
+    - 5. System shows service details and booking options.
+    - 6. Student selects appointment time.
+    - 7. System confirms booking and sends notification.
+    - 8. Student attends appointment or accesses resource.
+    - 9. System logs service usage.
+
+* **Secondary Scenarios**
+
+    - 3.1. Student downloads forms or accesses self-help resources.
+    - 6.1. No available slots, so the system suggests alternative times or services.
+
+* **Minimal Postcondition**: Student views service details or receives feedback.
+* **Success Postcondition**: Student successfully books or accesses a service.
+* **Non-Functional Requirements**: Secure handling of personal data, compliance with PIPEDA and university guidelines, and cross-platform compatibility.
+* **Justification**: This scenario ensures students can access essential support services easily. Booking and tracking features improve service delivery.

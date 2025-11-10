@@ -8,6 +8,40 @@ endif::[]
 .High Level use cases diagram
 image::models/use_case.svg[scale=70%,align="center"]
 
-{emptysec}
+* UC1: Create Account [[UC1]]
+    . The user opens ACME Connect! and selects “Sign-up.”
+    . The system verifies the user’s university affiliation and sets their role.
+    . The user personalizes their profile and sets privacy preferences.
+    . The system checks the profile for compliance and saves it securely.
+    . The user logs in and can now access personalized features and channels.
+* UC2: Channel Messaging [[UC2]]
+    . The student logs into the app and joins an academic or interest-based channel.
+    . The system connects the student with other verified users in that channel.
+    . The student sends a message or media post to the group.
+    . The system evaluates the message for misconduct and delivers it.
+    . The student and peers exchange messages in real-time.
+    . The conversation history is securely stored based on user settings.
+* UC3: Host and Attend Events [[UC3]]
+    . A club representative creates a new event with relevant details.
+    . The system validates and shares the event with targeted audiences.
+    . Students browse and RSVP for upcoming events of interest.
+    . The system provides real-time updates and reminders.
+    . During and after the event, engagement data is collected for analysis.
+* UC4: Moderate Safety Incidents
+    . The system automatically flags messages or profiles for potential misconduct.
+    . The flagged content is escalated to a human moderator.
+    . The moderator reviews the evidence and decides on enforcement action.
+    . The system applies actions (warnings, restrictions, or suspension).
+    . Users may appeal the decision through a structured process.
+* UC5: Generate Engagement Reports
+    . The staff member logs into the Analytics Dashboard.
+    . The system retrieves aggregated event and communication data.
+    . The staff filters the data for specific demographics or cohorts.
+    . The system generates and displays engagement trends and reports.
+    . The staff exports or shares results to inform planning.
+
+
+
+
 
 

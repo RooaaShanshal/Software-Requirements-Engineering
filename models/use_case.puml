@@ -4,11 +4,83 @@
   
 left to right direction
 
-actor User as U
+' --- Actors ---
+actor User as user
+actor Student as student
+actor "Club/Org Organizer" as organizer
+actor "Support Staff" as staff
+actor Moderator as moderator
+actor "Analytics Admin" as analyst
+actor "University IT Systems\n<<external>>" as uis
+actor "AI Moderator API\n<<external>>" as aim
 
+rectangle "ACME Connect System" as System {
 
-rectangle "System" {
-  U --> (Do Something)
+  ' Account/Identity
+  (Create Account) as UC_Create
+  (Sign In / MFA) as UC_Login
+  (Manage Profile & Roles) as UC_Profile
+  (Verify Affiliation) as UC_Verify
+
+  'Communication/Channels
+  (Create Channels) as UC_ChannelCreate
+  (Discover & Join Channels) as UC_Join
+  (Send Direct Message) as UC_DM
+  (Post in Channel) as UC_Post
+  (Report Misconduct) as UC_Report
+
+  'Safety/Moderation
+  (Run AI Moderation) as UC_AIMod
+  (Review Flagged Content) as UC_Review
+  (Enforce Sanction) as UC_Enforce
+  (Appeal Decision) as UC_Appeal
+  (Provisional Hold During Review) as UC_Hold
+
+  'Events
+  (Create / Edit Event) as UC_CreateEvent
+  (Publish Event) as UC_PublishEvent
+  (Target Audience / Cohorts) as UC_Target
+  (Browse & Filter Events) as UC_BrowseEvents
+
+  'Analytics
+  (View Engagement Dashboard) as UC_Dashboard
+  (Export Aggregated Metrics API) as UC_Export
+
 }
+
+' --- Actor <-> Use case associations ---
+user  --> UC_Login
+UC_Create .> UC_Login : extend
+UC_Create .> UC_Profile : include
+UC_Create --> UC_Verify : include
+UC_Verify --> uis
+user <|-- student
+user <|-- staff
+staff --> UC_ChannelCreate
+organizer --> UC_ChannelCreate
+student <|-- organizer
+user  --> UC_Join
+UC_DM .> UC_Join : extend
+user --> UC_DM
+UC_AIMod --> aim
+UC_AIMod .> UC_DM: include
+UC_AIMod --> UC_Review
+UC_Review --> UC_Hold
+UC_Post .> UC_ChannelCreate : extend
+UC_Post --> UC_PublishEvent
+UC_PublishEvent .> UC_CreateEvent : include
+UC_Export .> UC_PublishEvent : include
+UC_Dashboard .> UC_Export : extend
+UC_Dashboard --> analyst
+UC_Join --> UC_Report
+UC_Join .> UC_BrowseEvents : extend
+UC_Review --> moderator
+
+
+
+
+
+
+
 @enduml
   

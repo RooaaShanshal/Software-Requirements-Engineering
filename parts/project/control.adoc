@@ -6,8 +6,8 @@
 |===
 | Section | Version | Lead | Delivered on | Reviewer | Approved on
 
-| **<<p1>>** | | | | |
-| **<<p2>>** | | | | |
+| **<<p1>>** | Final Deliverable | <<rs>> | 19-11-2025 | |
+| **<<p2>>** | Final Deliverable | <<rs>> | 19-11-2025 | |
 | **<<p3>>** | | | | |
 | **<<p4>>** | | | | |
 | **<<p5>>** | | | | |

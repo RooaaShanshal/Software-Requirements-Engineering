@@ -1,0 +1,49 @@
+[#a2,reftext=A.2]
+=== (A.2) Feedback Round #2
+
+**Feedback for Project - Window of Opportunity #2**
+
+.G5 - B-Tier
+- Good use of verbs and visual organization
+- Double check arrow direction (stakeholder -&gt; use case)
+- Use cases should never point to each other unless you're specifying include/exclude because a use case diagram does not show chronology/sequence of events, only actor -&gt; use case relationships
+
+.G6 - A-Tier
+- Good
+
+.E3 - A-Tier
+- Overall good, would recommend thinking even a bit further in the realm of business model/technological restrictions imposed on you
+
+.E4 - A-Tier
+- Good
+
+.E2 - B-Tier
+- Unclear whether the system pulling in user's course/commitment schedules is in scope, as it is not explicitly described in G4 and similar sections
+
+.E1 - B-Tier
+- Good font size, good use of relationships
+- Include more attributes for comprehensiveness
+
+.S1 - B-Tier
+- For full comprehensiveness, specify each ""action"" each component is responsible for in the description, such that it matches the diagram (e.g., where is ""Verify Status"", ""Manage Account"", etc.)
+
+.S3 - B-Tier
+- Is this functionality appropriate as an API for other systems, or a built-in feature for its direct users? May be worth thinking on
+- Good mock-ups
+
+.S2 - S-Tier
+- Good and concise
+
+.S6 - B-Tier
+- Great detail
+- Please link these requirements by ID link to where they were first referenced
+- Justify these requirements! Why does 1000 users matter? Why does 95% accuracy matter?
+
+.S4 - S-Tier
+- Good detail
+
+*Overall Score:* A-Tier
+
+*Feedback Implementation Plan*
+
+The first round of feedback was received on 19/11/2025. Similarly to round #1, team members took on sections they were responsible for drafting in milestone 2, distilled this feedback, and implemented changes as needed to improve the quality of work. Our main area for improvement included making sure details aligned with the previously discussed goals and scope of the project. We also needed to elaborate on our models and descriptions by making them more robust but still straightforward.

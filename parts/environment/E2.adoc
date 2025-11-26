@@ -10,8 +10,8 @@ The following is a list of components that interface with the **ACME Connect** s
 * **University Authentication System:**
 The app will interface with the university's existing authentication system to validate users through institutional credentials. This ensures only verified students, staff, faculty, and other authorized users can access the platform, preventing unauthorized access from risking the safety of staff and students. This connection will strengthen the data privacy compliance of the app and aligns it with the institutional IT standards which eliminates the need for additional accounts or passwords.
 
-* **Scheduling Database:**
-This component refers to the system used by the user's university-affiliated account that allows them to view scheduled courses and other commitments linked to their account. Through this, the app can seamlessly integrate into the existing scheduling database to automatically display any events the user wants to participate in. This eliminates the need for users to manually keep track of commitments across multiple platforms.
+* **Calendar API:**
+To allow for easy event participation and reminders, the app will interface with the user's university-affiliated account (e.g., Outlook calendar where events like class schedules can be added through the institution's website). Through this, the app can allow users to also add events to their calendar to display the events that the user wants to participate in. This eliminates the need for users to manually keep track of commitments across multiple platforms.
 
 * **GPS Location Tracking:**
 To support safe on-campus navigation for event attendance and for student meetups between peers, the app interfaces with the user's device location services. This allows for features such as location sharing with trusted contacts and real-time distance tracking to event locations. This also supports the institution in event attendance verification. These features are opt-in-based and will comply with location privacy regulations.

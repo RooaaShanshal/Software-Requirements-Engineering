@@ -50,16 +50,24 @@ class EngagementMetric {
 class Message {
     +sender
     +recipient
-    
+    +timestamp
+    +date
 }
 
 class AiModerator {
-
+    +moderatorId
+    +modelType
+    +modelVersion
 }
 
 class Report {
-
+    +List<moderationEvent>
+    +falsePositiveRate
+    +falseNegativeRate
+    +flaggedEventsCount
 }
+
+
 
 
 
@@ -77,6 +85,7 @@ Student "1" --> "0..*" Message: sends
 StudentType *-- Student
 
 AiModerator "1 " --> "0..*" Report: generates
+
 
 
 @enduml

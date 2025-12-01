@@ -77,8 +77,11 @@ endif::[]
 |===
 
 
-=== (S.5.2) Justification for Prioritization
+==== (S.5.2) Justification for Prioritization
 
 Requirements were prioritized according to MoSCoW framework, with priority levels of "Must Have", "Should Have", "Could Have", and "Won't Have". The highest priority, must have, was given to requirements that are essential to the application's core functionality, such as account creation, channel membership, event creation and discovery, as well as moderation for misconduct. The highest priority was also given to requirements relation to security and legal compliance. The next priority, should have, was given to requirements that would add significant value, but are less essential to core functionality than the must have requirements. This includes message history retention and affiliation verification, as well as performance requirements that will affect core functions, even at the piloting stage. The next priority, could have, was given to requirements which do not add significant value, but are still useful in the application. This priority level also includes requirements related to performance which are less essential during the piloting of the application, but will become important as scaling occurs. The lowest priority, won't have, are requirements that are outside of the current scope. They may be implemented at some point, but are not necessary currently.
 
-=== (S.5.3) Security Concerns
+
+==== (S.5.3) Security Concerns
+
+Security concerns play a key role the prioritization of requirements. These considerations are important to ensure the application is in compliance with regulations, and that users are protected when using the application. Requirements related to confidentiality were given a high priority level, since it is important that user information is protected; users should only have access to their own data, and any shared information should be anonymized. Data integrity is also important and should be considered high priority. Event and messaging data should be correct and reliable. Finally, while overall system availability will be important for this pilot, many of the requirements related to availability are less critical at this stage. As the application is scaled supporting access for a high number of concurrent users with minimal latency will be necessary. However, as this application is piloted with a smaller user group these requirements are less critical. As such availability requirements were given a medium level of priority. The only requirement listed that concerns availability and is considered high priority is Profile Management (<<FR212>>), as users must have access to their own data. This requirement is extremely necessary even during the piloting phase.

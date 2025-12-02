@@ -2,7 +2,10 @@
 
 include::control.adoc[]
 
+=== (A.1) Security Considerations
+include::pipeda_compliance.adoc[]
+
+=== (A.2) Milestone Feedback
 include::A1.adoc[]
 
 include::A2.adoc[]
-

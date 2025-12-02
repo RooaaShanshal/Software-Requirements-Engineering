@@ -6,6 +6,7 @@ TIP: _**This is the core of the Project book**. It details the individual tasks 
 endif::[]
 
 [cols="^1,^4,^1,^1"]
+.Business Value and Technical Effort for User Stories in Sprint 1
 |===
 | **Epic** | **User Story** | **Business Value** | **Technical Effort** 
 | <<E1,Epic 1>>| As a student, I want to create an account with my university credentials so I can access the platform securely. | 5 | 2

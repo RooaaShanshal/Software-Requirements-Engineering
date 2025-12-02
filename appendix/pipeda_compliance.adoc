@@ -1,0 +1,16 @@
+==== PIPEDA Compliance
+[cols="^1,^4"]
+.ACME Connect Consideration of PIPEDA Principles
+|===
+| **PIPEDA Principle** | **Project Consideration** 
+| Accountability |
+| Identifying purposes |
+| Consent |
+| Limiting collection |
+| Limiting use, disclosure, and retention | 
+| Accuracy |
+| Safeguards |
+| Openness |
+| Individual access |
+| Challenging compliance |
+|===

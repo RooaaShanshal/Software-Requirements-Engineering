@@ -8,9 +8,12 @@ endif::[]
 The development of ACME Connect will occur over the course of Q1 of 2026 (January - April). Each month will revolve around a specific sprint to incrementally build the application's functionality.
 
 ==== Sprint 1 - January: Account Creation, Channels, and Messaging
+[[E1,Epic 1]]
 * As a Student, I want to create an account, verify my status as a student at the University, and join channels to interact with peers and campus groups.
-* As a Student Club Executive, I want to create channels for my club so members have a shared space to communicate efficiently.
-* As a Student, I want to send and receive messages to be able to communicate with peers and participate in group discussions through channels.
+[[E2,Epic 2]] 
+* As a Student Club Executive, I want to create channels for my club so members have a shared space to communicate efficiently. 
+[[E3, Epic 3]]
+* As a Student, I want to send and receive messages to be able to communicate with peers and participate in group discussions through channels. 
 
 ==== Sprint 2 - February: Safety & AI Moderation
 * As a Student, I want any inappropriate or harmful messages to be flagged automatically to make me feel safe when using the application.

@@ -48,4 +48,6 @@ The first round of feedback was received on 21/10/2025. Team members took on sec
 
 **G4:** We considered who would be consulted for device compatibility, and determined it would be students. We also added information on the privacy guidelines and laws mentions, and linked it back to McMaster guidelines.
 
+**G7:** Updated stakeholders to better encapulate user groups, specifically, the student groups have been divided into general club members and university students. Also, an organizer group was created for residence life advisors and student club executives. The McMaster University stakeholder was specified to be the McMaster University Senate. Finally, the personas were adapted to these new groupings, and we ensured that ACME Connect was not mentioned within the user personas that do not have access to ACME Connecy.
+
 **P6:** We updated the label to be "Information Overload" to better align with our description. We also read over the grammer to ensure it was worded correctly.

@@ -50,4 +50,6 @@ The first round of feedback was received on 19/11/2025. Similarly to round #1, t
 
 **E1:** We added additional attributes to the domain model to show a more comprehensive view of the system.
 
+**S1:** We specified the actions for each of the components to ensure descriptons were consistent with the component model.
+
 **S3:** We justified why this API is appropriate as an external API (i.e. for HammerCorp execs that are not using the application directly).

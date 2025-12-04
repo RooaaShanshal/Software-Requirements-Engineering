@@ -4,50 +4,50 @@
 
 left to right direction
 
-actor :Student: as S
-actor :Institutional Support Staff: as I
-actor :Residence Life Advisor: as R
-actor :International Student Services: as IS
-actor :Orientation & Campus Life Coordinator: as O
-actor :Client: as C
+'Primary Actors
+actor User
+actor Organizer
 
-IS --|> I
-R --|> I
+'Supporting Actors
+actor Moderator as Mod
+actor "AI Moderation API" as AIMod
+actor "University IT Systems" as UniIT
 
-rectangle "ACME Connect! System" {
-    usecase "Create and Manage Account" as UC1
-    usecase "Discover Campus Events" as UC2
-    usecase "RSVP and Attend Events" as UC3
-    usecase "Join Interest Channels\nand Communicate" as UC4
-    usecase "Create and Manage Events" as UC5
-    usecase "Access Student Services\nand Resources" as UC6
-    usecase "Verify Identity" as SU1
-    usecase "View Notifications" as SU2
-    usecase "Rate Event" as SU3
-    usecase "Manage Event Visibility" as SU4
-    usecase "Send Direct Message" as SU5
-    usecase "Share Student Resources" as SU6
-    usecase "View Engagement Analytics" as SU7
+rectangle "ACME Connect System" {
+    'Primary Use Cases
+    usecase "Create & Manage Account" as UC_Account
+    usecase "Discover & Attend Events" as UC_Events
+    usecase "Join Interest Channels\n& Communicate" as UC_Channels
+    usecase "Create & Manage Events" as UC_EventMgmt
+    usecase "Access Student Services\n& Resources" as UC_Services
+    usecase "Moderate Safety Incidents" as UC_Moderation
+    
+    'Other Use Cases
+    usecase "Verify Identity" as UC_Verify
+    usecase "Report Content / Users" as UC_Report
+    usecase "AI-Assisted Moderation" as UC_AIReview
+    usecase "Publish Event" as UC_Publish
 }
 
-S --> UC1
-S --> UC2
-S --> UC3
-S --> UC4
-S --> UC6
-I --> UC5
-I --> UC6
-O --> UC5
-C --> SU7
+'Relations between primary actors
+User --> UC_Account
+User --> UC_Events
+User --> UC_Channels
+User --> UC_Services
+User --> UC_Report
+Organizer --> UC_EventMgmt
+Organizer --> UC_Channels
 
-UC1 ..> SU1 : <<include>>
-UC2 ..> SU2 : <<include>>
-UC5 ..> SU4 : <<include>>
-UC5 ..> UC2 : <<include>>
-UC5 ..> SU7 : <<include>>
-UC3 ..> SU3 : <<extend>>
-UC4 ..> SU5 : <<extend>>
-UC4 ..> UC2 : <<extend>>
-UC6 ..> SU6 : <<extend>>
+'Relations involving supporting actors
+Mod --> UC_Moderation
+AIMod --> UC_AIReview
+UniIT --> UC_Verify
+
+'Relations between primary and other use cases
+UC_Account ..> UC_Verify : <<include>>
+UC_Report ..> UC_Moderation : <<include>>
+UC_Moderation ..> UC_AIReview : <<include>>
+UC_EventMgmt ..> UC_Publish : <<include>>
+UC_Events ..> UC_Publish : <<extend>>
 
 @enduml

@@ -6,7 +6,10 @@ left to right direction
 
 'Primary Actors
 actor User
+actor Student
 actor Organizer
+User <|-- Student
+User <|-- Organizer
 
 'Supporting Actors
 actor Moderator as Mod
@@ -31,9 +34,9 @@ rectangle "ACME Connect System" {
 
 'Relations between primary actors
 User --> UC_Account
-User --> UC_Events
-User --> UC_Channels
-User --> UC_Services
+Student --> UC_Events
+Student --> UC_Channels
+Student --> UC_Services
 User --> UC_Report
 Organizer --> UC_EventMgmt
 Organizer --> UC_Channels
@@ -48,6 +51,5 @@ UC_Account ..> UC_Verify : <<include>>
 UC_Report ..> UC_Moderation : <<include>>
 UC_Moderation ..> UC_AIReview : <<include>>
 UC_EventMgmt ..> UC_Publish : <<include>>
-UC_Events ..> UC_Publish : <<extend>>
 
 @enduml

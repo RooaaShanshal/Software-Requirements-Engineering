@@ -14,7 +14,7 @@
 | Final Deliverable | <<em>> | 22-09-2025 |  | 
 .2+| **<<g5>>**
 | Milestone #2 | <<tp>> | 09-11-2025 | <<em>> <<rs>> | 09-11-2025
-| Final Deliverable | <<tp>> | 03-12-2025 | |
+| Final Deliverable | <<tp>> | 03-12-2025 | <<em>> | 04-12-2025
 | **<<g6>>** | Milestone #2 | <<rs>> | 04-11-2025 | <<em>> | 09-11-2025
 .2+| **<<g7>>**
 | Milestone #1 | <<tp>> | 18-09-2025 | <<rs>> | 05-10-2025

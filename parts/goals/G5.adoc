@@ -35,14 +35,14 @@ The use case diagram shows how direct stakeholders are expected to interact with
     7. Student completes participation and the app logs attendance.
 
 * [[uc4,UC4]] *UC4: Join Interest Channels and Communicate.* 
-    1. Organizer logs into ACME Connect with contributer credentials and navigates to the announcements section.
-    2. Organizer creates new announcement by providing a description or linking to a specific event.
-    3. Organizer publishes the announcement to relevant channels.
-    4. Students receive notifications and can interact with the post.
+    1. Student navigates to the recommended channels section of the app.
+    2. Student selects and joins a channel.
+    3. Student views recent posts made by the channel organizer.
+    4. Student posts messages and interacts with channel members.
     5. App tracks engagement for reporting.
 
 * [[uc5,UC5]] *UC5: Create and Manage Events.* 
-    1. Organizer logs into ACME Connect with contributer credentials and navigates to the events section.
+    1. Organizer logs into ACME Connect with administrator credentials and navigates to the events section.
     2. Organizer enters event details (time, location, and description).
     3. Organizer sets visibility rules to target relevant student groups.
     4. Organizer publishes the event.

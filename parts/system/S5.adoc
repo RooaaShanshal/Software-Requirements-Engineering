@@ -7,81 +7,74 @@ endif::[]
 
 ==== (S.5.1) Priority Tables
 
-
 ===== (S.5.1.1) Account Manager
 [cols="^1,^2,^1,^3"]
 |===
 |Requirement ID | Requirement Name | Priority Level | Justification 
 
-| <<FR211>> | Account Creation & Login | Must Have |  Fundamental to ensure users can register and use the application.
-| <<FR212>> | Profile Management | Must Have | Needed to allow users to manage and maintain control of their account information. This is needed for users to set interests and other information that is needed to provide essential functionality.
-| <<FR213>> | Affiliation Verification | Should Have | Needed to verify student status and ensure users are affiliated with a university institution. However, it is lower priority than account creation and management which would need to be implemented before this requirement.
-| <<FR214>> | Permission Control | Must Have | This function will ensure users do not access information that they do not have clearance for. This is needed to ensure security.
+| <<FR211>> | Account Creation & Login | Must Have | Fundamental for ensuring users can register and use the application.
+| <<FR212>> | Profile Management | Must Have | Needed to allow users to manage and maintain control of their account information. Furthermore, needed for users to set interests and other information that is needed to provide essential functionality.
+| <<FR213>> | Affiliation Verification | Should Have | Needed to verify student status and ensure users are affiliated with a university institution. However, it is lower priority than account creation and management, which would need to be implemented before this requirement.
+| <<FR214>> | Permission Control | Must Have | This function is to ensure users do not access information that they do not have clearance for. This is needed to ensure security.
 | <<NFR211>> | Security & Compliance | Must Have | Mandatory to ensure ethical and legal handling of user data.
-| <<NFR212>> | Authorization Auditability | Must Have | Users must only be able to access their own data and information they are authorized to access. Failure to meet this requirement could breach confidentiality.
+| <<NFR212>> | Authorization Auditability | Must Have | Users must only be able to access their own data, as well as other information they have been authorized to access. Failure to meet this requirement could breach confidentiality.
 |===
-
 
 ===== (S.5.1.2) Communication Manager
 [cols="^1,^2,^1,^3"]
 |===
 |Requirement ID | Requirement Name | Priority Level | Justification 
 
-| <<FR231>> | Channel Membership | Must Have | This function is essential to the core functionality of the app. Students must be able to join channels for clubs, programs and interest groups.
-| <<FR232>> | Messaging Modes | Must Have | This is needed to provide the core functionality of the app. Students must be able to send and receive messages.
-| <<FR223>> | History Retention | Should Have | It is important for students to see messages they have sent and received recently, however, it is less essential than the core messaging functionality.
-| <<NFR221>> | Performance & Scale | Should Have | This requirement will be important to allow concurrent usage of the application. This requirement will be more important as the application is scaled and more users join.
+| <<FR221>> | Channel Membership | Must Have | This function is essential to the core functionality of the app. Students must be able to join channels for clubs, programs and interest groups.
+| <<FR222>> | Messaging Modes | Must Have | This is needed to provide the core functionality of the app. Students must be able to send and receive messages.
+| <<FR223>> | History Retention | Should Have | It is important for students to see messages they have sent and received recently. However, it is less essential than the core messaging functionality.
+| <<NFR221>> | Performance & Scale | Should Have | This requirement will be important to allow concurrent usage of the application. This requirement will be more important as the application is scaled and as more users join.
 | <<NFR222>> | Message Encryption & Privacy | Must Have | This requirement is essential to ensure the confidentiality and availability of messages.
 |===
-
 
 ===== (S.5.1.3) Safety Manager
 [cols="^1,^2,^1,^3"]
 |===
 |Requirement ID | Requirement Name | Priority Level | Justification 
 
-| <<FR221>> | Automated Evaluation | Must Have | It is essential that the application is able to automatically evaluate messages for misconduct. Evaluation is critical to safety, and manually evaluating messages is not realistic. 
-| <<FR222>> | Flagging Misconduct | Must Have | The evaluation of misconduct if not useful if harmful behaviour is not flagged. This requirement also cannot exist with out the evaluation of content. This function is essential to ensure misconduct is recognized.
+| <<FR231>> | Automated Evaluation | Must Have | It is essential that the application is able to automatically evaluate messages for misconduct. Evaluation is critical for safety, and manual evaluation of all messages is not realistic. 
+| <<FR232>> | Flagging Misconduct | Must Have | The evaluation of misconduct if not useful if harmful behaviour is not flagged. This requirement can not exist without the evaluation of content. This function is essential to ensure misconduct is recognized.
 | <<FR233>> | Moderator Escalation | Must Have | This function is required to ensure that flagged content is truly misconduct. Neglecting this requirement could increase the rate of false positives and undermine trust in the safety system.
-| <<FR234>> | Enforcement & Appeals | Must Have | This functionality is needed to enforce an action following the identification of harmful behaviour. To ensure student safety, users that have exhibited misconduct should be restricted to ensure the safetly of other users.
-| <<NFR231>> | Flagging Accuracy | Should Have | The automatic flagging of messages should be accurate, especially so as not to overwhelm human moderators. However, this function can be fine tuned following the implementation of the safety system.
-| <<NFR232>> | Moderation Specific Data Retention | Must Have | When messages are flagged and escalated to a human moderator, only essential information should be shared, this is nessessary for confidentiality.
+| <<FR234>> | Enforcement & Appeals | Must Have | This functionality is needed to enforce an action following the identification of harmful behaviour. To ensure student safety, users that have exhibited misconduct should be restricted to ensure the safety of other users.
+| <<NFR231>> | Flagging Accuracy | Should Have | The automatic flagging of messages should be accurate, to not overwhelm human moderators. However, this function can be fine tuned following the implementation of the safety system.
+| <<NFR232>> | Moderation Specific Data Retention | Must Have | When messages are flagged and escalated to a human moderator, only essential information should be shared, to maintain confidentiality.
 |===
-
 
 ===== (S.5.1.4) Event Manager
 [cols="^1,^2,^1,^3"]
 |===
 |Requirement ID | Requirement Name | Priority Level | Justification 
 
-| <<FR241>> | Event Discovery & Following | Must Have | Users must be able to see events, this is one of the core features of the application.
+| <<FR241>> | Event Discovery & Following | Must Have | Users must be able to see events, as this is one of the core features of the application.
 | <<FR242>> | Event Creation | Must Have | In order for users to see events, association admins must be able to create events.
-| <<FR243>> | Target Visibility | Could Have | This feature would be nice to have, and would be useful to set the application appart from others, but it is not needed immediately.
-| <<FR244>> | Event Engagement Data | Could Have | Event engagement data would be useful to club admins to see data relavent to their events, however, this does not to be offered immediately, and is less important than the overall event functionality.
-| <<NFR241>> | Real-time Updates | Should Have | Events should be updated in real-time, if they are not up to date it undermines the event functionality of the application. However, it is acceptable if the application has a larger delay than 1 second initially, as long as it is within a reasonable period.
-| <<NFR242>> | Capacity | Could Have | Capacity for a large number of events will become more important as the application is scaled. In the pilot there should be a reasonable capacity, however, it can be increased overtime as the application is more widely adopted.
+| <<FR243>> | Target Visibility | Could Have | This feature would be nice to have, and would be useful to set the application apart from others, but is not needed immediately.
+| <<FR244>> | Event Engagement Data | Could Have | Event engagement data would be useful for club admins to see data relavent to their events. However, this does not need to be offered immediately, and is less important than the overall event functionality.
+| <<NFR241>> | Real-time Updates | Should Have | Events should be updated in real-time; if events are not up to date, it undermines the event functionality of the application. However, it is acceptable if the application has a larger delay than 1 second initially, as long as it is within a reasonable period.
+| <<NFR242>> | Capacity | Could Have | Capacity for a large number of events will become more important as the application is scaled. In the pilot, there should be a reasonable capacity; however, it could be increased over time, as the application is more widely adopted.
 |===
-
 
 ===== (S.5.1.5) Analytics Manager
 [cols="^1,^2,^1,^3"]
 |===
 |Requirement ID | Requirement Name | Priority Level | Justification 
 
-| <<FR251>> | Engagment Data Collection | Must Have |  Engagement data must be collected for the purpose of providing data to HammerCorp executives. This will allow HammerCorp to monitor how the pilot of ACME Connect is doing.
-| <<FR252>> | Dashboards & Reports Interface | Could Have | Dashboards and report generation within the application would be nice for administrators to see event data. However, the event data will also be available through an external API, so this functionality within the app is not need immediately.
-| <<FR253>> | Data Filtering | Should Have | It is useful to filter that data, so users are not overwhelmed with information when looking at analytics data. However, this is less important than the engagement data collection and report generation functions overall. 
-| <<FR254>> | Engagement Detection | Won't Have | While this feature would be useful, it is not necessary for the initial version of the application, and as such will be out of the scope of the current timeline.
+| <<FR251>> | Engagment Data Collection | Must Have | Engagement data must be collected for the purpose of providing data to HammerCorp executives. This will allow HammerCorp to monitor how the pilot of ACME Connect is doing.
+| <<FR252>> | Dashboards & Reports Interface | Could Have | Dashboards and report generation within the application would be nice for administrators to see event data. However, the event data will also be available through an external API, so this functionality is not needed immediately.
+| <<FR253>> | Data Filtering | Should Have | It is useful to filter the engagement data, so users are not overwhelmed with information when looking at analytics data. However, this is less important than the engagement data collection and report generation functions. 
+| <<FR254>> | Engagement Detection | Won't Have | While this feature would be useful, it is not necessary for the initial version of the application, and will be out of the scope of the current timeline.
 | <<NFR251>> | Anonymous Engagement Reports | Must Have | Engagement data provided through the external API or an in-app dashboard must be anonymized to comply with PIPEDA.
-| <<NFR252>> | Data Processing | Could Have | Efficient data processing is important, however, it is not critical that reports are generated in under 30 seconds. 
+| <<NFR252>> | Data Processing | Could Have | Efficient data processing is important; however, it is not critical that reports are generated in a time frame under 30 seconds. 
 |===
-
 
 ==== (S.5.2) Justification for Prioritization
 
-Requirements were prioritized according to MoSCoW framework, with priority levels of "Must Have", "Should Have", "Could Have", and "Won't Have". The highest priority, must have, was given to requirements that are essential to the application's core functionality, such as account creation, channel membership, event creation and discovery, as well as moderation for misconduct. The highest priority was also given to requirements relation to security and legal compliance. The next priority, should have, was given to requirements that would add significant value, but are less essential to core functionality than the must have requirements. This includes message history retention and affiliation verification, as well as performance requirements that will affect core functions, even at the piloting stage. The next priority, could have, was given to requirements which do not add significant value, but are still useful in the application. This priority level also includes requirements related to performance which are less essential during the piloting of the application, but will become important as scaling occurs. The lowest priority, won't have, are requirements that are outside of the current scope. They may be implemented at some point, but are not necessary currently.
-
+Requirements were prioritized according to the MoSCoW framework, with priority levels of "Must Have", "Should Have", "Could Have", and "Won't Have". The highest priority, must have, was given to requirements that are essential to the application's core functionality, such as account creation, channel membership, event creation and discovery, and for moderation of misconduct. The highest priority was also given to requirements relavent to security and legal compliance. The next priority, should have, was given to requirements that would add significant value, but are less essential to core functionality than the must have requirements. This includes message history retention and affiliation verification, as well as performance requirements that will affect core functions, even at the piloting stage. The next priority, could have, was given to requirements which do not add significant value, but are still useful in the application. This priority level also includes requirements related to performance which are less essential during the piloting of the application, but will increase in importance as scaling occurs. The lowest priority, won't have, are requirements that are outside of the current scope. They may be implemented at some point, but are not currently necessary.
 
 ==== (S.5.3) Security Concerns
 
-Security concerns play a key role the prioritization of requirements. These considerations are important to ensure the application is in compliance with regulations, and that users are protected when using the application. Requirements related to confidentiality were given a high priority level, since it is important that user information is protected; users should only have access to their own data, and any shared information should be anonymized. Data integrity is also important and should be considered high priority. Event and messaging data should be correct and reliable. Finally, while overall system availability will be important for this pilot, many of the requirements related to availability are less critical at this stage. As the application is scaled supporting access for a high number of concurrent users with minimal latency will be necessary. However, as this application is piloted with a smaller user group these requirements are less critical. As such availability requirements were given a medium level of priority. The only requirement listed that concerns availability and is considered high priority is Profile Management (<<FR212>>), as users must have access to their own data. This requirement is extremely necessary even during the piloting phase.
+Security concerns play a key role in the prioritization of requirements. These considerations are important to ensure the application is in compliance with regulations, and that users are protected when using the application. Requirements related to confidentiality were given a high priority level, as it is important that user information is protected; users should only have access to their own data, and any shared information should be anonymized. In addition, data integrity is important and should be considered high priority. Event and messaging data should be correct and reliable. Furthermore, while overall system availability will be important for this pilot, many of the requirements related to availability are less critical at this stage. As the application is scaled, supporting access for a high number of concurrent users with minimal latency will be necessary. However, as this application is piloted with a smaller user group, these requirements are less critical. As such, availability requirements were given a medium level of priority. The only requirement listed that concerns availability and is considered high priority is Profile Management (<<FR212>>), as users must have access to their own data. This requirement is extremely necessary, even during the piloting phase.

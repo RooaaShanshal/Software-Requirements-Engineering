@@ -11,7 +11,6 @@ image::models/use_case.svg[scale=70%,align="center"]
 The use case diagram shows how direct stakeholders are expected to interact with the app for the principal use cases, which are as follows:
 
 * [[uc1,UC1]] *UC1: Create and Manage Account.* 
-
     1. Student opens ACME Connect to create an account.
     2. Student enters university e-mail and sets a password.
     3. Student sets up multi-factor authentication for security.
@@ -27,7 +26,6 @@ The use case diagram shows how direct stakeholders are expected to interact with
     5. Users may appeal the decision through a structured process.
 
 * [[uc3,UC3]] *UC3: Discover and Attend Events.*
-
     1. Student navigates to the events section of the app and clicks on an event page in ACME Connect.
     2. Student views a personalized list of upcoming events.
     3. Student clicks RSVP and chooses form of attendance (in-person or virtual).
@@ -37,23 +35,20 @@ The use case diagram shows how direct stakeholders are expected to interact with
     7. Student completes participation and the app logs attendance.
 
 * [[uc4,UC4]] *UC4: Join Interest Channels and Communicate.* 
-
-    1. Staff/coordinator logs into ACME Connect with administrative credentials and navigates to the announcements section.
-    2. Staff/coordinator creates new announcement by providing a description or linking to a specific event.
-    3. Staff/coordinator publishes the announcement to relevant channels.
+    1. Organizer logs into ACME Connect with contributer credentials and navigates to the announcements section.
+    2. Organizer creates new announcement by providing a description or linking to a specific event.
+    3. Organizer publishes the announcement to relevant channels.
     4. Students receive notifications and can interact with the post.
     5. App tracks engagement for reporting.
 
 * [[uc5,UC5]] *UC5: Create and Manage Events.* 
-
-    1. Staff/coordinator logs into ACME Connect with administrative credentials and navigates to the events section.
-    2. Staff/coordinator enters event details (time, location, and description).
-    3. Staff/coordinator sets visibility rules to target relevant student groups.
-    4. Staff/coordinator publishes the event.
+    1. Organizer logs into ACME Connect with contributer credentials and navigates to the events section.
+    2. Organizer enters event details (time, location, and description).
+    3. Organizer sets visibility rules to target relevant student groups.
+    4. Organizer publishes the event.
     5. Students receive notifications and can interact with the event listing.
 
 * [[uc6,UC6]] *UC6: Access Student Services and Resources.*
-
     1. Student navigates to the student services section of the app.
     2. Student views categorized resources.
     3. Student selects a service to view its details (description and contact information).

@@ -18,7 +18,7 @@ endif::[]
     - 2. Student enters university e-mail and sets a password.
     - 3. System sends verification e-mail.
     - 4. Student verifies e-mail via link.
-    - 5. System prompts for multi-factor authentication setup.
+    - 5. System prompts for multi-factor authentication (MFA) setup.
     - 6. Student completes MFA setup.
     - 7. Student customizes profile with interests and privacy settings.
     - 8. System saves account and confirms successful setup.
@@ -34,6 +34,11 @@ endif::[]
 * **Success Postcondition**: Student account is verified, secured with multi-factor authentication (MFA), and personalized.
 * **Non-Functional Requirements**: Compliance with PIPEDA for data handling, secure password encryption and MFA implementation, cross-platform compatibility (iOS, Android, Web).
 * **Justification**: This scenario is critical as it initiates secure access and personalization, enabling all other features.
+
+.Create and Manage Student Account Activity Diagram
+image::models/S41_activity_diagram.svg[scale=70%,align="center"]
+
+The activity diagram clarifies a complex flow with multiple branching points, such as deciding between “Create Account” and “Returning User,” handling authentication failures, and managing password resets. It visually shows loops for re-authentication after resets, and the optional path for skipping profile customization, which could be overlooked in text. External dependencies like email verification and MFA setup are clearly positioned in the sequence, making security-critical steps easy to trace. This visual structure ensures stakeholders understand how success and recovery paths connect without ambiguity.
 
 ==== (S.4.2) Discover and RSVP to Campus Events
 * **Use Case**: <<uc3>>
@@ -68,15 +73,18 @@ endif::[]
 * **Non-Functional Requirements**: Fast filtering and search response, real-time RSVP updates, and integration with external calendars.
 * **Justification**: This scenario is essential for student involvement in campus life. It supports the discovery and attendance of events, which are an essential part of the app’s purpose. RSVP and reminders are for improving event turnout, and for allowing organizers to track engagement and plan better future events.
 
+ifdef::env-draft[]
 .Campus Event Discovery Activity Diagram
-image::models/event_activity_diagram.svg[scale=70%,align="center"]
+image::models/S42_activity_diagram.svg[scale=70%,align="center"]
 
+The activity diagram visually represents the flow of actions and decisions in the “Discover and RSVP to Campus Events” scenario, making it easier to understand the sequence and dependencies between steps. It highlights key decision points, such as handling full events, and shows how different paths lead to outcomes like RSVP confirmation or waitlisting. By mapping the process, the diagram clarifies interactions between the student and the system, ensuring stakeholders can quickly grasp the logic and identify potential improvements.
+endif::[]
 
 ==== (S.4.3) Join Interest Channels and Communicate
 * **Use Case**: <<uc4>>, <<uc3>>
 * **Context**: Students connect with peers through interest-based channels, for community and peer support.
 * **Primary Actor**: Student
-* **Supporting Actors**: AI Moderation System, Notification Service, Institutional Support Staff
+* **Supporting Actors**: AI Moderation System, Notification Service, Organizer
 * **Precondition**: Student is logged in and has a completed profile.
 * **Trigger**: Student navigates to the interest channels section.
 * **Main Success Scenario**
@@ -84,7 +92,7 @@ image::models/event_activity_diagram.svg[scale=70%,align="center"]
     - 1. Student opens the interest channels section.
     - 2. System displays recommended channels based on profile.
     - 3. Student selects and joins a channel.
-    - 4. Student views recent posts and announcements made by Institutional Support Staff.
+    - 4. Student views recent posts and announcements made by Organizer.
     - 5. Student posts a message or replies to a thread.
     - 6. AI moderation system monitors communication for guideline compliance.
     - 7. Student receives responses and interacts with peers.
@@ -102,37 +110,42 @@ image::models/event_activity_diagram.svg[scale=70%,align="center"]
 ==== (S.4.4) Create and Manage Events for Campus Groups
 * **Use Case**: <<uc5>>, <<uc3>>
 * **Context**: Staff and student organizations create events and target them to relevant student groups.
-* **Primary Actor**: Institutional Support Staff / Student Organization Coordinator
+* **Primary Actor**: Organizer
 * **Supporting Actors**: Event Database, Notification System, Engagement Analytics Engine
-* **Precondition**: Staff or coordinator is logged in with administrative credentials.
+* **Precondition**: Organizer is logged in with contributer credentials.
 * **Trigger**: Staff selects "Create Event" in the events section.
 * **Main Success Scenario**
 
-    - 1. Staff/coordinator logs into ACME Connect.
-    - 2. Staff/coordinator navigates to events section.
-    - 3. Staff/coordinator clicks "Create Event."
-    - 4. Staff/coordinator enters event details (title, time, location, description).
-    - 5. Staff/coordinator sets visibility rules (based on categories it falls under, departments, and/or years).
-    - 6. Staff/coordinator publishes event.
+    - 1. Organizer logs into ACME Connect.
+    - 2. Organizer navigates to events section.
+    - 3. Organizer clicks "Create Event."
+    - 4. Organizer enters event details (title, time, location, description).
+    - 5. Organizer sets visibility rules (based on categories it falls under, departments, and/or years).
+    - 6. Organizer publishes event.
     - 7. System sends notifications to relevant students.
     - 8. Event appears in student feeds.
     - 9. Engagement metrics begin tracking.
 
 * **Secondary Scenarios**
 
-    - 3.1. Staff/coordinator saves event as a draft, for later editing.
+    - 3.1. Organizer saves event as a draft, for later editing.
     - 4.1. Missing required fields, so the system prompts for completion.
 
 * **Minimal Postcondition**: Event is saved or feedback is provided.
 * **Success Postcondition**: Event is published and visible to targeted students.
 * **Non-Functional Requirements**: Role-based access control for event creation, notification delivery, and an analytics dashboard for engagement tracking.
-* **Justification**: This scenario allows campus groups to reach students effectively, by bringing together event creation and ensured targeted visibility. Engagement tracking helps staff/coordinators understand student needs.
+* **Justification**: This scenario allows campus groups to reach students effectively, by bringing together event creation and ensured targeted visibility. Engagement tracking helps Organizers understand student needs.
+
+.Create and Manage Events for Campus Groups Activity Diagram
+image::models/S44_activity_diagram.svg[scale=70%,align="center"]
+
+The activity diagram makes the event lifecycle explicit by showing the validation loop for missing fields and the branching between saving a draft and publishing an event. It highlights how publishing triggers downstream actions, like notifications and engagement tracking, which are critical for understanding system integrations. By mapping these decisions and their outcomes visually, the diagram prevents confusion about how alternate paths (such as for drafts) terminate, versus how published events propagate to student feeds. This clarity helps stakeholders confirm that all secondary scenarios and dependencies are correctly handled.
 
 ==== (S.4.5) Access and Book Student Services
 * **Use Case**: <<uc6>>
 * **Context**: Students need to find and use university services such as academic advising and housing support.
 * **Primary Actor**: Student
-* **Supporting Actors**: Service Providers, Booking System, Institutional Support Staff
+* **Supporting Actors**: Service Providers, Booking System, Organizer
 * **Precondition**: Student is logged in.
 * **Trigger**: Student navigates to student services section.
 * **Main Success Scenario**

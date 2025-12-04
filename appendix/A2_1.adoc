@@ -44,5 +44,8 @@
 
 *Feedback Implementation Plan*
 
-The first round of feedback was received on 21/10/2025. Team members took on sections they were responsible for drafting in milestone 1, distilled this feedback, and implemented changes as needed to improve the quality of work. Based on the grading provided, the team delivered a high quality submission, so minimal changes were needed.
+The first round of feedback was received on 21/10/2025. Team members took on sections they were responsible for drafting in milestone 1, distilled this feedback, and implemented changes as needed to improve the quality of work. Based on the grading provided, the team delivered a high quality submission, so minimal changes were needed. The following updates were made based on feedback:
 
+**G4:** We considered who would be consulted for device compatibility, and determined it would be students. We also added information on the privacy guidelines and laws mentions, and linked it back to McMaster guidelines.
+
+**P6:** We updated the label to be "Information Overload" to better align with our description. We also read over the grammer to ensure it was worded correctly.

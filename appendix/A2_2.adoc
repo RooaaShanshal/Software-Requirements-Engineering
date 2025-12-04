@@ -1,5 +1,5 @@
 [#a2,reftext=A.2]
-==== Milestone 2 Feedback Round
+==== Milestone 2 Feedback
 
 **Feedback for Project - Window of Opportunity #2**
 
@@ -46,4 +46,10 @@
 
 *Feedback Implementation Plan*
 
-The first round of feedback was received on 19/11/2025. Similarly to round #1, team members took on sections they were responsible for drafting in milestone 2, distilled this feedback, and implemented changes as needed to improve the quality of work. Our main area for improvement included making sure details aligned with the previously discussed goals and scope of the project. We also needed to elaborate on our models and descriptions by making them more robust but still straightforward.
+The first round of feedback was received on 19/11/2025. Similarly to round #1, team members took on sections they were responsible for drafting in milestone 2, distilled this feedback, and implemented changes as needed to improve the quality of work. Our main area for improvement included making sure details aligned with the previously discussed goals and scope of the project. We also needed to elaborate on our models and descriptions by making them more robust but still straightforward. The specific details of our improvements are outlined below:
+
+**E1:** We added additional attributes to the domain model to show a more comprehensive view of the system.
+
+**S1:** We specified the actions for each of the components to ensure descriptons were consistent with the component model.
+
+**S3:** We justified why this API is appropriate as an external API (i.e. for HammerCorp execs that are not using the application directly).

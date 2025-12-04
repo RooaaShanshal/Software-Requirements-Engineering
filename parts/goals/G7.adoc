@@ -18,7 +18,7 @@ endif::[]
 | Student Club Executive | <<cerise>> | Direct
 .2+| Client
 | HammerCorp Inc. Executive | <<reigen>> | Direct
-3+| ACME Developers | Indirect
+2+| ACME Developers | Indirect
 3+| McMaster University | Indirect
 |===
 

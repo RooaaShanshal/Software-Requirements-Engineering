@@ -18,7 +18,7 @@ endif::[]
 | Student Club Executive | <<cerise>> | Direct
 .1+| Client
 | HammerCorp Inc. Product Manager | <<reigen>> | Direct
-3+| ACME Developers | Indirect
+2+| ACME Developers | Indirect
 3+| McMaster University Senate | Indirect
 |===
 
@@ -26,7 +26,7 @@ endif::[]
 
 ===== Students
 
-Students are the primary users of *ACME Connect*, where they can meet other students, discover campus events xref:events[events], and access student services, in one centralized and mobile-friendly place. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Students’ engagement will shape the long-term success of the app, so their feedback and trust are critical requirements inputs.
+Students are the primary users of *ACME Connect*, where they can meet other students, discover campus xref:events[events], and access student services, in one centralized and mobile-friendly place. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Students’ engagement will shape the long-term success of the app, so their feedback and trust are critical requirements inputs.
 
 ====== General Club Member
 
@@ -34,7 +34,7 @@ General club members participate in events, relying on organizers to disseminate
 
 [#nikko,reftext=Nikko]
 Nikko::
-Nikko is a second-year student juggling classes and involvement in a couple of student clubs. He wants to attend more events, but always finds out too late. Nikko hates digging through Instagram stories, Discord messages, and e-mails just to know what is going on. He wishes there was a reliable spot where he could see upcoming events, check what he signed up for, and avoid missing out on things he cares about. Nikko wants staying involved to be way less chaotic.
+Nikko is a second-year student juggling classes and involvement in a couple of student clubs. He wants to attend more events, but always finds out too late. Nikko hates digging through Instagram stories, Discord messages, and e-mails just to know what is going on. He wishes there was a reliable spot where he could see upcoming events, check what he has signed up for, and avoid missing out on things he cares about. Nikko wants staying involved to be way less chaotic.
 
 ====== International Student
 
@@ -54,7 +54,7 @@ Residence life advisors coordinate programming for their residence halls, suppor
 
 [#xavier,reftext=Xavier]
 Xavier (Residence Life Advisor)::
-Xavier is a residence life advisor responsible for weekly xref:events[events], handling conflict resolution, and providing safety updates. Currently, he uses posters, sign-up sheets, and e-mails. However, he constantly feels like communication falls through the cracks, either residents forget to come by, they do not see the announcement, or they mix up times. He needs a system where residents could see everything happening in the hall and RSVP, and a protected space where residents can access safety information contacts. Xavier wants to spend less time on logistics and more time supporting his residents.
+Xavier is a residence life advisor responsible for weekly xref:events[events], handling conflict resolution, and providing safety updates. Currently, he uses posters, sign-up sheets, and e-mails. However, he constantly feels like communication falls through the cracks, either residents forget to come by, they do not see the announcement, or they mix up times. He needs a system where residents can see everything happening in the hall and RSVP, and a protected space where residents can access safety information contacts. Xavier wants to spend less time on logistics and more time supporting his residents.
 
 ====== Student Club Executive
 
@@ -75,7 +75,7 @@ Reigen is a product manager at HammerCorp Inc. overseeing *ACME Connect*. His re
 
 - **ACME Developers:** The internal development team designs, builds, and maintains *ACME Connect*. Their implementation decisions directly affect performance, security, and usability. They must ensure the app remains reliable during spikes in usage, and compliant with privacy regulations, so that it is able to earn its users' and supported organizations' trust -- hence, proving its importance towards the academic institution it is built for.
 
-- **McMaster University:** McMaster University provides access to its student population and its internal processes for the *ACME Connect* pilot launch, where the feedback and usage patterns shape future iterations, and determine whether the platform is able to simplify student life in a safe environment. The McMaster University Senate oversees academic policy, approves new systems that impact student life, and ensures alignment with institutional values and regulations. Hence, the McMaster University Senate has influence on whether the platform is approved, supported, and eventually, be able to operate at scale.
+- **McMaster University Senate:** McMaster University provides access to its student population and its internal processes for the *ACME Connect* pilot launch, where the feedback and usage patterns shape future iterations, and determine whether the platform is able to simplify student life in a safe environment. The McMaster University Senate oversees academic policy, approves new systems that impact student life, and ensures alignment with institutional values and regulations. Hence, the McMaster University Senate has influence on whether the platform is approved, supported, and eventually, be able to operate at scale.
 
 ==== (G.7.3) Requirements Sources
 

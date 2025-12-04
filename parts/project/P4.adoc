@@ -8,51 +8,45 @@ endif::[]
 [cols="^1,^4,^1,^1"]
 .Business Value and Technical Effort for User Stories in Sprint 1
 |===
-| **Epic** | **User Story** | **Business Value** | **Technical Effort** 
-| <<E1,Epic 1>>| As a student, I want to create an account with my university credentials so I can access the platform securely. | 5 | 2
-| <<E1,Epic 1>>| As a student, I want to verify my university affiliation so the platform can ensure I am a legitimate user. | 4 | 3
+| **Epic** | **User Story** | **Business Value** | **Technical Effort**
+
+| <<E1,Epic 1>> | As a student, I want to create an account with my university credentials, so I can access the platform securely. | 5 | 2
+| <<E1,Epic 1>> | As a student, I want to verify my university affiliation, so the platform can ensure I am a legitimate user. | 4 | 3
 | <<E1,Epic 1>> | As a student, I want to select interests when I create an account and have the system recommend relevant channels and groups to me. | 3 | 5
-| <<E1,Epic 1>> | As a student, I want to manage my profile (name, year, major interests) so I can update my information as it changes. | 4 | 1
+| <<E1,Epic 1>> | As a student, I want to manage my profile (name, year, major interests), so I can update my information as it changes. | 4 | 1
 | <<E1,Epic 1>> | As a student, I want to join channels to connect with students with similar interests or experiences. | 5 | 4
-| <<E1,Epic 1>> | As a student, I want to filter channels and groups by category (academic, social, clubs, etc.) so I can quickly find what I am looking for. | 2 | 1
+| <<E1,Epic 1>> | As a student, I want to filter channels and groups by category (academic, social, clubs, etc.), so I can easily and quickly find what I am looking for. | 2 | 1
 
-| <<E2,Epic 2>> | As a student club executive, I want to create channels for my club to share information with members | 5 | 5
+| <<E2,Epic 2>> | As a student club executive, I want to create channels for my club to share information with members. | 5 | 5
 | <<E2,Epic 2>> | As a student club executive, I want to make announcements to club members efficiently and highlight important information. | 4 | 3
-| <<E2,Epic 2>> | As a student club executive, I want to provide a space for club members to communicate so discussions remain organized. | 5 | 5
+| <<E2,Epic 2>> | As a student club executive, I want to provide a space for club members to communicate, so discussions remain organized. | 5 | 5
 | <<E2,Epic 2>> | As a student club executive, I want to moderate membership (add/deny/remove members) to maintain a safe environment. | 3 | 3
-| <<E2,Epic 2>> | As a student club executive, I want to upload and manage club resources so members can easily access important material. | 2 | 2
+| <<E2,Epic 2>> | As a student club executive, I want to upload and manage club resources, so members can easily access important material. | 2 | 2
 
-| <<E3,Epic 3>> | As a student, I want to send messages to other students so I can communicate directly. | 5 | 5
+| <<E3,Epic 3>> | As a student, I want to send messages to other students, so I can communicate directly. | 5 | 5
 | <<E3,Epic 3>> | As a student, I want to share pictures and videos with a group of my friends. | 2 | 3
-| <<E3,Epic 3>> | As a student, I want to participate in channel discussions so I can collaborate with my peers | 5 | 5
-| <<E3,Epic 3>> | As a student, I want to receive notifications when others message me or mention me so I do not miss updates. | 3 | 2
-| <<E3,Epic 3>> | As a student, I want to customize my notification settings so I can control when and how I am notified. | 1 | 1
-| <<E3,Epic 3>> | As a student, I want to search my messages so I can quickly find past conversations or shared resources. | 1 | 2
+| <<E3,Epic 3>> | As a student, I want to participate in channel discussions, so I can collaborate with my peers. | 5 | 5
+| <<E3,Epic 3>> | As a student, I want to receive notifications when others message me or mention me, so I do not miss updates. | 3 | 2
+| <<E3,Epic 3>> | As a student, I want to customize my notification settings, so I can control when and how I am notified. | 1 | 1
+| <<E3,Epic 3>> | As a student, I want to search my messages, so I can quickly find past conversations or shared resources. | 1 | 2
 |===
 
 ==== Business Value
+
 Each deliverable was given a Business Value of 1-5, these ratings correspond to the following:
 
-1. Users may not notice these features, or these features may not be applicable to all users.
-
-2. These features add value by refining the existing functionality, they are reliant on other features being implemented first. 
-
-3. These features add value and are necessary to the user experience, but other features are clearly more important.
-
-4. Features that significantly improve user experience and contributes to the applications core functionality.
-
-5. Critical feature required to engage primary user groups. The application cannot provide its core functionality without these features.
+. Users may not notice these features, or these features may not be applicable to all users.
+. These features add value by refining the existing functionality, they are reliant on other features being implemented first.
+. These features add value and are necessary to the user experience, but other features are clearly more important.
+. Features that significantly improve user experience and contributes to the applications core functionality.
+. Critical feature required to engage primary user groups. The application cannot provide its core functionality without these features.
 
 ==== Technical Effort
+
 Each deliverable has a Technical Effort between 1-5, the ratings correspond to the following:
 
-1. Tasks that can be done using an existing library or framework.
-
-2. Simple tasks that have well defined solutions and are quick to implement.
-
-3. Tasks that are still fairly simple but will take time to implement.
-
-4. Tasks that may require moderately complex logic, such as recommendation algorithms based on user interests and behaviour.
-
-5. Complex tasks with low margin for error. Any performance issues would be noticed by users immediately (i.e., real-time messaging latency).
-
+. Tasks that can be done using an existing library or framework.
+. Simple tasks that have well defined solutions and are quick to implement.
+. Tasks that are still fairly simple, but will take time to implement.
+. Tasks that may require moderately complex logic, such as recommendation algorithms based on user interests and behaviour.
+. Complex tasks with low margin for error. Any performance issues would be noticed by users immediately (i.e., real-time messaging latency).

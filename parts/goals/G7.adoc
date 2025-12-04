@@ -16,10 +16,10 @@ endif::[]
 .2+| Organizers
 | Residence Life Advisors | <<xavier>> | Direct
 | Student Club Executive | <<cerise>> | Direct
-.2+| Client
-| HammerCorp Inc. Executive | <<reigen>> | Direct
+.1+| Client
+| HammerCorp Inc. Product Manager | <<reigen>> | Direct
 2+| ACME Developers | Indirect
-3+| McMaster University | Indirect
+3+| McMaster University Senate | Indirect
 |===
 
 ==== (G.7.1) Direct Stakeholders

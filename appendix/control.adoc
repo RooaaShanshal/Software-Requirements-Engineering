@@ -1,6 +1,16 @@
 [discrete]
 === Control Information
 
+.ACME Connect -- Versioning Information -- Security Consideration
+[cols="^1,^2,^1,^1,^1,^1"]
+|===
+|Section | Version | Lead | Delivered | Reviewer | Approved
+
+| **<<PIPEDA>>** | Final Deliverable | <<em>> | 02-12-2025 | <<tp>> | 03-12-2025
+| **<<SecurityAssessment>>** | Final Deliverable | <<rs>> | 03-12-2025 | <<tp>> | 03-12-2025
+|===
+
+
 .ACME Connect -- Versioning Information -- Feedback
 [cols="^1,^1,^1,^1,^1"]
 |===

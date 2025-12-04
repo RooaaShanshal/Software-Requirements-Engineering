@@ -6,48 +6,39 @@
 .Overall
 - Remove the instructions (the "tips"/"hints" section) or comment them out from the final PDF
 
-.G1/G2
+.G1/G2 - A-Tier
 - Very well-written
 - The dot com boom is not particularly relevant
-- A-Tier
 
-.G3
+.G3 - B-Tier
 - Limit the paragraph description to one paragraph by keeping it concise and avoiding excessive buzzwords
 - Ensure the diagram is readable without zooming in
 - Further, decompose soft goals into actionable hard goals
-- B-Tier
 
-.G4
+.G4 - A-Tier
 - Consider who is consulted for device compatibility in the RACI matrix
 - Additional detail can be provided about the guidelines, by-laws, and privacy laws mentioned
-- A-Tier
 
-.G7
+.G7 - B-Tier
 - It may be appropriate to divide students into further sub-categories due to the amount of diversity in needs
 - Personas do not have access to ACME Connect! as it does not yet exist, so descriptions should be centred around their current experiences, as opposed to what the non-existent application does
 - McMaster University is a large and vague indirect stakeholder, specific staff groups within may be identified
-- B-Tier
 
-.E1
+.E1 - A-Tier
 - Good
-- A-Tier
 
-.E5
+.E5 - A-Tier
 - Consider any indirect effects on the surrounding system, outside the primary users as well
-- A-Tier
 
-.E6
+.E6 - A-Tier
 - Good
-- A-Tier
 
-.P6
+.P6 - B-Tier
 - "Difficulty integrating with campus events" as a label does not align with the contents of the second paragraph, which focuses more on information overload
 - Double check grammar
-- B-Tier
 
-.P7
+.P7 - S-Tier
 - Well-written
-- S-Tier
 
 *Overall Score:* A-Tier
 

@@ -1,3 +1,4 @@
+[#PIPEDA,reftext=PIPEDA Compliance]
 ==== PIPEDA Compliance
 
 In order to comply with PIPEDA, ACME Connect considers each of the 10 principles.
@@ -12,12 +13,12 @@ Limiting collection:: ACME Connect will utilize data minimization practices to l
 
 Limiting use, disclosure, and retention:: ACME connect will limit the use of personal information to the purposes it has disclosed. This information will only be retained for the duration necessary to meet its disclosed purposes. For messaging, outlined in <<FR223,FR223>>, it is stated that conversation history will be retained according to the user's settings. For moderation, outlined in <<NFR232,NFR232>>, it is stated that moderation information must be automatically deleted after 12 months.
 
-Accuracy:: ACME Connect will allow users to review and update their personal information to ensure it is correct and up-to-date, as stated in requirement <<FR212,FR212>>. Additionally, user information, such as e-mails, shall be checked to ensure they follow the expected syntax (correct format and university supported domain for the suffix). This considerations is encompassed within <<FR211,FR211>> and <<FR213,FR213>>, which state that the user shall create an account with a valid university e-mail, which can be verified through university IT systems.
+Accuracy:: ACME Connect will allow users to review and update their personal information to ensure it is correct and up-to-date, as stated in requirement <<FR212,FR212>>. Additionally, user information, such as e-mails, shall be checked to ensure they follow the expected syntax (correct format and university supported domain for the suffix). This consideration is encompassed within <<FR211,FR211>> and <<FR213,FR213>>, which state that the user shall create an account with a valid university e-mail, which can be verified through university IT systems.
 
 Safeguards:: To protect user information, ACME Connect utilizes multi-factor authentication to ensure authorized account access (<<FR211,FR211>>). The application will also ensure all user data access is authorized through role-based access control, addressed in <<FR214,FR214>> and <<NFR212,NFR212>>. As well, the system will ensure that user messages are end-to-end encrypted to protect message content (<<NFR222,NFR222>>).
 
 Openness:: ACME Connect will provide a clear privacy policy to ensure it is readily available, and that users understand privacy practices. This documentation will include information on what data is collected, how it is used, and the retention period. The privacy policy can be supplied and maintained by the ACME Connect Compliance Lead.
 
-Individual access:: ACME Connect must offer a means for users to view the personal data that the application has collected has collected on them, and how to view how it is used. ACME Connect must also provide a process for users to challenge the accuracy and completeness of the data.
+Individual access:: ACME Connect must offer a means for users to view the personal data that the application has collected on them, and how to view how it is used. ACME Connect must also provide a process for users to challenge the accuracy and completeness of the data.
 
 Challenging compliance:: Users must be able to challenge ACME Connect's compliance with PIPEDA. The application should provide a means for users to submit their concerns, which will be addressed by the person accountable for compliance, the ACME Connect Compliance Lead.

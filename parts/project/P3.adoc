@@ -11,13 +11,13 @@ The development of ACME Connect will occur over the course of Q1 of 2026 (Januar
 [[E1,Epic 1]]
 * As a Student, I want to create an account, verify my status as a student at the University, and join channels to interact with peers and campus groups.
 [[E2,Epic 2]] 
-* As a Student Club Executive, I want to create channels for my club so members have a shared space to communicate efficiently. 
+* As a Student Club Executive, I want to create channels for my club, so members have a shared space to communicate efficiently. 
 [[E3, Epic 3]]
-* As a Student, I want to send and receive messages to be able to communicate with peers and participate in group discussions through channels. 
+* As a Student, I want to send and receive messages, to be able to communicate with peers and participate in group discussions through channels. 
 
 ==== Sprint 2 - February: Safety & AI Moderation
-* As a Student, I want any inappropriate or harmful messages to be flagged automatically to make me feel safe when using the application.
-* As a Moderator, I want to be able to view and review cases flagged by the AI-powered moderator, apply any applicable holds, and enforce rules so harmful behaviour is contained.
+* As a Student, I want any inappropriate or harmful messages to be flagged automatically, to allow me to feel safe when using the application.
+* As a Moderator, I want to be able to view and review cases flagged by the AI-powered moderator, apply any applicable holds, and enforce rules, so harmful behaviour and misconduct is contained.
 * As a Residence Life Advisor, I want to be able to send residence-specific messages to ensure the safety, mental-well being, and engagement of all students within my assigned residence section.
 
 ==== Sprint 3 - March: Participation & Engagement on Campus
@@ -26,7 +26,7 @@ The development of ACME Connect will occur over the course of Q1 of 2026 (Januar
 * As a Staff Member, I want attendance features to track the effectiveness of different programs and resources provided by my institution.
 
 ==== Sprint 4 - April: Analytics and Scalable Implementation
-* As an Analytics Administrator, I want a dashboard to display engagement metrics to allows me to evaluate trends in student activity and notice significant changes or dips in participation and engagement.
+* As an Analytics Administrator, I want a dashboard to display engagement metrics, to allow me to evaluate trends in student activity and to notice significant changes or dips in participation and engagement.
 * As the HammerCorp Project Manager, I need scalability testing and validation to ensure the application is ready for full-deployment at the institution.
 * As a Student, I want the app to be reliable when at full-scale when deployed, ensuring I receive notifications, reminders, and messages with no latency even during high-traffic periods.
 

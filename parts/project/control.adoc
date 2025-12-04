@@ -7,8 +7,8 @@
 | Section | Version | Lead | Delivered on | Reviewer | Approved on
 
 | **<<p1>>** | Final Deliverable | <<rs>> | 19-11-2025 | <<em>> | 02-12-2025
-| **<<p2>>** | Final Deliverable | <<rs>> | 19-11-2025 | |
-| **<<p3>>** | Final Deliverable | <<rs>> | 01-12-2025 | |
+| **<<p2>>** | Final Deliverable | <<rs>> | 19-11-2025 | <<tp>> | 04-12-2025
+| **<<p3>>** | Final Deliverable | <<rs>> | 01-12-2025 | <<tp>> | 04-12-2025
 | **<<p4>>** | Final Deliverable | <<em>> | 01-12-2025 | |
 | **<<p5>>** | Final Deliverable | <<tp>> | 03-12-2025 | |
 | **<<p6>>** | Milestone #2 | <<em>> | 16-11-2025 | <<rs>> | 05-10-2025

@@ -64,7 +64,7 @@ Student club executives are involved in generating much of the activity that mak
 Cerise (Student Club Executive)::
 Cerise is a fifth-year engineering student, who is an executive on the university’s climbing club, handling logistics and promotions. She uses more than five different apps to plan xref:events[events], Microsoft Forms for sign-ups, Instagram for advertising, e-mail for confirmations, spreadsheets for tracking, Discord for updates, and more. Her problem is that half of the time, people still miss key information, and she is tired of managing across platforms, and needing to re-notify event details. Cerise wants to stop being the singular central source of information for her entire club.
 
-===== Client (HammerCorp Inc. Executive)
+===== Client (HammerCorp Inc. Product Manager)
 The client, HammerCorp Inc., has commissioned *ACME Connect* and is responsible for the vision, funding, and milestones. The overall goal is to have a flagship product that closes the gap between students and what universities offer in extracurriculars and services, proving its value at McMaster University before scaling to other academic institutions. Input from HammerCorp Inc. executives ensures the app meets business and technical expectations.
 
 [#reigen,reftext=Reigen]

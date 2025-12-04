@@ -2,32 +2,32 @@
 === (S.6) Verification and acceptance criteria
 
 ifdef::env-draft[]
-TIP: _Specification of the conditions under which an implementation will be deemed satisfactory. Here, "verification" as shorthand for what is more explicitly called "Verification & Validation" (V&V), covering several levels of testing — module testing, integration testing, system testing, user acceptance testing — as well as other techniques such as static analysis and, when applicable, program proving._  <<BM22>>
+TIP: _Specification of the conditions under which an implementation will be deemed satisfactory. Here, "verification" as shorthand for what is more explicitly called "Verification & Validation" (V&V), covering several levels of testing -- module testing, integration testing, system testing, user acceptance testing -- as well as other techniques such as static analysis, and when applicable, program proving._  <<BM22>>
 endif::[]
 
-For *functional requirements*, they will be validated through unit testing, integration testing, and user acceptance testing. All defined system components (Account Manager, Communication Manager, Safety Manager, Event Manager, and Analytics Manager) will be verified individually through unit testing to ensure that each system behaves as expected and meets requirements set. Integration testing between the AI-moderator API and Communication Manager to the safety manager will be key to ensuring that student safety features are correctly implemented. This type of testing will also be critical to validating interactions between the Event Manager, Communication Manager, and the Analytics Manager to successfully create engagement reports. Testing the integration of the Account Manager with the university's IT system to support successful user authentication is also critical. User acceptance testing will be conducted with stakeholders such as students and staff to ensure the app meets their practical needs. These tests will simulate real user interactions (e.g., account creation, event posting, message delivery, and engagement reporting) to ensure that requirements are met.
+For *functional requirements*, they will be validated through unit testing, integration testing, and user acceptance testing. All defined system components (Account Manager, Communication Manager, Safety Manager, Event Manager, and Analytics Manager) will be verified individually through unit testing to ensure that each system behaves as expected and meets requirements set. Integration testing between the AI-moderator API and Communication Manager, to the Safety Manager, will be key to ensuring that student safety features are correctly implemented. This type of testing will also be critical to validating interactions between the Event Manager, Communication Manager, and the Analytics Manager, to successfully create engagement reports. Testing the integration of the Account Manager with the university's IT system to validate support for successful user authentication is also critical. User acceptance testing will be conducted with stakeholders such as students and staff, to ensure the app meets their practical needs. These tests will simulate real user interactions (e.g., account creation, event posting, message delivery, and engagement reporting) to ensure that requirements are met.
 
-The following are the fit criteria for the *non-functional requirements* :
+The following are the fit criteria for the *non-functional requirements*:
 
-* *xref:NFR211[NFR211: Security & Compliance:]* Compliance with PIPEDA will be confirmed through an annual security audit and privacy compliance review. This will validate that user credentials and identifying data are encrypted at rest using AES 246 and in transit using TLS 1.3, validated through a network traffic analysis. A quarterly review of key management processes will confirm encryption keys are securely generated, stored, and accessed. At release, there must be zero high-risk vulnerabilities, this ensures all student and staff data handled by the Account Manager are fully protected.
+* *xref:NFR211[NFR211: Security & Compliance:]* Compliance with PIPEDA will be confirmed through an annual security audit and privacy compliance review. This will validate that user credentials and identifying data are encrypted at rest (using AES 246) and in transit (using TLS 1.3), validated through a network traffic analysis. A quarterly review of key management processes will confirm encryption keys are securely generated, stored, and accessed. At release, there must be zero high-risk vulnerabilities, this ensures all student and staff data handled by the Account Manager are fully protected.
 
-* *xref:NFR212[NFR212: Authorization Auditability:]* A review of role definitions and permission control (role-based access control) must be conducted to verify that roles are assigned the appropriate and necessary access-permissions. A penetration testing report will confirm encrypted data cannot be accessed by unauthorized users which prevents confidentiality and integrity security concerns. This will include simulating access attempts under different roles (e.g., student vs staff). At release, there should be no unauthorized access or modification occurring during testing and that 100% of access attempts are logged.
+* *xref:NFR212[NFR212: Authorization Auditability:]* A review of role definitions and permission control (role-based access control) must be conducted to verify that roles are assigned the appropriate and necessary access-permissions. A penetration testing report will confirm encrypted data can not be accessed by unauthorized users, which prevents confidentiality and integrity security concerns. This will include simulating access attempts under different roles (e.g., student vs staff). At release, there should be no unauthorized access or modification occurring during testing, and that 100% of access attempts are logged.
 
-* *xref:NFR221[NFR221: Performance & Scale:]* The communication manager should successfully simulate 15,000 concurrent users actively sending and receiving messaged which mimics usage with a population similar to a university's. At least 95% of all simulated messages should have a latency of at most 1 second. The system has to be responsive even during high traffic periods to maintain a smooth app experience. At release, the percentage of failed message deliveries should be near zero.
+* *xref:NFR221[NFR221: Performance & Scale:]* The Communication Manager should successfully simulate 15,000 concurrent users actively sending and receiving messages, which mimics usage with a population similar to a university's. At least 95% of all simulated messages should have a latency of at most 1 second. The system has to be responsive even during high traffic periods to maintain a smooth app experience. At release, the percentage of failed message deliveries should be near zero.
 
-* *xref:NFR222[NFR222: Message Encryption and Privacy:]* All messages sent must be encrypted using a strong end-to-end encryption protocol. Durability testing will simulate server failure to verify that messaging data and history persists after recovery to mitigate accessibility security concerns. Messages sent during simulation testing must have a 100% delivery rate ensuring that all student message history is retained. This simulation testing will verify that 0% of data is readable in transit.
+* *xref:NFR222[NFR222: Message Encryption and Privacy:]* All messages sent must be encrypted using a strong end-to-end encryption protocol. Durability testing will simulate server failure to verify that messaging data and history persists after recovery to mitigate accessibility security concerns. Messages sent during simulation testing must have a 100% delivery rate, ensuring that all student message history is retained. This simulation testing will verify that 0% of data is readable in transit.
 
-* *xref:NFR231[NFR231: Flagging Accuracy:]* A large dataset of content, including text, images, and links, that is manually verified by human experts as "safe" will be tested using the automated moderation system to verify that the system has a false-positive rate below 5% to minimize disrupting safe conversations between students. Using a simulated message traffic of 10,000 messages, of which 10% count as misconduct, the system will be evaluated for flagging accuracy and response time. At release, the Safety Manager must have high precision in detecting harmful content at a latency less than 500 ms.
+* *xref:NFR231[NFR231: Flagging Accuracy:]* A large dataset of content (including text, images, and links) that is manually verified by human experts as "safe", will be tested using the automated moderation system. This will be to verify that the system has a false-positive rate below 5%, to minimize disrupting safe conversations between students. Using a simulated message traffic of 10,000 messages, of which 10% count as misconduct, the system will be evaluated for flagging accuracy and response time. At release, the Safety Manager must have high precision in detecting harmful content at a latency less than 500 ms.
 
-* *xref:NFR232[NFR232: Moderation Specific Data Retention:]* Using a set of 400 simulated misconduct violations, database audits will verify that minimal moderation data (e.g., message text, timestamp, user ID) is stored which excludes personal or device details. These audits will also verify automated deletion behaviour, ensuring that expired data is deleted in 12 months after the case is closed. At release, testing will confirm that at least 99% of expired records are deleted as scheduled.
+* *xref:NFR232[NFR232: Moderation Specific Data Retention:]* Using a set of 400 simulated misconduct violations, database audits will verify that minimal moderation data (e.g., message text, timestamp, user ID) is stored, which excludes personal or device details. These audits will also verify automated deletion behaviour, ensuring that expired data is deleted in 12 months after the case is closed. At release, testing will confirm that at least 99% of expired records are deleted as scheduled.
 
-* *xref:NFR241[NFR241: Real-time Updates:]* The Event Manager must successfully propagate a set of 1000 event edits, cancellations, and new postings. Using network monitoring and application performance monitoring tools to measure end-to-end latency will verify the less than 1 second latency requirement. At release, testing must conform that the Event Manager supports consistent update propagation to ensure a reliable event experience for users.
+* *xref:NFR241[NFR241: Real-time Updates:]* The Event Manager must successfully propagate a set of 1000 event edits, cancellations, and new postings. Using network monitoring and application performance monitoring tools to measure end-to-end latency, will verify the less than 1 second latency requirement. At release, testing must validate that the Event Manager supports consistent update propagation to ensure a reliable event experience for users.
 
-* *xref:NFR242[NFR242: Capacity:]* Load testing will verify that the Event Manager system can withstand a simulated load of 100,000 upcoming events (with up to 1 year lead time). This testing ensures that the system remains stable and responsive without crashing or exceeding a 10% degradation in performance as more events are added. Stress testing under the simulated peak usage will track response time and data storage success. At release, testing shall verify that all event operations remain responsive at a high load to confirm the system's ability to service a large population.
+* *xref:NFR242[NFR242: Capacity:]* Load testing will verify that the Event Manager system can withstand a simulated load of 100,000 upcoming events (with up to 1 year lead time). This testing ensures that the system remains stable and responsive without crashing or exceeding a 10% degradation in performance as more events are added. Stress testing under the simulated peak usage will track response time and data storage success. At release, testing shall verify that all event operations remain responsive at a high load, to confirm the system's ability to service a large population.
 
-* *xref:NFR251[NFR251: De-identifiable Engagement Reports:]* Simulated analytics outputs must exclude user IDs, names, contact information, and any other data points that could identify users. Data has to be sufficiently anonymized to prevent the reverse engineering of user identities. Internal audits will verify compliance with PIPEDA by ensuring personal information is not used or disclosed for anything other than what it was collected for. At release, engagement reports must include 100% anonymized data.
+* *xref:NFR251[NFR251: De-identifiable Engagement Reports:]* Simulated analytics outputs must exclude user IDs, names, contact information, and any other data points that could identify users. Data has to be sufficiently anonymized to prevent the reverse engineering of user identities. Internal audits will verify compliance with PIPEDA, by ensuring personal information is not used or disclosed for any other purposes than which it was collected for. At release, engagement reports must include 100% anonymized data.
 
-* *xref:NFR252[NFR252: Data Processing:]* Performance and load testing will simulate data from 50,000 users concurrently generating engagement data such as clicks, views, or subscription. The system should successfully handle the data with a 0% data loss rate. Testing using simulated data tests will measure computation time and report generation speed to verify consistent performance without crashes. At release, report response time should remain under 30 seconds for at least 95% of report requests.
+* *xref:NFR252[NFR252: Data Processing:]* Performance and load testing will simulate data from 50,000 users concurrently generating engagement data such as clicks, views, or subscription. The system should successfully handle the data with a 0% data loss rate. Testing using simulated data tests will measure computation time and report generation speed, to verify consistent performance without crashes. At release, report response time should remain under 30 seconds for at least 95% of report requests.
 
 ==== Test Case Proposal
 The main need that ACME Connect solves is allowing for centralized communication for students through interest channels and peers. Based on this, the most important scenario identified in xref:#s4[S4] is: xref:S43[(S.4.3) Join Interest Channels and Communicate]. This scenario covers discovering channels, joining them, posting messages, and having messages moderated for safety.
@@ -41,7 +41,7 @@ The main need that ACME Connect solves is allowing for centralized communication
 [[Test2]]
 ===== Test 2: Post a Message
 * Preconditions: Student is logged in and is a member of at least one channel.
-* Procedure: Student opens a joined channel, writes a messages, and sends it.
+* Procedure: Student opens a joined channel, writes a message, and sends it.
 * Expected Result: The message appears immediately in the channel, is visible to all members, and is stored in the conversation history record.
 
 [[Test3]]
@@ -59,32 +59,32 @@ The main need that ACME Connect solves is allowing for centralized communication
 [[Test5]]
 ===== Test 5: Create New Channel and Notify Interested Students
 * Preconditions: Channel creator is approved based on role-based access control, other users with potential interest in the channel exist on the app.
-* Procedure: User selects "Create Channel" and enters a channel name, description, tags to allow for student-channel matching, and publishes the channel.
+* Procedure: User selects "Create Channel" and enters a channel name, description, and tags, to allow for student-channel matching, and publishes the channel.
 * Expected Result: The new channel is created, appears in searchable or recommended lists for relevant students based on interest/tags, and those students can join and start posting.
 
 ==== Traceability Matrix
 .Test Case - Requirement Traceability Matrix (xref:S43[Scenario S.4.3])
-[cols="1,3,2", options="header"]
+[cols="2,3,2", options="header"]
 |===
 | Test | Test Description | Linked Requirement ID(s)
 
-| Channel Recommendation & Joining Test xref:Test1[Test 1]
-| Ensure a student can view and join recommended channels based on their profile settings and interests
+| Channel Recommendation & Joining Test (xref:Test1[Test 1])
+| Ensure a student can view and join recommended channels based on their profile settings and interests.
 | xref:FR221[FR221], xref:FR212[FR212]
 
-| Message Delivery Test xref:Test2[Test 2]
-| Ensure that a message sent is delivered in real-time and added to the conversation history record
+| Message Delivery Test (xref:Test2[Test 2])
+| Ensure that a message sent is delivered in real-time and is added to the conversation history record.
 | xref:FR222[FR222], xref:FR223[FR223], xref:NFR221[NFR221]
 
-| Harmful Message Flagging Test xref:Test3[Test 3]
-| Verify that a message violating community guidelines is detected by AI moderation, flagged, and hidden from other users
+| Harmful Message Flagging Test (xref:Test3[Test 3])
+| Verify that a message violating community guidelines is detected by AI moderation, flagged, and hidden from other users.
 | xref:FR231[FR231], xref:FR232[FR232], xref:FR233[FR233], xref:NFR231[NFR231]
 
-| Safe Message Flagging Test xref:Test4[Test 4]
+| Safe Message Flagging Test (xref:Test4[Test 4])
 | Verify that non-harmful, supportive, or neutral messages are not flagged by AI moderation.
 | xref:FR222[FR222], xref:FR231[FR231], xref:NFR231[NFR231]
 
-| Channel Creation & Discovery Test xref:Test5[Test 5]
+| Channel Creation & Discovery Test (xref:Test5[Test 5])
 | Ensure that authenticated users can create new channels that can be discovered by relevant students who can join the channel.
 | xref:FR214[FR214], xref:FR221[FR221], xref:FR212[FR212]
 

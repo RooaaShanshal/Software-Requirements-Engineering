@@ -5,6 +5,7 @@ ifdef::env-draft[]
 TIP: _Examples of interaction between the environment (or human users) and the system, expressed as user stories. Such scenarios are not by themselves a substitute for precise descriptions of functionality (<<s3>>), but provide an important complement by specifying cases that these behavior descriptions must support; they also serve as a basis for developing test cases. The scenarios most relevant for stakeholders are given in chapter <<g5>> in the Goals book, at a general level, as use cases; in contrast, <<s4>> can refer to system components and functionality (from other chapters of the System book) as well as special and erroneous cases, and introduce more specific scenarios._  <<BM22>>
 endif::[]
 
+[[S41]]
 ==== (S.4.1) Create and Manage Student Account
 * **Use Case**: <<uc1>>
 * **Context**: Students must create secure accounts to access ACME Connect. This process ensures identity verification and sets up personalized preferences, forming the foundation for all other interactions.
@@ -40,6 +41,7 @@ image::models/S41_activity_diagram.svg[scale=70%,align="center"]
 
 The activity diagram clarifies a complex flow with multiple branching points, such as deciding between “Create Account” and “Returning User,” handling authentication failures, and managing password resets. It visually shows loops for re-authentication after resets, and the optional path for skipping profile customization, which could be overlooked in text. External dependencies like email verification and MFA setup are clearly positioned in the sequence, making security-critical steps easy to trace. This visual structure ensures stakeholders understand how success and recovery paths connect without ambiguity.
 
+[[S42]]
 ==== (S.4.2) Discover and RSVP to Campus Events
 * **Use Case**: <<uc3>>
 * **Context**: Students explore campus events that match their interests and confirm attendance. This feature drives engagement and helps students integrate into campus life.
@@ -80,6 +82,7 @@ image::models/S42_activity_diagram.svg[scale=70%,align="center"]
 The activity diagram visually represents the flow of actions and decisions in the “Discover and RSVP to Campus Events” scenario, making it easier to understand the sequence and dependencies between steps. It highlights key decision points, such as handling full events, and shows how different paths lead to outcomes like RSVP confirmation or waitlisting. By mapping the process, the diagram clarifies interactions between the student and the system, ensuring stakeholders can quickly grasp the logic and identify potential improvements.
 endif::[]
 
+[[S43]]
 ==== (S.4.3) Join Interest Channels and Communicate
 * **Use Case**: <<uc4>>, <<uc3>>
 * **Context**: Students connect with peers through interest-based channels, for community and peer support.
@@ -107,6 +110,7 @@ endif::[]
 * **Non-Functional Requirements**: AI-driven moderation, real-time messaging and notifications, and compliance with university communication guidelines.
 * **Justification**: This scenario is for allowing peer connections and community engagement. It supports the app’s goal of interest-based matching and safe communication, where the AI moderation ensures there is a respectful and inclusive environment.
 
+[[S44]]
 ==== (S.4.4) Create and Manage Events for Campus Groups
 * **Use Case**: <<uc5>>, <<uc3>>
 * **Context**: Staff and student organizations create events and target them to relevant student groups.
@@ -141,6 +145,7 @@ image::models/S44_activity_diagram.svg[scale=70%,align="center"]
 
 The activity diagram makes the event lifecycle explicit by showing the validation loop for missing fields and the branching between saving a draft and publishing an event. It highlights how publishing triggers downstream actions, like notifications and engagement tracking, which are critical for understanding system integrations. By mapping these decisions and their outcomes visually, the diagram prevents confusion about how alternate paths (such as for drafts) terminate, versus how published events propagate to student feeds. This clarity helps stakeholders confirm that all secondary scenarios and dependencies are correctly handled.
 
+[[S45]]
 ==== (S.4.5) Access and Book Student Services
 * **Use Case**: <<uc6>>
 * **Context**: Students need to find and use university services such as academic advising and housing support.

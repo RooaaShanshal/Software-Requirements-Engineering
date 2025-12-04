@@ -35,19 +35,29 @@ if (Save as draft?) then (yes)
   end note
   :System confirms Draft saved;
   stop
+
 else (no)
-  :Organizer publishes event;
-  :System persists Published event;
+  if (Delete Event?) then (yes)
+    :System deletes Event;
+    stop
+  else (no)
+    :Organizer publishes event;
+    :System persists Published event;
+    :System sends notifications to targeted students;
+    :Event appears in student feeds;
+    note right
+    Refer to
+    (S.4.2)
+    end note
+
+    :System starts engagement tracking (impressions / RSVPs / attendance);
+    stop
+  endif
 endif
 
-:System sends notifications to targeted students;
-:Event appears in student feeds;
-note right
-Refer to
-(S.4.2)
-end note
 
-:System starts engagement tracking (impressions / RSVPs / attendance);
-stop
+
+
+
 
 @enduml

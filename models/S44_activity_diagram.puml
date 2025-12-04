@@ -1,0 +1,53 @@
+@startuml
+
+!include ../_style/puml.style
+
+title ACME Connect! - Activity Diagram: Create and Manage Events for Campus Groups
+
+start
+
+:Organizer logs in;
+:Organizer navigates to Events;
+:Organizer clicks "Create Event";
+:Enter details (title, time, location, description);
+:Set visibility (categories / departments / years);
+
+:System validates required fields;
+if (Missing required fields?) then (yes)
+  :System prompts completion;
+  note right
+  Secondary
+  Scenario
+  4.1
+  end note
+  :Organizer updates fields;
+  :System re-validates;
+else (no)
+  :System validates visibility rules;
+endif
+
+if (Save as draft?) then (yes)
+  :System saves Draft;
+  note right
+  Secondary
+  Scenario
+  3.1
+  end note
+  :System confirms Draft saved;
+  stop
+else (no)
+  :Organizer publishes event;
+  :System persists Published event;
+endif
+
+:System sends notifications to targeted students;
+:Event appears in student feeds;
+note right
+Refer to
+(S.4.2)
+end note
+
+:System starts engagement tracking (impressions / RSVPs / attendance);
+stop
+
+@enduml

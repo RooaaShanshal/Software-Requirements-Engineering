@@ -1,0 +1,72 @@
+@startuml
+
+!include ../_style/puml.style
+
+title ACME Connect! - Activity Diagram: Create and Manage Student Account
+
+start
+
+:Student launches ACME Connect;
+:Student selects "Create Account"\n or "Returning User";
+note right
+Secondary
+Scenarios
+1.1 / 1.2
+end note
+
+if (Returning User?) then (yes)
+  :Student enters credentials;
+  :System authenticates;
+  if (Authentication failed?) then (yes)
+    :System offers password\nreset;
+    :Student selects reset;
+    :System sends reset email;
+    :Student resets via link;
+    :System re-authenticates\nand logs in;
+  else (no)
+    :System logs in;
+  endif
+  stop
+else (no)
+  :Student enters university\ne-mail and password;
+  :System checks if e-mail\nalready registered;
+  if (E-mail registered?) then (yes)
+    :System prompts login\nor reset;
+    note right
+    Secondary
+    Scenario
+    2.1
+    end note
+    :Student chooses option;
+    if (Login?) then (login)
+      :System authenticates\nand logs in;
+      stop
+    else (reset)
+      :System sends reset email;
+      :Student resets via link;
+      :System authenticates\nand logs in;
+      stop
+    endif
+  else (no)
+    :System sends verification email;
+    :Student verifies via link;
+    :System prompts for MFA setup;
+    :Student completes MFA;
+    :System records MFA enrollment;
+    :Student customizes profile\n(interests, privacy);
+    if (Skip customization?) then (yes)
+      :Student skips\ncustomization;
+      note left
+      Secondary
+      Scenario
+      7.1
+      end note
+    else (no)
+      :Student finishes\ncustomization;
+    endif
+    :System saves account and\nconfirms setup;
+    stop
+  endif
+endif
+
+@enduml

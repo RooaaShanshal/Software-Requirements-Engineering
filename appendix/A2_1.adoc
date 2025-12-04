@@ -46,8 +46,14 @@
 
 The first round of feedback was received on 21/10/2025. Team members took on sections they were responsible for drafting in milestone 1, distilled this feedback, and implemented changes as needed to improve the quality of work. Based on the grading provided, the team delivered a high quality submission, so minimal changes were needed. The following updates were made based on feedback:
 
+**G1/2:** Edited descriptions to be more succinct and avoid the use of irrelevant details.
+
+**G3:** Edited goal-model diagram to be more easily visible in the document by rearranging sections. Edited the diagram's description to be more straightforward; removing the use of any unnecessary descriptions or filler words.
+
 **G4:** We considered who would be consulted for device compatibility, and determined it would be students. We also added information on the privacy guidelines and laws mentions, and linked it back to McMaster guidelines.
 
-**G7:** Updated stakeholders to better encapulate user groups, specifically, the student groups have been divided into general club members and university students. Also, an organizer group was created for residence life advisors and student club executives. The McMaster University stakeholder was specified to be the McMaster University Senate. Finally, the personas were adapted to these new groupings, and we ensured that ACME Connect was not mentioned within the user personas that do not have access to ACME Connecy.
+**G7:** Updated stakeholders to better encapsulate user groups, specifically, the student groups have been divided into general club members and university students. Also, an organizer group was created for residence life advisors and student club executives. The McMaster University stakeholder was specified to be the McMaster University Senate. Finally, the personas were adapted to these new groupings, and we ensured that ACME Connect was not mentioned within the user personas that do not have access to ACME Connect.
 
-**P6:** We updated the label to be "Information Overload" to better align with our description. We also read over the grammer to ensure it was worded correctly.
+**P6:** We updated the label to be "Information Overload" to better align with our description. We also read over the grammar to ensure it was worded correctly.
+
+Other Milestone 1 sections (E1, E6, & P7) were unchanged due to good tier level and lack of feedback provided. 

@@ -1,6 +1,6 @@
 = {project-title}: Requirements Standard Plan
 include::metadata.adoc[]
-:revdate: {docdate}
+:revdate: 04-12-2025
 :sectlinks:
 :doctype: book
 :toc: left

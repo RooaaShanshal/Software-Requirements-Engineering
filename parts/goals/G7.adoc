@@ -26,7 +26,7 @@ endif::[]
 
 ===== Students
 
-Students are the primary users of *ACME Connect*, where they can meet other students, discover campus xref:events[events], and access student services, in one centralized and mobile-friendly place. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Students’ engagement will shape the long-term success of the app, so their feedback and trust are critical requirements inputs.
+Students are the primary users of *ACME Connect*, where they can meet other students, discover campus xref:events[events], and access student services, in one centralized and accessible environment. With the help of this app, they can begin to build meaningful and safe connections as they adjust to university life. Their engagement and trust directly influence the platform's long-term success.
 
 ====== General Club Member
 
@@ -46,11 +46,11 @@ Veronica is a first-year international student who wants to meet people and get 
 
 ===== Organizers
 
-Organizers include staff such as residence life advisors and international student service representatives, and coordinators such as student club executives, making them a key component to students' university life. Through ACME Connect, organizers can reach all students to promote events such as residence activities, career fairs, and social opportunities. The app also allows them to track engagement metrics which, subsequently, gives them the ability to identify which events and programs students need most. Their involvement ensures that the app aligns with the university’s expectations of how students can engage with the support systems provided to them.
+Organizers include staff such as residence life advisors, international student service representatives, and student club executives. These users are integral to a student's university life. Through ACME Connect, organizers can reach all students to promote events such as residence activities, career fairs, and social opportunities. The app also allows them to track engagement metrics which, subsequently, provides the ability to identify which events and programs students need most. Their involvement ensures that the app aligns with the university's expectations of how students can engage with the support systems provided to them.
 
 ====== Residence Life Advisor
 
-Residence life advisors coordinate programming for their residence halls, support students, and encourage community-building. They need efficient ways to promote events, track interest, and reduce repetitive communication.
+Residence life advisors coordinate programming for residence halls, support students, and encourage community-building. They need efficient means to promote events, track interest, and reduce repetitive communication.
 
 [#xavier,reftext=Xavier]
 Xavier (Residence Life Advisor)::
@@ -58,14 +58,14 @@ Xavier is a residence life advisor responsible for weekly xref:events[events], h
 
 ====== Student Club Executive
 
-Student club executives are involved in generating much of the activity that makes campus life vibrant. They need streamlined event organization and clearer communication with members, to improve both reach and retention.
+Student club executives are involved in generating much of the activity that makes campus life vibrant. They need streamlined event organization and clear communication with members to improve both reach and retention.
 
 [#cerise,reftext=Cerise]
 Cerise (Student Club Executive)::
 Cerise is a fifth-year engineering student, who is an executive on the university’s climbing club, handling logistics and promotions. She uses more than five different apps to plan xref:events[events], Microsoft Forms for sign-ups, Instagram for advertising, e-mail for confirmations, spreadsheets for tracking, Discord for updates, and more. Her problem is that half of the time, people still miss key information, and she is tired of managing across platforms, and needing to re-notify event details. Cerise wants to stop being the singular central source of information for her entire club.
 
 ===== Client (HammerCorp Inc. Product Manager)
-The client, HammerCorp Inc., has commissioned *ACME Connect* and is responsible for the vision, funding, and milestones. The overall goal is to have a flagship product that closes the gap between students and what universities offer in extracurriculars and services, proving its value at McMaster University before scaling to other academic institutions. Input from HammerCorp Inc. executives ensures the app meets business and technical expectations.
+The client, HammerCorp Inc., has commissioned *ACME Connect* and is responsible for the vision, funding, and milestones. The overall goal is to have a flagship product that closes the gap between students and what universities offer in extracurriculars and services. HammerCorp Inc.aims to pilot ACME Connect at McMaster University before scaling to other academic institutions. Input from HammerCorp Inc. product managers ensures the app meets business and technical expectations.
 
 [#reigen,reftext=Reigen]
 Reigen::

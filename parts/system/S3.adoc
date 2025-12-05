@@ -7,7 +7,7 @@ endif::[]
 
 ==== (S.3.1) External Interfaces (APIs)
 
-ACME Connect will provide an external API, EngagementAnalytics, to allow users to view engagement metrics and generate reports based on these metrics. HammerCorp executives may not use the application directly, however, they have a vested interest in engagement and application usage while piloting the application. This API can be used by HammerCorp executives to generate external dashboards and reports to monitor engagement with the app and see usage rates. The API can also be used by university clubs and associations to view engagement metrics specific to their events and postings to monitor information about how many views their posts are getting and how many users have signed up for events.
+ACME Connect will provide an external API, EngagementAnalytics, to allow users to view engagement metrics and generate reports based on these metrics. HammerCorp Inc. product managers may not use the application directly, however, they have a vested interest in engagement and application usage while piloting the application. This API can be used  to generate external dashboards and reports to monitor engagement with the app and see usage rates. The API can also be used by university clubs and associations to view engagement metrics specific to their events and postings to monitor information about how many views their posts are getting and how many users have signed up for events.
 
 
 .EngagementReport External API

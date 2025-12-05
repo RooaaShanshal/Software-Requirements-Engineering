@@ -52,6 +52,12 @@ The first round of feedback was received on 19/11/2025. Similarly to round #1, t
 
 **E1:** We added additional attributes to the domain model to show a more comprehensive view of the system.
 
-**S1:** We specified the actions for each of the components to ensure descriptons were consistent with the component model.
+**E2:** We cleared up confusion associated with what we mean by the use of the calendar. It's not that the app would be able to pull students' schedules, but rather that users can use their school-affiliated calendars to add events to directly from the app.
+
+**S1:** We specified the actions for each of the components to ensure descriptions were consistent with the component model.
 
 **S3:** We justified why this API is appropriate as an external API (i.e. for HammerCorp execs that are not using the application directly).
+
+**S6:** We added more impact-focused details for the specified non-functional requirements that really emphasized the importance of the conditions we were describing. We did this by providing context to the scenarios that the NFRs would cover and briefly explained it's significance. 
+
+Other Milestone 2 sections (G6, E4, and S4) were unchanged due to good tier level and lack of feedback provided.

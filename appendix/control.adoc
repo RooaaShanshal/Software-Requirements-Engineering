@@ -1,18 +1,18 @@
 [discrete]
 === Control Information
 
-.ACME Connect -- Versioning Information -- Security Consideration
-[cols="^1,^2,^1,^1,^1,^1"]
+.{project-title} -- Versioning Information -- Security Consideration
+[cols="^1,^2,^1,^2,^1,^2"]
 |===
-|Section | Version | Lead | Delivered | Reviewer | Approved
+| Section | Version | Lead | Delivered on | Reviewer | Approved on
 
 | **<<PIPEDA>>** | Final Deliverable | <<em>> | 02-12-2025 | <<tp>> | 03-12-2025
 | **<<SecurityAssessment>>** | Final Deliverable | <<rs>> | 03-12-2025 | <<tp>> | 03-12-2025
 |===
 
 
-.ACME Connect -- Versioning Information -- Feedback
-[cols="^1,^1,^1,^1,^1"]
+.{project-title} -- Versioning Information -- Feedback
+[cols="^1,^2,^2,^1,^2"]
 |===
 | Section | Version | Feedback Received on | Lead | Delivered on
 

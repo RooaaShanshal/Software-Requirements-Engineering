@@ -1,7 +1,7 @@
 [discrete]
 === Control Information
 
-.ACME Connect -- Versioning Information -- Goal Book
+.{project-title} -- Versioning Information -- Goal Book
 [cols="^1,^2,^1,^2,^1,^2"]
 |===
 | Section | Version | Lead | Delivered on | Reviewer | Approved on

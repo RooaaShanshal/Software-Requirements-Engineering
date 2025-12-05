@@ -2,6 +2,6 @@ Emily McElheran <mcelhere@mcmaster.ca>; Rooaa Shanshal <shanshar@mcmaster.ca>; T
 :project-title: ACME Connect
 :course-number: SE 3RA3
 :course-term: Fall
-:revnumber: 1
-:milestone: 1
+:revnumber: 3
+:milestone: Final Deliverable
 //:env-draft: // Comment this variable to disable draft mode
